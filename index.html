@@ -1124,6 +1124,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <section class="sys-s" style="--sc:#7c3aed"><h3>المستخدمين والأمان</h3><div class="sysl">
 <button id="sysUs">👥 المستخدمين والصلاحيات<small id="sysUsS"></small></button>
 <button id="apw" hidden>🔑 باسوورد الإدارة<small>الباسوورد الرئيسي — يفتح كلشي</small></button>
+<button id="sysNp" hidden>🔓 دخول الإدارة بدون باسوورد<small id="sysNpS"></small></button>
 <button id="pinb">🔒 رمز التعديل<small>ينطلب عند «نسيت باسوورد الإدارة؟»</small></button>
 <button id="sysLk">⏰ القفل التلقائي<small id="sysLkS"></small></button>
 </div></section>
@@ -1135,7 +1136,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجيب آخر نسخة من النت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 8.0v Online<small>شنو الجديد بهذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 8.1v Online<small>شنو الجديد بهذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات اللي تختارها — سوّي نسخة احتياطية قبلها</small></button>
 </div></section>
 </div></div></div>
@@ -1149,7 +1150,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع حتى تغيّر اسمه أو لونه أو أيقونته، أو تحذفه. وبعدها اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.0v Online · ℹ️ شنو الجديد؟</button>
+<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.1v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1278,7 +1279,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="شنو الجديد بهذه النسخة؟">8.0v Online · ℹ️ شنو الجديد؟</button>
+<button id="ver" title="شنو الجديد بهذه النسخة؟">8.1v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1303,11 +1304,11 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 8.0v Online</div><div class="vd">تاريخ التحديث: 01/12/2026</div>
+<div class="vh">ℹ️ 8.1v Online</div><div class="vd">تاريخ التحديث: 03/12/2026</div>
 <ul class="vl">
-<li><b>📄 تقارير PDF بدون صفحة فارغة:</b> الجدول يبدي بالصفحة الأولى تحت المربعات مباشرة، ولما تخلص الصفحة ينكتب «يتبع بالصفحة التالية ←»، والصفحة الثانية تبدي بعنوان القسم «(تكملة)» ويه رأس الجدول. عنوان المجموعة وسطر المجموع ما يبقون وحدهم بآخر الصفحة.</li>
+<li><b>🔓 دخول الإدارة بدون باسوورد:</b> من الإعدادات ← «دخول الإدارة بدون باسوورد»، تكتب الباسوورد مرة وحدة، وبعدها زر «الإدارة» يدخل مباشرة بهذا الجهاز. ما ينحذف أي شي (الكلف والبيانات تبقى مثل ما هي)، وتگدر ترجعه من نفس المكان بضغطة.</li>
 </ul>
-<div class="vold"><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.<br><b>7.7v Online</b>: كشف دين الموظف مرتب حسب الدين وتحته تسديداته.<br><b>7.6v Online</b>: خزنة الأموال الإضافية وسلف الكادر.<br><b>7.5v Online</b>: تسديد كل دين لحاله بديون الكادر، وخصم الموردين عند التسديد.<br><b>7.4v Online</b>: «دين قديم (سابق)» بديون الكادر، وتسديدات الشهر حسب المورد بلون وإجمالي.</div>
+<div class="vold"><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.<br><b>7.7v Online</b>: كشف دين الموظف مرتب حسب الدين وتحته تسديداته.<br><b>7.6v Online</b>: خزنة الأموال الإضافية وسلف الكادر.<br><b>7.5v Online</b>: تسديد كل دين لحاله بديون الكادر، وخصم الموردين عند التسديد.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="off"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1473,7 +1474,7 @@ function drawHot(){var H=$("hot");H.innerHTML="";
   var b=btn(name,"emp"+(S.item===name?" on":""),function(){S.item=name;S.n=1;S.fresh=true;drawAcc();upd()});
   var m=document.createElement("small");m.textContent="×"+cnt[name];b.appendChild(m);w.appendChild(b);r.appendChild(w)});
  H.appendChild(r)}
-function renderAll(){$("thb").textContent="⚠ حد التنبيه: "+S.thr;$("xpb").textContent="⏳ تحذير الانتهاء (لكل المواد): قبل "+S.xpd+" يوم";$("xpb").hidden=!ACC();$("apw").hidden=!ACC();$("gear").hidden=!canEdit();if(!canEdit())S.edit=false;$("rsb").hidden=!ACC();$("pinb").hidden=!ACC();$("wipe").hidden=!ACC();$("clb").hidden=!ACC();$("who2").textContent=ACC()?"🧮 المحاسب 🚪":"👷 موظف 🚪";$("edbar").hidden=!S.edit;$("gear").textContent=S.edit?"✔":"⚙️";drawEmps();drawAcc()}
+function renderAll(){$("thb").textContent="⚠ حد التنبيه: "+S.thr;$("xpb").textContent="⏳ تحذير الانتهاء (لكل المواد): قبل "+S.xpd+" يوم";$("xpb").hidden=!ACC();$("apw").hidden=!ACC();$("sysNp").hidden=!ACC()||!!S.uid;$("gear").hidden=!canEdit();if(!canEdit())S.edit=false;$("rsb").hidden=!ACC();$("pinb").hidden=!ACC();$("wipe").hidden=!ACC();$("clb").hidden=!ACC();$("who2").textContent=ACC()?"🧮 المحاسب 🚪":"👷 موظف 🚪";$("edbar").hidden=!S.edit;$("gear").textContent=S.edit?"✔":"⚙️";drawEmps();drawAcc()}
 function upd(){var e=$("sel"),bad="",t=S.item||"اختر مادة";
  if(S.item&&hasSt(S.item)){var q=S.stock[S.item];if(q<=0)bad="⛔ نفذت في المخزن";else if(S.n>q)bad="⚠ المتاح "+q+" فقط";t=S.item+" — "+(bad||"المتاح: "+q)}
  if(S.item&&uc(S.item)!=null)t+=" · 💰 "+money(uc(S.item)*S.n);
@@ -1542,7 +1543,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="8.0";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="8.1";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -1863,12 +1864,22 @@ function pwDlg(msg,cb){var i=$("mi");PWF=true;dlg(msg,"",true,function(v){i.type
 function enter(role){S.role=role;S.edit=false;$("login").hidden=true;renderAll();upd();drawLog();xpSync();sysNotify(false);if("Notification" in window&&Notification.permission==="granted")xpRegPeriodic();var l=xpList();if(l.length)setTimeout(function(){toast("⏳ "+l.length+" مادة قريبة الانتهاء أو منتهية — اضغط 🔔")},600);showHome()}
 function showLogin(){$("home").hidden=true;$("sv").hidden=true;$("dv").hidden=true;$("rv").hidden=true;$("lotm").hidden=true;$("xv").hidden=true;$("xm").hidden=true;$("xiv").hidden=true;$("apm").hidden=true;S.hmEd=false;S.role=null;S.cost={};S.key=null;S.edit=false;$("hs").hidden=true;$("cm").hidden=true;$("rp").hidden=true;$("jd").hidden=true;S.uid=null;lgUpd();$("login").hidden=false}
 $("lgE").onclick=function(){enter("emp")};
+/* 8.1v: دخول الإدارة بدون باسوورد — خاص بالجهاز: الباسوورد ينحفظ بهذا الجهاز بس (wd_apw) وزر «الإدارة» يدخل بيه مباشرة.
+   ما ينحذف شي: الكلف تبقى مشفرة بنفس الباسوورد، والأجهزة الثانية تبقى تطلبه. يتطفى من الإعدادات. */
+function npGet(){try{return localStorage.getItem("wd_apw")||""}catch(e){return ""}}
+function npSet(p){try{if(p)localStorage.setItem("wd_apw",p);else localStorage.removeItem("wd_apw")}catch(e){}}
+function accIn(){if(S.cpend&&S.cpub)S.cost=JSON.parse(JSON.stringify(S.cpub));S.cpend=0;applyRen();enter("acc");saveCost()}
 $("lgA").onclick=function(){
+ var np=npGet();if(S.ce&&np){tryPw(np).then(function(ok){if(ok){accIn();toast("أهلًا بالإدارة 🧮");return}npSet("");toast("الباسوورد المحفوظ بهذا الجهاز ما يشتغل (يمكن تغيّر) — اكتبه مرة وحدة");$("lgA").click()});return}
  if(!S.ce){pwDlg("أول دخول للمحاسب — اختر باسوورد (4 أحرف أو أكثر):",function(p){if(p===null)return;p=p.trim();if(p.length<4){toast("الباسوورد قصير");return}
    pwDlg("أعد كتابة الباسوورد للتأكيد:",function(p2){if(p2===null)return;if(p2.trim()!==p){toast("الباسوورد غير متطابق");return}
     setPw(p).then(function(){enter("acc");toast("✔ تم حفظ باسوورد الإدارة\nلا تنساه — لا يمكن استرجاعه")})})});return}
  pwDlg("باسوورد الإدارة:",function(p){if(p===null)return;toast("جارِ التحقق...");
-  tryPw(p).then(function(ok){if(!ok){toast("❌ الباسوورد غير صحيح");return}if(S.cpend&&S.cpub)S.cost=JSON.parse(JSON.stringify(S.cpub));S.cpend=0;applyRen();enter("acc");saveCost();toast("أهلًا بالإدارة 🧮")})})};
+  tryPw(p).then(function(ok){if(!ok){toast("❌ الباسوورد غير صحيح");return}accIn();toast("أهلًا بالإدارة 🧮")})})};
+$("sysNp").onclick=function(){if(!ACC()||S.uid)return;
+ if(npGet()){sure("ترجع تطلب باسوورد الإدارة بهذا الجهاز؟\n(الباسوورد نفسه ما يتغير)",function(){npSet("");toast("🔒 رجع يطلب الباسوورد بهذا الجهاز")});return}
+ pwDlg("حتى يدخل زر «الإدارة» بدون باسوورد بهذا الجهاز، اكتب الباسوورد الحالي مرة وحدة:\n(ما ينحذف أي شي، والأجهزة الثانية تبقى تطلبه)",function(p){if(p===null)return;
+  tryPw(p).then(function(ok){if(!ok){toast("❌ الباسوورد غير صحيح");return}npSet(p);toast("🔓 تم — هذا الجهاز يدخل الإدارة بدون باسوورد\nتگدر تطفيها من نفس المكان بالإعدادات")})})};
 $("lgR").onclick=function(){if(!S.ce){toast("لم يتم تعيين باسوورد بعد");return}
  if(S.pin){pwDlg("اكتب رمز التعديل للمتابعة:",function(p){if(p===null)return;if(p!==S.pin){toast("❌ رمز التعديل غير صحيح");return}resetPw()});return}
  resetPw()};
@@ -1876,7 +1887,7 @@ function resetPw(){
  sure("⚠ إعادة تعيين باسوورد الإدارة ستحذف كل الكلف المسجلة نهائيًا.\nبعدها تختار باسوورد جديد وتعيد إدخال الكلف.\nمتأكد؟",function(){S.ce=null;S.ren=[];S.cost={};S.cpub=null;save();toast("تم الحذف — اضغط «المحاسب» لاختيار باسوورد جديد")})}
 $("who2").onclick=function(){sure("تسجيل خروج؟",showLogin)};
 $("apw").onclick=function(){pwDlg("الباسوورد الجديد للمحاسب (4 أحرف أو أكثر):",function(p){if(p===null)return;p=p.trim();if(p.length<4){toast("الباسوورد قصير");return}
- pwDlg("أعد كتابة الباسوورد للتأكيد:",function(p2){if(p2===null)return;if(p2.trim()!==p){toast("الباسوورد غير متطابق");return}setPw(p).then(function(){toast("✔ تم تغيير الباسوورد")})})})};
+ pwDlg("أعد كتابة الباسوورد للتأكيد:",function(p2){if(p2===null)return;if(p2.trim()!==p){toast("الباسوورد غير متطابق");return}setPw(p).then(function(){if(npGet())npSet(p);toast("✔ تم تغيير الباسوورد")})})})};
 function editCost(name){var m=$("mi");m.inputMode="decimal";
  var hh=chOf(name),hist=hh&&hh.length>1?"\n\nسجل الأسعار:\n"+hh.map(function(e){return "• "+money(e[1])+(e[0]==="0000-00-00"?" (البداية)":" من "+dayLbl(e[0]))}).join("\n"):"";
  dlg("كلفة القطعة الواحدة من «"+name+"» بالدينار العراقي (IQD)"+(hh?"\nالسعر الجديد يُطبَّق على سحوبات اليوم وما بعده فقط.":"")+hist+"\n\n(اتركه فارغًا لحذف الكلفة)",uc(name)!=null?String(uc(name)):"",true,function(v){m.inputMode="";if(v===null)return;
@@ -2468,11 +2479,12 @@ var DK=(function(){var D=window.mdDesk,last="",busy=false,err="";
  return {on:on,run:run,st:st,box:box,init:init,dir:""}})();
 DK.init();
 /* ===== 5.8v: «⚙️ إعدادات السستم» بشاشة البرامج (#hmSys → #sysm) — للإدارة بس. القفل التلقائي (wd_lock) خاص بكل جهاز ===== */
-var SYSI={bke:"floppy",rsb:"folder2-open",sysSt:"folder",sysUs:"people",apw:"key",pinb:"lock",sysLk:"alarm",clb:"cloud",sysOrg:"hospital",sysNt:"bell",sysUi:"palette",sysUp:"arrow-counterclockwise",verb:"info-circle",wipe:"eraser"};
+var SYSI={bke:"floppy",rsb:"folder2-open",sysSt:"folder",sysUs:"people",apw:"key",pinb:"lock",sysLk:"alarm",sysNp:"key",clb:"cloud",sysOrg:"hospital",sysNt:"bell",sysUi:"palette",sysUp:"arrow-counterclockwise",verb:"info-circle",wipe:"eraser"};
 function sysIcons(){Object.keys(SYSI).forEach(function(id){var b=$(id);if(!b||b.querySelector(".bic"))return;var t=b.firstChild;if(t&&t.nodeType===3)t.nodeValue=t.nodeValue.replace(/^\s*\S+\s*/,"");b.insertAdjacentHTML("afterbegin",'<span class="bic">'+biSvg(SYSI[id])+"</span>")})}
 function sysOpen(){if(!canSys())return;var hi=document.querySelector(".sys-hi");if(hi&&!hi.firstChild&&typeof biSvg==="function")hi.innerHTML=biSvg("gear");sysIcons();$("sysWho").textContent=UA()?"داخل باسم: "+UA().n:"داخل بباسوورد الإدارة الرئيسي";var nu=uList();$("sysUsS").textContent=nu.length?nu.length+" مستخدم · "+nu.filter(function(u){return !u.off}).length+" فعّال":"ما أكو مستخدمين بعد — الكل يدخل بـ «موظف» أو «الإدارة»";var a=bkAgo(),d=DK.st(),bs=$("sysBkS");
  bs.textContent=d?d.txt:(S.bk?"آخر نسخة "+(a?"قبل "+a+" يوم":"اليوم")+" · "+fd(new Date(S.bk)):"⚠ ما مسوي نسخة بعد");bs.className=(d?d.warn:(a==null||a>=7))?"warn":"ok";
  var kb=cloudKB();$("sysStS").textContent="الأونلاين "+(kb==null?"—":kb+" KB من 1024")+" · "+bkImgIds().length+" صورة";$("sysStS").className=kb>700?"warn":"";
+ $("sysNpS").textContent=npGet()?"✓ شغّال بهذا الجهاز — زر «الإدارة» يدخل مباشرة":"مطفي — يطلب الباسوورد";$("sysNpS").className=npGet()?"ok":"";
  var lk=lockMin();$("sysLkS").textContent=lk?"يقفل البرنامج بعد "+lk+" دقيقة بدون استخدام (بهذا الجهاز)":"مطفي — البرنامج يبقى مفتوح";
  $("sysClS").textContent=CL.cfg?"✓ مربوط"+(CL.err?" — ⚠ "+CL.err:""):"⚠ مو مربوط — البيانات بس على هذا الجهاز";$("sysClS").className=CL.cfg&&!CL.err?"ok":"warn";
  $("sysOrgS").textContent=org().n?org().n+(org().d?" · "+org().d:""):"الاسم اللي ينكتب بأعلى ملفات PDF وExcel";
