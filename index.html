@@ -1048,6 +1048,15 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 .alt.ln,.alh.ln,.alc.ln{--k:#c9861a}.alh.ln{--kh:#8a5a00}.alsum .alt.ln{grid-column:1/-1}
 .alc.ln{flex-wrap:wrap}.alc .lnr{margin-inline-start:auto;font-weight:700}
 #xm .ln-it{background:var(--bg);border-radius:12px;padding:10px 14px}#xm .ln-it b{display:block;font-size:18px}#xm .ln-it small{color:var(--mut)}
+/* 8.2v: تأكيد مصاريف اليوم السابق */
+#xm .xcf{display:flex;flex-direction:column;gap:10px}
+#xm .xcf-day{background:var(--ac);color:var(--on);border-radius:14px;padding:12px 16px}#xm .xcf-day b{display:block;font-size:20px}#xm .xcf-day small{opacity:.8;font-size:13px}
+#xm .xcf-q{margin:0;font-size:15px;color:var(--mut)}#xm .xcf-q.b{color:var(--tx);font-weight:800;font-size:16px}
+#xm .xcf-l{display:flex;flex-direction:column;border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+#xm .xcf-r{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;font-size:14.5px}#xm .xcf-r+.xcf-r{border-top:1px solid var(--bd)}
+#xm .xcf-r span{min-width:0}#xm .xcf-r b{white-space:nowrap}#xm .xcf-r.pd{background:#fff8eb}:root[data-theme="dark"] #xm .xcf-r.pd{background:#3d2f10}
+#xm .xcf-add{min-height:46px;border-radius:12px;font-weight:800;border:1.5px dashed var(--bd);background:var(--card)}
+.alt.cf,.alh.cf,.alc.cf{--k:#2563eb}.alsum .alt.cf{grid-column:1/-1}
 </style>
 </head>
 <body>
@@ -1136,7 +1145,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجيب آخر نسخة من النت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 8.1v Online<small>شنو الجديد بهذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 8.2v Online<small>شنو الجديد بهذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات اللي تختارها — سوّي نسخة احتياطية قبلها</small></button>
 </div></section>
 </div></div></div>
@@ -1150,7 +1159,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع حتى تغيّر اسمه أو لونه أو أيقونته، أو تحذفه. وبعدها اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.1v Online · ℹ️ شنو الجديد؟</button>
+<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.2v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1279,7 +1288,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="شنو الجديد بهذه النسخة؟">8.1v Online · ℹ️ شنو الجديد؟</button>
+<button id="ver" title="شنو الجديد بهذه النسخة؟">8.2v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1304,11 +1313,12 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 8.1v Online</div><div class="vd">تاريخ التحديث: 03/12/2026</div>
+<div class="vh">ℹ️ 8.2v Online</div><div class="vd">تاريخ التحديث: 03/12/2026</div>
 <ul class="vl">
-<li><b>🔓 دخول الإدارة بدون باسوورد:</b> من الإعدادات ← «دخول الإدارة بدون باسوورد»، تكتب الباسوورد مرة وحدة، وبعدها زر «الإدارة» يدخل مباشرة بهذا الجهاز. ما ينحذف أي شي (الكلف والبيانات تبقى مثل ما هي)، وتگدر ترجعه من نفس المكان بضغطة.</li>
+<li><b>📒 تأكيد مصاريف اليوم السابق:</b> أول ما تفتح «مصاريف العيادة» بيوم جديد، تطلع بنص الشاشة مصاريف أمس اللي سجلتها ويسألك «هل هذا كلشي؟» — «✓ إي، كامل» أو «+ أضيف مصروف نسيته» (التاريخ ينحط تلقائيًا على ذاك اليوم) أو «بعدين».</li>
+<li><b>🔔 الأيام اللي ما تأكدت:</b> تبقى بالتنبيهات لحد ما تأكدها، وإذا ما فتحت البرنامج كم يوم يسألك عليهن يوم يوم. وبتقرير المصاريف PDF كل يوم ينكتب يمه «✓ مؤكد» أو «⚠ ما تأكد».</li>
 </ul>
-<div class="vold"><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.<br><b>7.7v Online</b>: كشف دين الموظف مرتب حسب الدين وتحته تسديداته.<br><b>7.6v Online</b>: خزنة الأموال الإضافية وسلف الكادر.<br><b>7.5v Online</b>: تسديد كل دين لحاله بديون الكادر، وخصم الموردين عند التسديد.</div>
+<div class="vold"><b>8.1v Online</b>: دخول الإدارة بدون باسوورد (خاص بالجهاز).<br><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.<br><b>7.7v Online</b>: كشف دين الموظف مرتب حسب الدين وتحته تسديداته.<br><b>7.6v Online</b>: خزنة الأموال الإضافية وسلف الكادر.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="off"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1325,7 +1335,8 @@ var DEF=[
 ["تقشير وعناية",["تقشير اخضر بارد","هياليز مذوب فلر","بالميلادين","برايت اييز","فيوجن هير","ميزو شاين","ماسك ورقي","ميزو فلر فلوريكا","تقشير اخضر بارد للجسم","مقشر للجسم exo"]],
 ["سرنجات وإبر",["سرنجات 3 سيسي","نيدلات 30","سرنجات 1 مل","نيدلات 27","سرنجات 10 مل","مقشر اكسو للشهر القادم"]]];
 function defCats(){return DEF.map(function(d,i){return {n:d[0],c:i,items:d[1].slice()}})}
-var S={emp:null,cat:null,item:null,n:1,edit:false,pin:"",emps:["موظف 1","موظف 2","موظف 3"],cats:defCats(),log:[],stock:{},thr:5,ext:{},exe:{},exs:null,lots:{},sup:{},smv:{},stf:{},sdb:{},rvm:{},rvs:{},jrd:{},jri:{},lnd:{}};
+var xcfDays=function(){return []},xcfAsk=function(){};
+var S={emp:null,cat:null,item:null,n:1,edit:false,pin:"",emps:["موظف 1","موظف 2","موظف 3"],cats:defCats(),log:[],stock:{},thr:5,ext:{},exe:{},exs:null,lots:{},sup:{},smv:{},stf:{},sdb:{},rvm:{},rvs:{},jrd:{},jri:{},lnd:{},xcf:{}};
 var $=function(i){return document.getElementById(i)};
 function pad(v){return String(v).padStart(2,"0")}
 function fd(d){return pad(d.getDate())+"/"+pad(d.getMonth()+1)+"/"+d.getFullYear()}
@@ -1334,12 +1345,12 @@ function today(){var d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)
 function tick(){var d=new Date();$("clock").textContent=fd(d)+" · "+ft(d)}
 S.day=today();S.exp=false;S.freq={};S.prev=null;S.hist=[];
 function load(){try{var v=JSON.parse(localStorage.getItem("wd_state")||"null");if(v){S.emps=v.emps||S.emps;S.emp=v.emp||null;S.log=v.log||[];S.pin=v.pin||"";S.stock=v.stock||{};S.thr=(typeof v.thr==="number")?v.thr:5;if(v.cats&&v.cats.length)S.cats=v.cats;
- S.exp=!!v.exp;S.bk=v.bk||0;S.xp=v.xp||{};S.xpd=(typeof v.xpd==="number")?v.xpd:30;S.xpw=(v.xpw&&typeof v.xpw==="object")?v.xpw:{};S.ce=v.ce||null;S.cpub=v.cpub||null;S.ren=v.ren||[];S.prev=v.prev||null;S.hist=v.hist||[];S.apps=Array.isArray(v.apps)?v.apps:null;S.ext=(v.ext&&typeof v.ext==="object")?v.ext:{};S.exe=(v.exe&&typeof v.exe==="object")?v.exe:{};S.exs=v.exs||null;S.lots=(v.lots&&typeof v.lots==="object")?v.lots:{};S.sup=(v.sup&&typeof v.sup==="object")?v.sup:{};S.spimp=v.spimp||null;S.spreset=v.spreset||null;S.spmig=v.spmig||null;S.org=(v.org&&typeof v.org==="object")?v.org:null;S.usr=(v.usr&&typeof v.usr==="object")?v.usr:null;S.cpend=v.cpend||0;S.smv=(v.smv&&typeof v.smv==="object")?v.smv:{};S.stf=(v.stf&&typeof v.stf==="object")?v.stf:{};S.sdb=(v.sdb&&typeof v.sdb==="object")?v.sdb:{};S.rvm=(v.rvm&&typeof v.rvm==="object")?v.rvm:{};S.rvs=(v.rvs&&typeof v.rvs==="object")?v.rvs:{};S.minf=(v.minf&&typeof v.minf==="object")?v.minf:{};S.jrd=(v.jrd&&typeof v.jrd==="object")?v.jrd:{};S.jri=(v.jri&&typeof v.jri==="object")?v.jri:{};S.lnd=(v.lnd&&typeof v.lnd==="object")?v.lnd:{};S.rvimp=v.rvimp||null;S.stfseed=v.stfseed||null;
+ S.exp=!!v.exp;S.bk=v.bk||0;S.xp=v.xp||{};S.xpd=(typeof v.xpd==="number")?v.xpd:30;S.xpw=(v.xpw&&typeof v.xpw==="object")?v.xpw:{};S.ce=v.ce||null;S.cpub=v.cpub||null;S.ren=v.ren||[];S.prev=v.prev||null;S.hist=v.hist||[];S.apps=Array.isArray(v.apps)?v.apps:null;S.ext=(v.ext&&typeof v.ext==="object")?v.ext:{};S.exe=(v.exe&&typeof v.exe==="object")?v.exe:{};S.exs=v.exs||null;S.lots=(v.lots&&typeof v.lots==="object")?v.lots:{};S.sup=(v.sup&&typeof v.sup==="object")?v.sup:{};S.spimp=v.spimp||null;S.spreset=v.spreset||null;S.spmig=v.spmig||null;S.org=(v.org&&typeof v.org==="object")?v.org:null;S.usr=(v.usr&&typeof v.usr==="object")?v.usr:null;S.cpend=v.cpend||0;S.smv=(v.smv&&typeof v.smv==="object")?v.smv:{};S.stf=(v.stf&&typeof v.stf==="object")?v.stf:{};S.sdb=(v.sdb&&typeof v.sdb==="object")?v.sdb:{};S.rvm=(v.rvm&&typeof v.rvm==="object")?v.rvm:{};S.rvs=(v.rvs&&typeof v.rvs==="object")?v.rvs:{};S.minf=(v.minf&&typeof v.minf==="object")?v.minf:{};S.jrd=(v.jrd&&typeof v.jrd==="object")?v.jrd:{};S.jri=(v.jri&&typeof v.jri==="object")?v.jri:{};S.lnd=(v.lnd&&typeof v.lnd==="object")?v.lnd:{};S.xcf=(v.xcf&&typeof v.xcf==="object")?v.xcf:{};S.rvimp=v.rvimp||null;S.stfseed=v.stfseed||null;
  if(!v.hist&&S.prev&&S.prev.log)S.hist.push({day:S.prev.day,log:S.prev.log});
  if(v.freq){S.freq=v.freq}else{S.log.forEach(function(x){S.freq[x.i]=(S.freq[x.i]||0)+1})}
  if(v.day){S.day=v.day}else{var d=today(),old=S.log.filter(function(x){return x.d!==d});if(old.length)S.hist.push({day:old[0].d,log:old});S.log=S.log.filter(function(x){return x.d===d});S.day=d}}}catch(e){}}
 function save(){FC={};saveLocal();clPush()}
-function saveLocal(){clIds();try{localStorage.setItem("wd_state",JSON.stringify({emps:S.emps,emp:S.emp,log:S.log,pin:S.pin,cats:S.cats,stock:S.stock,thr:S.thr,day:S.day,exp:S.exp,freq:S.freq,prev:S.prev,hist:S.hist,bk:S.bk||0,ce:S.ce,cpub:S.cpub||null,ren:S.ren,xp:S.xp,xpd:S.xpd,xpw:S.xpw,apps:S.apps||null,ext:S.ext,exe:S.exe,exs:S.exs||null,lots:S.lots,sup:S.sup,smv:S.smv,stf:S.stf,sdb:S.sdb,rvm:S.rvm,rvs:S.rvs,minf:S.minf||{},jrd:S.jrd||{},jri:S.jri||{},lnd:S.lnd||{},rvimp:S.rvimp||null,stfseed:S.stfseed||null,spimp:S.spimp||null,spreset:S.spreset||null,spmig:S.spmig||null,org:S.org||null,usr:S.usr||null,cpend:S.cpend||0}))}catch(e){toast("⚠ الذاكرة ممتلئة — صدّر ملفاتك")}}
+function saveLocal(){clIds();try{localStorage.setItem("wd_state",JSON.stringify({emps:S.emps,emp:S.emp,log:S.log,pin:S.pin,cats:S.cats,stock:S.stock,thr:S.thr,day:S.day,exp:S.exp,freq:S.freq,prev:S.prev,hist:S.hist,bk:S.bk||0,ce:S.ce,cpub:S.cpub||null,ren:S.ren,xp:S.xp,xpd:S.xpd,xpw:S.xpw,apps:S.apps||null,ext:S.ext,exe:S.exe,exs:S.exs||null,lots:S.lots,sup:S.sup,smv:S.smv,stf:S.stf,sdb:S.sdb,rvm:S.rvm,rvs:S.rvs,minf:S.minf||{},jrd:S.jrd||{},jri:S.jri||{},lnd:S.lnd||{},xcf:S.xcf||{},rvimp:S.rvimp||null,stfseed:S.stfseed||null,spimp:S.spimp||null,spreset:S.spreset||null,spmig:S.spmig||null,org:S.org||null,usr:S.usr||null,cpend:S.cpend||0}))}catch(e){toast("⚠ الذاكرة ممتلئة — صدّر ملفاتك")}}
 function dayLbl(v){var p=v.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
 function hasSt(n){return typeof S.stock[n]==="number"}
 function stLeft(n){return hasSt(n)?S.stock[n]:Infinity}
@@ -1365,17 +1376,20 @@ function editXw(name){var m=$("mi");m.inputMode="numeric";
 function lowList(){var cat={};S.cats.forEach(function(c){c.items.forEach(function(i){cat[i]=c.n})});
  return Object.keys(S.stock).filter(function(n){return n in cat&&S.stock[n]<=S.thr}).map(function(n){return{n:n,c:cat[n],q:S.stock[n]}}).sort(function(a,b){return a.q-b.q})}
 function lnOpen(){if(!ACC())return [];return Object.keys(S.lnd||{}).map(function(id){return Object.assign({id:id},S.lnd[id])}).filter(function(l){return !l.ret}).sort(function(a,b){return (a.ts||0)-(b.ts||0)})}
-function bellUpd(){var n=lowList().length+xpList().length+lnOpen().length,b=$("bellc");b.textContent=n;b.hidden=!n;$("bell").classList.toggle("alert",n>0);var c=$("tbBellC");if(c){c.textContent=n;c.hidden=!n}}
+function bellUpd(){var n=lowList().length+xpList().length+lnOpen().length+xcfDays().length,b=$("bellc");b.textContent=n;b.hidden=!n;$("bell").classList.toggle("alert",n>0);var c=$("tbBellC");if(c){c.textContent=n;c.hidden=!n}}
 function showAlerts(){var L=$("alist"),a=lowList(),xl=xpList();L.innerHTML="";
  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
  var xo=xl.filter(function(x){return x.d<=0}).length,so=a.filter(function(x){return x.q<=0}).length;
  var sm=el("div","alsum");
  function tile(cls,ic,lb,n,bad,id){var t=el("button","alt "+cls);t.appendChild(el("span","ic",ic));var w=el("span","tx");w.appendChild(el("b",null,n));w.appendChild(el("small",null,lb));if(bad)w.appendChild(el("small","bad",bad+" منها "+(cls==="xp"?"منتهية":"نافدة")));t.appendChild(w);
   t.onclick=function(){var h=$(id);if(h)h.scrollIntoView({behavior:"smooth",block:"start"})};return t}
- var ln=lnOpen();if(ln.length)sm.appendChild(tile("ln","🤝","مواد عند المندوبين",ln.length,0,"alhl"));
+ var ln=lnOpen(),xd=xcfDays();if(xd.length)sm.appendChild(tile("cf","📒","مصاريف أيام ما تأكدت",xd.length,0,"alhc"));if(ln.length)sm.appendChild(tile("ln","🤝","مواد عند المندوبين",ln.length,0,"alhl"));
  sm.appendChild(tile("xp","⏳","راح تنتهي صلاحيتها",xl.length,xo,"alhx"));sm.appendChild(tile("st","📦","قربت تنفذ من المخزن",a.length,so,"alhs"));L.appendChild(sm);
  function head(cls,id,ic,t,sub,n){var h=el("div","alh "+cls);h.id=id;h.appendChild(el("span","ic",ic));var w=el("span","tx");w.appendChild(el("b",null,t));w.appendChild(el("small",null,sub));h.appendChild(w);h.appendChild(el("span","n",n));L.appendChild(h)}
  function card(cls,ic,name,sub,badge,crit){var r=el("div","alc "+cls+(crit?" crit":""));r.appendChild(el("span","ic",ic));var w=el("span","tx");w.appendChild(el("b",null,name));w.appendChild(el("small",null,sub));r.appendChild(w);r.appendChild(el("span","bd",badge));L.appendChild(r)}
+ if(xd.length){head("cf","alhc","📒","تأكيد المصاريف","أيام بعد ما أكدت إن مصاريفها كاملة",xd.length);
+  xd.forEach(function(d){var o=Object.keys(S.exe||{}).filter(function(k){var e=S.exe[k];return e&&e.date===d&&e.kind!=="in"}).length;card("cf","📒",wdN(d)+" "+dayLbl(d),o?o+" مصروف مسجّل — بعد ما تأكد":"ما مسجّل أي مصروف",null,true);
+   var b=el("button","mini lnr","✓ تأكيد");b.onclick=function(){$("al").hidden=true;if(typeof winGo==="function")winGo("xp");else xOpen();setTimeout(function(){xcfAsk(true)},500)};L.lastChild.appendChild(b)})}
  if(ln.length){head("ln","alhl","🤝","دين للمندوبين","مواد طلعت من المخزن وبعدها ما رجعت",ln.length);
   ln.forEach(function(l){var d=Math.round((Date.now()-(l.ts||0))/864e5);card("ln","🤝",l.i+" × "+l.n,"عند "+l.to+" · من "+dayLbl(l.d)+(l.note?" · "+l.note:""),d>0?"من "+d+" يوم":"اليوم",d>=7);
    var b=el("button","mini lnr","↩ استعادة");b.onclick=function(){$("al").hidden=true;lnRet(l.id)};L.lastChild.appendChild(b)})}
@@ -1543,7 +1557,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="8.1";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="8.2";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -1748,7 +1762,7 @@ $("rsf").onchange=function(){var f=this.files&&this.files[0];if(!f)return;var r=
   sure("استرجاع نسخة "+fd(new Date(o.at))+" · "+ft(new Date(o.at))+(o.org?" — "+o.org:"")+"؟\n📦 "+c.wd+" سجل سحب"+("exe" in st?" · 🧾 "+c.ex+" مصروف":"")+("smv" in st?" · 🏪 "+c.inv+" قائمة":"")+(im.length?" · 📷 "+im.length+" صورة":"")+"\n⚠ ستُستبدل كل البيانات الحالية على هذا الجهاز بالنسخة.",function(){
    var put=im.length&&typeof XU!=="undefined"?im.reduce(function(p,id){return p.then(function(){return XU.imgPut(id,o.imgs[id]).catch(function(){})})},Promise.resolve()):Promise.resolve();
    put.then(function(){
-   try{if(!("ext" in st)){st.ext=S.ext;st.exe=S.exe;st.exs=S.exs}if(!("sup" in st)){st.sup=S.sup;st.smv=S.smv;st.spimp=S.spimp;st.spreset=S.spreset;st.spmig=S.spmig}if(!("org" in st))st.org=S.org;if(!("stf" in st)){st.stf=S.stf;st.sdb=S.sdb;st.stfseed=S.stfseed}if(!("rvm" in st)){st.rvm=S.rvm;st.rvs=S.rvs;st.rvimp=S.rvimp}if(!("jrd" in st)){st.jrd=S.jrd;st.jri=S.jri}if(!("lnd" in st))st.lnd=S.lnd;localStorage.setItem("wd_state",JSON.stringify(st));location.reload()}catch(e){toast("تعذّر الاسترجاع")}})})};
+   try{if(!("ext" in st)){st.ext=S.ext;st.exe=S.exe;st.exs=S.exs}if(!("sup" in st)){st.sup=S.sup;st.smv=S.smv;st.spimp=S.spimp;st.spreset=S.spreset;st.spmig=S.spmig}if(!("org" in st))st.org=S.org;if(!("stf" in st)){st.stf=S.stf;st.sdb=S.sdb;st.stfseed=S.stfseed}if(!("rvm" in st)){st.rvm=S.rvm;st.rvs=S.rvs;st.rvimp=S.rvimp}if(!("jrd" in st)){st.jrd=S.jrd;st.jri=S.jri}if(!("lnd" in st))st.lnd=S.lnd;if(!("xcf" in st))st.xcf=S.xcf;localStorage.setItem("wd_state",JSON.stringify(st));location.reload()}catch(e){toast("تعذّر الاسترجاع")}})})};
  r.readAsText(f)};
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 /* ===== المستخدمون والكلفة ===== */
@@ -2016,7 +2030,7 @@ var FBV="https://www.gstatic.com/firebasejs/12.19.0/";
 /* مشروع Firebase الخاص بالعيادة (هذه معرّفات عامة وليست باسوورد — الحماية برمز الربط السري) */
 var FBCFG={apiKey:"AIzaSyDNQ_O0nhh-FQlm_t2QeXQMi4t8BFMYvPg",authDomain:"sahobat-35dc1.firebaseapp.com",projectId:"sahobat-35dc1",storageBucket:"sahobat-35dc1.firebasestorage.app",messagingSenderId:"408946713435",appId:"1:408946713435:web:9d15ffaa5bb4e0e93df07e"};
 var CL={cfg:null,F:null,db:null,ref:null,mcol:null,base:null,sent:null,ready:false,exists:true,st:"",err:"",ce0:null,lastM:null,lastH:null,uns:[]};
-var CLJ=["emps","pin","cats","thr","day","exp","prev","ce","cpub","ren","xpd","apps","exs","spimp","spreset","spmig","org","stfseed","rvimp","usr","cpend"],CLM=["stock","xp","freq","logm","xpw","ext","exe","lots","sup","smv","stf","sdb","rvm","rvs","minf","jrd","jri","lnd"];
+var CLJ=["emps","pin","cats","thr","day","exp","prev","ce","cpub","ren","xpd","apps","exs","spimp","spreset","spmig","org","stfseed","rvimp","usr","cpend"],CLM=["stock","xp","freq","logm","xpw","ext","exe","lots","sup","smv","stf","sdb","rvm","rvs","minf","jrd","jri","lnd","xcf"];
 var CLD={emps:null,cats:null,day:null,thr:5,exp:false,prev:null,ce:null,cpub:null,ren:[],xpd:30,pin:"",apps:null,exs:null,spimp:null,spreset:null,spmig:null,org:null,stfseed:null,rvimp:null,usr:null,cpend:0};
 function srt(v){if(Array.isArray(v))return v.map(srt);if(v&&typeof v==="object"){var o={};Object.keys(v).sort().forEach(function(k){if(v[k]!==undefined)o[k]=srt(v[k])});return o}return v}
 function sStr(v){return JSON.stringify(srt(v===undefined?null:v))}
@@ -2765,6 +2779,7 @@ function doSave(){var a=num(g("xAmt").value),s=sums();if(!(a>0)||!(X.type||X.pen
 function reallySave(a){var d=new Date(),date=g("xDate").value||tdy(),ty=X.type||NOTYPE,pd=X.pend;
  var e={tid:active(),kind:"out",amount:a,type:ty,icon:iconOf(ty),note:g("xNote").value.trim(),date:date,time:hm(d),ts:Date.now()};if(pd)e.pending=true;if(X.imgs.length)e.imgs=X.imgs.slice();if(X.giver)e.giver=X.giver;if(X.buyer)e.buyer=X.buyer;
  S.exe["e"+rid()]=e;
+ if(XCF.wait&&XCF.wait.d===date){var wd0=XCF.wait.d;XCF.wait=null;var xd=g("xDate");xd.value=tdy();xd.dispatchEvent(new Event("input",{bubbles:true}));xd.dispatchEvent(new Event("change",{bubbles:true}));setTimeout(function(){xcfAsk(true)},900)}
  g("xAmt").value="";g("xNote").value="";X.type=null;X.pend=false;X.imgs=[];X.buyer=null;drawNewThumbs();X.ldate=date;g("xLdate").value=date;commit();
  toast((pd?"⏳ انحفظ كمؤقت: ":"تسجّل ")+fmn(a)+" دينار"+(pd?"\nلا تنسى تكمله من «مصاريف مؤقتة»":" · "+ty)+"\nالباقي "+fmn(sums().rem))}
 g("xSave").onclick=doSave;
@@ -2917,7 +2932,8 @@ g("xPdf").onclick=function(){var T=curT();if(!T)return;var r=rep();
  r.keys.forEach(function(k){s1.rows.push({c:[{t:iconOf(k)+" "+(k===NOTYPE?"مؤقت (غير محدد)":k),b:1},String(r.by[k].c),{t:fmn(r.by[k].v),b:1},Math.round(r.by[k].v/(r.to||1)*100)+"%"]})});
  s1.rows.push({k:"tot",c:["المجموع",String(r.out.length),fmn(r.to),"100%"]});
  var s2={h:"📅 المصاريف يوم بيوم",cols:[{h:"الوقت",w:54},{h:"المصروف"},{h:"المُشتري",w:96},{h:"مُسلِّم المبلغ",w:96},{h:"المبلغ",w:108,a:"l",n:1}],rows:[]},last=null;
- rows.forEach(function(e){if(e.date!==last){last=e.date;var dd=r.dd[e.date];s2.rows.push({k:"grp",c:[wd(e.date)+"  "+dmy(e.date),dd?dd.c+" مصروف · "+fmn(dd.v):"إيداع"]})}
+ var cf0=S.xcf&&S.xcf._from&&S.xcf._from.d;
+ rows.forEach(function(e){if(e.date!==last){last=e.date;var dd=r.dd[e.date],cm=cf0&&e.date>=cf0&&e.date<tdy()?(S.xcf[e.date]?"  ✓ مؤكد":"  ⚠ ما تأكد"):"";s2.rows.push({k:"grp",c:[wd(e.date)+"  "+dmy(e.date)+cm,dd?dd.c+" مصروف · "+fmn(dd.v):"إيداع"]})}
   if(e.kind==="in")s2.rows.push({bg:"#eef8f1",im:e.imgs,cap:dmy(e.date)+" · إيداع بالخزينة · "+fmn(e.amount)+(e.note?" · "+e.note:""),c:[{t:e.time||"",col:"#5f6f7c"},{t:"💰 إيداع بالخزينة",s:e.note||"",b:1,col:OK},e.buyer||"",e.giver||"",{t:"+"+fmn(e.amount),col:OK,b:1}]});
   else s2.rows.push({bg:e.pending?"#fff8eb":"",im:e.imgs,cap:dmy(e.date)+" · "+(e.type===NOTYPE?"مصروف مؤقت":tn(e))+" · "+fmn(e.amount)+(e.note?" · "+e.note:""),c:[{t:e.time||"",col:"#5f6f7c"},{t:(e.type===NOTYPE?"⏳ مؤقت (غير محدد)":(e.icon||iconOf(e.type||"أخرى"))+" "+tn(e)+(e.pending?"  ⏳ مؤقت":"")),s:[e.note,""].filter(Boolean).join(" · "),b:1,col:e.pending?PC:""},e.buyer||D,e.giver||D,{t:fmn(e.amount),b:1}]})});
  s2.rows.push({k:"tot",c:["",{t:"مجموع المصروف ("+r.days.length+" يوم)"},"","",fmn(r.to)]});
@@ -2933,9 +2949,36 @@ g("xPdf").onclick=function(){var T=curT();if(!T)return;var r=rep();
 
 /* ---------- فتح وعرض ---------- */
 function clock(){var d=new Date();g("xClock").textContent=wd(tdy())+" "+dmy(tdy())+" · "+hm(d)}
+/* ===== 8.2v: تأكيد مصاريف اليوم السابق — S.xcf = {"YYYY-MM-DD":{ts,n,v,none?}, _from:{d}}.
+   أول ما ينفتح البرنامج بيوم جديد يعرض مصاريف الأيام اللي ما تأكدت (من _from لأمس) ويسأل «هذا كلشي؟».
+   «بعدين» يأجل لحد باجر (بهذا الجهاز) والأيام تبقى بالتنبيهات. «أضيف مصروف» يحط التاريخ عليه ويرجع يسأل بعد الحفظ. ===== */
+var XCF={snz:"",wait:null,busy:false};
+function dShift(d,k){var p=d.split("-"),x=new Date(+p[0],+p[1]-1,+p[2]+k);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
+function xcfOut(d){return Object.keys(S.exe||{}).map(function(k){return S.exe[k]}).filter(function(e){return e&&e.date===d&&e.kind!=="in"}).sort(function(a,b){return (a.ts||0)-(b.ts||0)})}
+xcfDays=function(){if(!ACC()||!S.ext||!Object.keys(S.ext).length)return [];var C=S.xcf||(S.xcf={}),y=dShift(tdy(),-1);
+ if(!C._from||!C._from.d){C._from={d:y};save()}
+ var L=[],d=C._from.d,n=0;if(d<dShift(y,-13))d=dShift(y,-13);while(d<=y&&n<20){if(!C[d])L.push(d);d=dShift(d,1);n++}return L};
+function xcfMark(d,none){var o=xcfOut(d),v=0;o.forEach(function(e){v+=e.amount||0});S.xcf[d]={ts:Date.now(),n:o.length,v:v};if(none)S.xcf[d].none=1;commit();if(typeof bellUpd==="function")bellUpd()}
+xcfAsk=function(force){if(!ACC()||g("xv").hidden||!g("xm").hidden)return;XCF.busy=false;
+ var L=xcfDays();if(!L.length)return;if(!force&&XCF.snz===tdy())return;var d=L[0];
+ if(XCF.wait&&XCF.wait.d===d&&!force)return;
+ var o=xcfOut(d),v=0;o.forEach(function(e){v+=e.amount||0});XCF.busy=true;
+ var f=el("div",{class:"xcf"});
+ f.appendChild(el("div",{class:"xcf-day"},[el("b",{text:(d===dShift(tdy(),-1)?"أمس ":"")+wd(d)+" "+dmy(d)}),L.length>1?el("small",{text:"وبعده "+(L.length-1)+" يوم ثاني ما تأكد"}):null]));
+ if(o.length){f.appendChild(el("p",{class:"xcf-q",text:"سجّلت "+o.length+" مصروف بمجموع "+fmn(v)+" دينار:"}));
+  var ul=el("div",{class:"xcf-l"});o.forEach(function(e){ul.appendChild(el("div",{class:"xcf-r"+(e.pending?" pd":"")},[el("span",{text:(e.type===NOTYPE?"⏳ مؤقت":(e.icon||iconOf(e.type||"أخرى"))+" "+(e.type||"أخرى"))+(e.note?" · "+e.note:"")}),el("b",{class:"num",text:fmn(e.amount)})]))});f.appendChild(ul);
+  f.appendChild(el("p",{class:"xcf-q b",text:"هل هذا كل اللي انصرف بهذا اليوم؟"}))}
+ else f.appendChild(el("p",{class:"xcf-q b",text:"ما سجّلت أي مصروف بهذا اليوم. صدگ ما صرفتوا شي؟"}));
+ var add=el("button",{type:"button",class:"xcf-add",text:"+ أضيف مصروف نسيته",on:{click:function(){XCF.busy=false;close();XCF.wait={d:d,ts:Date.now()};
+  var x=g("xDate");x.value=d;x.dispatchEvent(new Event("input",{bubbles:true}));x.dispatchEvent(new Event("change",{bubbles:true}));
+  var fm=g("xAmt");try{fm.scrollIntoView({block:"center"})}catch(e){}setTimeout(function(){fm.focus()},80);toast("📅 التاريخ صار "+wd(d)+" "+dmy(d)+"\nسجّل المصروف، وبعدها يرجع يسألك")}}});
+ f.appendChild(add);
+ modal("📒 تأكيد مصاريف يوم سابق",f,[{t:"بعدين",fn:function(){XCF.busy=false;XCF.snz=tdy();toast("يبقى بالتنبيهات 🔔 لحد ما تأكده")}},
+  {t:o.length?"✓ إي، كامل":"✓ إي، ما صرفنا شي",cls:"ok",fn:function(){XCF.busy=false;XCF.wait=null;xcfMark(d,!o.length);toast("✓ تأكدت مصاريف "+wd(d)+" "+dmy(d));setTimeout(function(){xcfAsk(true)},350)}}]);
+ var mb=g("xm").querySelector(".x-mbb");if(mb)mb.addEventListener("click",function(){XCF.busy=false},{once:true})};
 xRender=function(){if(g("xv").hidden)return;if(!S.exs)seed();clock();drawTre();drawPend();drawTypes();drawWho();chk();drawDay();drawAll();drawRep();drawNewThumbs()};
 xOpen=function(){if(!ACC())return;var t=tdy();if(!X.ldate||g("xDate").dataset.day!==t){X.ldate=t;g("xLdate").value=t;g("xDate").value=t;g("xDate").dataset.day=t}
- g("home").hidden=true;g("xv").hidden=false;g("xv").scrollTop=0;xRender();imgFlush()};
+ g("home").hidden=true;g("xv").hidden=false;g("xv").scrollTop=0;xRender();imgFlush();setTimeout(function(){xcfAsk()},450)};
 g("xHome").onclick=function(){g("xv").hidden=true;g("xiv").hidden=true;close();showHome()};
 setInterval(function(){if(!g("xv").hidden)clock()},20000);
 XU={pickImg:pickImg,el:el,fmn:fmn,num:num,amtField:amtField,dmy:dmy,wd:wd,tdy:tdy,iso:iso,shift:shift,modal:modal,close:close,invBox:invBox,viewer:viewer,imgDrop:imgDrop,thumbs:thumbs,imgGet:imgGet,imgPut:function(id,d){IMC[id]=d;return idbPut({id:id,d:d,up:false,t:Date.now()})},imgFlush:imgFlush};
@@ -4043,7 +4086,7 @@ function menuClose(){g("sbMenu").hidden=true}
    winAct(k,fresh): fresh = يفتح البرنامج من أوله (دالة الفتح الأصلية)، وإلا يرجّع النافذة مثل ما هي ويعيد رسمها بـ xRender/spRender/… حتى تتحدث أرقامها. ===== */
 var WN={open:[],sc:{},who:""};
 var OPENER={xp:function(){xOpen()},sp:function(){spOpen()},dv:function(){dvOpen()},rv:function(){rvOpen()},rp:function(){rpOpen()},jd:function(){jdOpen()}};
-var RENDER={xp:function(){xRender()},sp:function(){spRender()},dv:function(){dvRender()},rv:function(){rvRender()},rp:function(){rpRender()},jd:function(){jdRender()}};
+var RENDER={xp:function(){xRender();setTimeout(function(){if(typeof xcfAsk==="function")xcfAsk()},350)},sp:function(){spRender()},dv:function(){dvRender()},rv:function(){rvRender()},rp:function(){rpRender()},jd:function(){jdRender()}};
 function vid(k){for(var i=0;i<SCR.length;i++)if(SCR[i][1]===k)return SCR[i][0];return null}
 function appOf(k){return myApps().filter(function(a){return a.k===k})[0]}
 function wOpen(k){if(WN.open.indexOf(k)<0)WN.open.push(k)}
