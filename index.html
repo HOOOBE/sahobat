@@ -674,6 +674,32 @@ button{border-width:1px;border-radius:12px}
 .lg-ic{display:block;width:76px;height:76px;border-radius:20px;margin:6px auto 10px;box-shadow:0 8px 24px rgba(15,23,42,.18)}
 .lg-n{font-size:24px;font-weight:800;letter-spacing:.3px;direction:ltr}
 .lg-s{color:var(--mut);font-size:14px;margin:2px 0 16px}
+/* 8.3v: شاشة الدخول بتبويبين — الموظفين / الإدارة */
+.lgx{display:flex;flex-direction:column;gap:10px;text-align:start}
+.lgP{display:flex;flex-direction:column;gap:10px}.lgP[hidden]{display:none}
+.lgSeg{display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:14px;padding:4px;gap:4px}
+.lgSeg button{min-height:48px;border:0;background:none;font-weight:800;font-size:17px;border-radius:11px;color:var(--mut);display:flex;gap:8px;align-items:center;justify-content:center;padding:0 8px}
+.lgSeg button[aria-selected="true"]{background:var(--card);color:var(--tx);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+.lgSeg svg.bi{width:18px;height:18px}
+.lgSeg button:focus{outline:none}.lgSeg button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+#login .lgBig{min-height:64px;margin:0;font-size:20px;font-weight:800;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.25;padding:8px 12px}
+#login .lgBig small{font-size:12.5px;font-weight:600;opacity:.75}
+.lgOr{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:13px;margin:2px 0}.lgOr::before,.lgOr::after{content:"";flex:1;height:1px;background:var(--bd)}.lgOr[hidden]{display:none}
+.lgL{display:flex;flex-direction:column;gap:8px}.lgL:empty{display:none}
+.lgRow{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 12px;border-radius:14px;background:var(--card);font-weight:800;font-size:17px;text-align:start;color:var(--tx)}
+.lgRow .t{flex:1;min-width:0;overflow-wrap:anywhere}.lgRow .t small{display:block;font-size:12.5px;color:var(--mut);font-weight:600}
+.lgRow .chev{color:var(--mut);display:flex}.lgRow .chev svg{width:16px;height:16px}
+.lgRow .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;flex:0 0 auto;background:hsl(var(--h) 70% 92%);color:hsl(var(--h) 55% 32%)}
+:root[data-theme="dark"] .lgRow .av{background:hsl(var(--h) 35% 24%);color:hsl(var(--h) 70% 82%)}
+.lgPwT{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.lgPw{display:flex;gap:8px;align-items:stretch;background:var(--bg);border-radius:14px;padding:10px}
+.lgPw input{flex:1;min-width:0;min-height:50px;font-size:18px;border-radius:12px;border:1px solid var(--bd);padding:0 12px;background:var(--card);color:var(--tx);margin:0}
+.lgPw button{min-height:50px;padding:0 18px;font-weight:800;background:var(--ac);color:var(--on);border-color:var(--ac);flex:0 0 auto}
+.lgPw.bad input{border-color:var(--bad)}
+.lgPw.nudge{animation:mbNudge .22s ease}
+@media (prefers-reduced-motion:reduce){.lgPw.nudge{animation:none}}
+.lgFg{margin-top:4px;border:0;background:none;color:var(--mut);font-size:14px;min-height:40px}
+@media (max-width:560px){#login{align-items:flex-start;padding-top:calc(68px + env(safe-area-inset-top,0px))}#login.md .mb{max-height:calc((100vh / var(--zm,1)) - 84px);max-height:calc((100dvh / var(--zm,1)) - 84px)}}
 .hab.lg-ab{box-shadow:none;border:0;border-top:1px solid var(--bd);border-radius:0;margin:16px 0 0;padding:14px 0 0;background:transparent}
 .lg-ab .hab-logo{width:min(200px,65%)}
 #login .mb{max-height:calc((100vh / var(--zm,1)) - 24px);max-height:calc((100dvh / var(--zm,1)) - 24px);overflow-y:auto}
@@ -1145,7 +1171,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجيب آخر نسخة من النت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 8.2v Online<small>شنو الجديد بهذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 8.3v Online<small>شنو الجديد بهذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات اللي تختارها — سوّي نسخة احتياطية قبلها</small></button>
 </div></section>
 </div></div></div>
@@ -1159,7 +1185,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع حتى تغيّر اسمه أو لونه أو أيقونته، أو تحذفه. وبعدها اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.2v Online · ℹ️ شنو الجديد؟</button>
+<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.3v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1281,14 +1307,23 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <img src="icon-192.png" alt="" class="lg-ic" width="76" height="76">
 <div class="lg-n">Manar Derma OS</div>
 <div class="lg-s">برامج العيادة · اختر نوع الدخول</div>
-<button id="lgE" class="go" style="margin-bottom:10px">👷 موظف</button>
-<button id="lgA" style="width:100%;min-height:60px;font-size:20px;font-weight:800">🔒 الإدارة</button>
-<button id="lgU" hidden style="width:100%;min-height:54px;font-size:18px;font-weight:800;margin-top:10px">👤 دخول بالاسم</button>
-<button id="lgR" class="mini" style="margin-top:14px;border:0;background:none;color:var(--mut);font-size:14px">نسيت باسوورد الإدارة؟</button>
+<div class="lgx">
+<div class="lgSeg" id="lgSeg" role="tablist" aria-label="نوع الدخول"><button type="button" role="tab" data-t="e" id="lgTE">👥 الموظفين</button><button type="button" role="tab" data-t="a" id="lgTA">🔒 الإدارة</button></div>
+<div class="lgP" id="lgPE" role="tabpanel" aria-labelledby="lgTE">
+<button id="lgE" type="button" class="go lgBig">دخول موظف<small>بدون باسوورد — للسحوبات والجرد</small></button>
+<div class="lgOr" id="lgEOr" hidden>أو ادخل باسمك</div><div class="lgL" id="lgEU"></div>
+</div>
+<div class="lgP" id="lgPA" role="tabpanel" aria-labelledby="lgTA" hidden>
+<div id="lgAF"><label class="lgPwT" for="lgAP">باسوورد الإدارة</label><div class="lgPw"><input id="lgAP" type="password" autocomplete="current-password" placeholder="اكتب الباسوورد" enterkeyhint="go"><button id="lgA" type="button">دخول</button></div></div>
+<button id="lgA2" type="button" class="go lgBig" hidden></button>
+<div class="lgOr" id="lgAOr" hidden>أو ادخل باسمك</div><div class="lgL" id="lgAU"></div>
+<button id="lgR" type="button" class="mini lgFg">نسيت باسوورد الإدارة؟</button>
+</div>
+</div>
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="شنو الجديد بهذه النسخة؟">8.2v Online · ℹ️ شنو الجديد؟</button>
+<button id="ver" title="شنو الجديد بهذه النسخة؟">8.3v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1313,12 +1348,13 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 8.2v Online</div><div class="vd">تاريخ التحديث: 03/12/2026</div>
+<div class="vh">ℹ️ 8.3v Online</div><div class="vd">تاريخ التحديث: 05/12/2026</div>
 <ul class="vl">
-<li><b>📒 تأكيد مصاريف اليوم السابق:</b> أول ما تفتح «مصاريف العيادة» بيوم جديد، تطلع بنص الشاشة مصاريف أمس اللي سجلتها ويسألك «هل هذا كلشي؟» — «✓ إي، كامل» أو «+ أضيف مصروف نسيته» (التاريخ ينحط تلقائيًا على ذاك اليوم) أو «بعدين».</li>
-<li><b>🔔 الأيام اللي ما تأكدت:</b> تبقى بالتنبيهات لحد ما تأكدها، وإذا ما فتحت البرنامج كم يوم يسألك عليهن يوم يوم. وبتقرير المصاريف PDF كل يوم ينكتب يمه «✓ مؤكد» أو «⚠ ما تأكد».</li>
+<li><b>🔐 شاشة دخول جديدة:</b> تبويبين فوق — «الموظفين» و«الإدارة» — حتى ما يدوس أحد على الدخول الغلط.</li>
+<li><b>👥 الموظفين:</b> زر «دخول موظف» بدون باسوورد، وتحته أسماء الموظفين اللي عندهم باسوورد شخصي.</li>
+<li><b>🔒 الإدارة:</b> خانة الباسوورد صارت بنفس الشاشة (بدون نافذة)، وتحتها حسابات الإدارة بالاسم. والجهاز يتذكر آخر تبويب استخدمته.</li>
 </ul>
-<div class="vold"><b>8.1v Online</b>: دخول الإدارة بدون باسوورد (خاص بالجهاز).<br><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.<br><b>7.7v Online</b>: كشف دين الموظف مرتب حسب الدين وتحته تسديداته.<br><b>7.6v Online</b>: خزنة الأموال الإضافية وسلف الكادر.</div>
+<div class="vold"><b>8.2v Online</b>: تأكيد مصاريف اليوم السابق «هل هذا كلشي؟».<br><b>8.1v Online</b>: دخول الإدارة بدون باسوورد (خاص بالجهاز).<br><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.<br><b>7.7v Online</b>: كشف دين الموظف مرتب حسب الدين وتحته تسديداته.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="off"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1557,7 +1593,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="8.2";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="8.3";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -1811,7 +1847,23 @@ function minfEdit(name){if(!canEdit())return;var U=XU,el=U.el,cur=minfOf(name)||
  U.modal("🖼 «"+name+"»",f,[{t:"💾 حفظ",cls:"ok",fn:function(){var v=nt.value.trim();S.minf=S.minf||{};if(old&&old!==st.im)U.imgDrop([old]);
    if(st.im||v)S.minf[name]={im:st.im||null,nt:v};else delete S.minf[name];save();U.imgFlush();drawAcc();upd();toast("✔ انحفظت صورة وملاحظة «"+name+"»")}},
   {t:"إلغاء",fn:function(){if(st.im&&st.im!==old)U.imgDrop([st.im])}}])}
-function lgUpd(){var b=$("lgU");if(b)b.hidden=!uList().some(function(u){return !u.off})}
+/* 8.3v: شاشة الدخول بتبويبين (الموظفين / الإدارة). التبويب الأخير ينحفظ بالجهاز (wd_lgt). */
+var LGS="";
+function lgTab(t,foc){t=t==="a"?"a":"e";try{localStorage.setItem("wd_lgt",t)}catch(e){}
+ [["e","lgTE","lgPE"],["a","lgTA","lgPA"]].forEach(function(x){var on=x[0]===t;$(x[1]).setAttribute("aria-selected",on?"true":"false");$(x[1]).tabIndex=on?0:-1;$(x[2]).hidden=!on});
+ if(foc&&t==="a"&&!$("lgAF").hidden)setTimeout(function(){try{$("lgAP").focus({preventScroll:true})}catch(e){}},60)}
+function lgTabGet(){try{return localStorage.getItem("wd_lgt")==="a"?"a":"e"}catch(e){return "e"}}
+function lgUpd(){if(!$("lgEU"))return;var L=uList().filter(function(u){return !u.off}),np=!!(S.ce&&npGet()),
+  sig=JSON.stringify([L.map(function(u){return [u.id,u.n,u.r]}),!!S.ce,np]);if(sig===LGS)return;LGS=sig;
+ [["emp","lgEU","lgEOr"],["acc","lgAU","lgAOr"]].forEach(function(x){var box=$(x[1]),A=L.filter(function(u){return (u.r==="acc"?"acc":"emp")===x[0]});box.textContent="";$(x[2]).hidden=!A.length;
+  A.forEach(function(u){var r=document.createElement("button");r.type="button";r.className="lgRow";
+   var av=document.createElement("span");av.className="av";av.textContent=String(u.n||"?").replace(/^د\.\s*/,"").charAt(0);av.style.setProperty("--h",nmHue(u.n));
+   var t=document.createElement("span");t.className="t";t.textContent=u.n;var sm=document.createElement("small");sm.textContent=(u.r==="acc"?"إدارة":"موظف")+" · باسوورد شخصي";t.appendChild(sm);
+   var ch=document.createElement("span");ch.className="chev";ch.innerHTML=typeof biSvg==="function"?biSvg("chevron-left"):"‹";
+   r.appendChild(av);r.appendChild(t);r.appendChild(ch);r.addEventListener("click",function(){lgUser(u.id)});box.appendChild(r)})});
+ var b2=$("lgA2");$("lgAF").hidden=!S.ce||np;b2.hidden=!!S.ce&&!np;$("lgR").hidden=!S.ce;
+ if(!S.ce)b2.innerHTML="اختيار باسوورد الإدارة<small>أول دخول للإدارة بهذا البرنامج</small>";
+ else if(np)b2.innerHTML="دخول الإدارة<small>هذا الجهاز ما يطلب باسوورد</small>"}
 function PC(){return ACC()?S.cost:(S.cpub||{})}
 function chOf(n){var v=PC()[n];if(typeof v==="number")return [["0000-00-00",v]];return Array.isArray(v)&&v.length?v:null}
 function uc(n){if(!ACC()&&!S.xall)return null;var h=chOf(n);return h?h[h.length-1][1]:null}
@@ -1876,20 +1928,29 @@ function renCost(a,b){if(CK()){if(a in S.cost){S.cost[b]=S.cost[a];delete S.cost
 function applyRen(){if(!S.ren||!S.ren.length)return;S.ren.forEach(function(r){if(r[0] in S.cost){S.cost[r[1]]=S.cost[r[0]];delete S.cost[r[0]]}svRen(r[0],r[1])});S.ren=[];saveCost()}
 function pwDlg(msg,cb){var i=$("mi");PWF=true;dlg(msg,"",true,function(v){i.type="text";i.setAttribute("autocomplete","off");cb(v)})}
 function enter(role){S.role=role;S.edit=false;$("login").hidden=true;renderAll();upd();drawLog();xpSync();sysNotify(false);if("Notification" in window&&Notification.permission==="granted")xpRegPeriodic();var l=xpList();if(l.length)setTimeout(function(){toast("⏳ "+l.length+" مادة قريبة الانتهاء أو منتهية — اضغط 🔔")},600);showHome()}
-function showLogin(){$("home").hidden=true;$("sv").hidden=true;$("dv").hidden=true;$("rv").hidden=true;$("lotm").hidden=true;$("xv").hidden=true;$("xm").hidden=true;$("xiv").hidden=true;$("apm").hidden=true;S.hmEd=false;S.role=null;S.cost={};S.key=null;S.edit=false;$("hs").hidden=true;$("cm").hidden=true;$("rp").hidden=true;$("jd").hidden=true;S.uid=null;lgUpd();$("login").hidden=false}
+function showLogin(){$("home").hidden=true;$("sv").hidden=true;$("dv").hidden=true;$("rv").hidden=true;$("lotm").hidden=true;$("xv").hidden=true;$("xm").hidden=true;$("xiv").hidden=true;$("apm").hidden=true;S.hmEd=false;S.role=null;S.cost={};S.key=null;S.edit=false;$("hs").hidden=true;$("cm").hidden=true;$("rp").hidden=true;$("jd").hidden=true;S.uid=null;LGS="";lgUpd();var ap=$("lgAP");if(ap){ap.value="";ap.parentNode.classList.remove("bad")}lgTab(lgTabGet());$("login").hidden=false}
 $("lgE").onclick=function(){enter("emp")};
 /* 8.1v: دخول الإدارة بدون باسوورد — خاص بالجهاز: الباسوورد ينحفظ بهذا الجهاز بس (wd_apw) وزر «الإدارة» يدخل بيه مباشرة.
    ما ينحذف شي: الكلف تبقى مشفرة بنفس الباسوورد، والأجهزة الثانية تبقى تطلبه. يتطفى من الإعدادات. */
 function npGet(){try{return localStorage.getItem("wd_apw")||""}catch(e){return ""}}
 function npSet(p){try{if(p)localStorage.setItem("wd_apw",p);else localStorage.removeItem("wd_apw")}catch(e){}}
 function accIn(){if(S.cpend&&S.cpub)S.cost=JSON.parse(JSON.stringify(S.cpub));S.cpend=0;applyRen();enter("acc");saveCost()}
-$("lgA").onclick=function(){
- var np=npGet();if(S.ce&&np){tryPw(np).then(function(ok){if(ok){accIn();toast("أهلًا بالإدارة 🧮");return}npSet("");toast("الباسوورد المحفوظ بهذا الجهاز ما يشتغل (يمكن تغيّر) — اكتبه مرة وحدة");$("lgA").click()});return}
+function lgAdmin(){
+ var np=npGet();if(S.ce&&np){toast("جارِ الدخول...");tryPw(np).then(function(ok){if(ok){accIn();toast("أهلًا بالإدارة 🧮");return}npSet("");LGS="";lgUpd();lgTab("a",true);toast("الباسوورد المحفوظ بهذا الجهاز ما يشتغل (يمكن تغيّر) — اكتبه مرة وحدة")});return}
  if(!S.ce){pwDlg("أول دخول للمحاسب — اختر باسوورد (4 أحرف أو أكثر):",function(p){if(p===null)return;p=p.trim();if(p.length<4){toast("الباسوورد قصير");return}
    pwDlg("أعد كتابة الباسوورد للتأكيد:",function(p2){if(p2===null)return;if(p2.trim()!==p){toast("الباسوورد غير متطابق");return}
-    setPw(p).then(function(){enter("acc");toast("✔ تم حفظ باسوورد الإدارة\nلا تنساه — لا يمكن استرجاعه")})})});return}
- pwDlg("باسوورد الإدارة:",function(p){if(p===null)return;toast("جارِ التحقق...");
-  tryPw(p).then(function(ok){if(!ok){toast("❌ الباسوورد غير صحيح");return}accIn();toast("أهلًا بالإدارة 🧮")})})};
+    setPw(p).then(function(){LGS="";enter("acc");toast("✔ تم حفظ باسوورد الإدارة\nلا تنساه — لا يمكن استرجاعه")})})});return}
+ var i=$("lgAP"),w=i.parentNode,p=i.value;
+ var bad=function(m){w.classList.add("bad");w.classList.remove("nudge");void w.offsetWidth;w.classList.add("nudge");toast(m);try{i.focus()}catch(e){}};
+ if(!p){bad("اكتب باسوورد الإدارة");return}
+ toast("جارِ التحقق...");$("lgA").disabled=true;
+ tryPw(p).then(function(ok){$("lgA").disabled=false;if(!ok){i.value="";bad("❌ الباسوورد غير صحيح");return}i.value="";w.classList.remove("bad");accIn();toast("أهلًا بالإدارة 🧮")},function(){$("lgA").disabled=false;bad("صار خطأ — جرّب مرة ثانية")})}
+$("lgA").onclick=lgAdmin;$("lgA2").onclick=lgAdmin;
+$("lgAP").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();lgAdmin()}});
+$("lgAP").addEventListener("input",function(){this.parentNode.classList.remove("bad")});
+$("lgTE").onclick=function(){lgTab("e")};$("lgTA").onclick=function(){lgTab("a",true)};
+$("lgSeg").addEventListener("keydown",function(e){if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();var t=$("lgPE").hidden?"e":"a";lgTab(t);$(t==="a"?"lgTA":"lgTE").focus()}});
+lgTab(lgTabGet());
 $("sysNp").onclick=function(){if(!ACC()||S.uid)return;
  if(npGet()){sure("ترجع تطلب باسوورد الإدارة بهذا الجهاز؟\n(الباسوورد نفسه ما يتغير)",function(){npSet("");toast("🔒 رجع يطلب الباسوورد بهذا الجهاز")});return}
  pwDlg("حتى يدخل زر «الإدارة» بدون باسوورد بهذا الجهاز، اكتب الباسوورد الحالي مرة وحدة:\n(ما ينحذف أي شي، والأجهزة الثانية تبقى تطلبه)",function(p){if(p===null)return;
@@ -2578,11 +2639,8 @@ function uForm(id){var el=XU.el,u=id&&S.usr&&S.usr[id]?JSON.parse(JSON.stringify
  btns.push({t:"رجوع",fn:function(){setTimeout(uMgr,0)}});
  XU.modal(id?"✎ تعديل المستخدم":"＋ مستخدم جديد",f,btns)}
 $("sysUs").onclick=function(){uMgr()};
-$("lgU").onclick=function(){var el=XU.el,f=el("div",{class:"us-l"}),L=uList().filter(function(u){return !u.off});
- L.forEach(function(u){var r=el("button",{type:"button",class:"us-r"}),av=el("span",{class:"us-a",text:String(u.n||"?").replace(/^د\.\s*/,"").charAt(0)});av.style.setProperty("--h",nmHue(u.n));r.appendChild(av);
-  r.appendChild(el("span",{class:"us-t"},[document.createTextNode(u.n),el("small",{text:u.r==="acc"?"🔒 إدارة":"👷 موظف"})]));
-  r.addEventListener("click",function(){XU.close();pwDlg("باسوورد «"+u.n+"»:",function(p){if(p===null)return;uHash(p.trim(),u.s,u.a).then(function(h){if(h!==u.h){toast("❌ الباسوورد غير صحيح");return}uEnter(u.id)})})});f.appendChild(r)});
- XU.modal("👤 دخول بالاسم",f,[{t:"رجوع"}])};
+function lgUser(id){var u=S.usr&&S.usr[id];if(!u||u.off)return;
+ pwDlg("باسوورد «"+u.n+"»:",function(p){if(p===null)return;uHash(p.trim(),u.s,u.a).then(function(h){if(h!==u.h){toast("❌ الباسوورد غير صحيح");return}uEnter(id)})})}
 function uEnter(id){var u=S.usr&&S.usr[id];if(!u||u.off)return;S.uid=id;S.key=null;
  if(u.r==="acc")S.cost=u.p&&u.p.cost&&S.cpub?JSON.parse(JSON.stringify(S.cpub)):{};else{S.cost={};if((S.emps||[]).indexOf(u.n)>-1)S.emp=u.n}
  enter(u.r==="acc"?"acc":"emp");toast("أهلًا "+u.n+" 👋")}
