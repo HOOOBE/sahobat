@@ -288,100 +288,100 @@ button.flash{animation:flash .5s ease-out}
 #homeb{min-height:44px;padding:4px 12px;font-size:22px}
 
 /* ===== مصاريف العيادة (3.1v) ===== */
-:is(#xv,#sv,#dv,#rv,#rp,#jd){position:fixed;inset:0;z-index:16;background:var(--bg);overflow-y:auto;--acs:color-mix(in srgb,var(--ac) 14%,var(--card));--out:var(--bad);--in:var(--ok);--xsh:0 1px 2px rgba(10,40,42,.06),0 6px 20px rgba(10,40,42,.06)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .xw{max-width:1180px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top,0px)) 16px calc(40px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) button{min-height:44px;padding:4px 14px;border-width:1px;border-radius:12px;font-size:15px;font-weight:700}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-brand{flex:1 1 180px;min-width:0}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-brand h1{font-size:22px;margin:0;font-weight:800}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-brand div{color:var(--mut);font-size:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tre{background:var(--ac);color:var(--on);border-radius:20px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;box-shadow:var(--xsh)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-lbl{font-size:13px;opacity:.85;font-weight:600}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tsel{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tsel select{font:inherit;background:color-mix(in srgb,var(--on) 16%,transparent);border:1px solid color-mix(in srgb,var(--on) 35%,transparent);border-radius:10px;padding:6px 10px;font-weight:800;font-size:18px;max-width:100%;color:var(--on)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tsel option{color:#13211f;background:#fff}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tdate{font-size:14px;opacity:.9}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-big{font-size:clamp(34px,7vw,48px);font-weight:800;line-height:1.15;margin-top:10px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-big small{font-size:16px;font-weight:600;opacity:.85;margin-inline-start:6px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-big.neg{text-decoration:underline wavy}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-bar{height:8px;border-radius:99px;background:color-mix(in srgb,var(--on) 22%,transparent);overflow:hidden;margin-top:12px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-bar b{display:block;height:100%;background:var(--on);border-radius:99px;transition:width .4s}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-meta div{background:color-mix(in srgb,var(--on) 12%,transparent);border-radius:14px;padding:10px 12px;min-width:0}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-meta b{display:block;font-size:19px;font-weight:700;overflow-wrap:anywhere}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tact{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tact button{border:1px solid color-mix(in srgb,var(--on) 40%,transparent);background:color-mix(in srgb,var(--on) 10%,transparent);color:var(--on)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tact button.pri{background:var(--on);color:var(--ac);border-color:var(--on)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-meta b{white-space:nowrap;overflow-wrap:normal;font-size:clamp(14px,1.6vw + 6px,19px)}
-@media (max-width:900px){:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tre{grid-template-columns:minmax(0,1fr)}:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-meta div{padding:10px 8px}}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
-@media (max-width:860px){:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-cols{grid-template-columns:minmax(0,1fr)}}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:18px;box-shadow:var(--xsh);min-width:0}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-card h2{font-size:17px;font-weight:800;margin:0 0 12px;color:var(--tx)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-card h3{font-size:14px;color:var(--mut);margin:16px 0 8px;font-weight:600}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-amt{display:flex;align-items:center;border:2px solid var(--bd);border-radius:16px;background:var(--bg);padding:4px 14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-amt:focus-within{border-color:var(--ac)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-amt input{flex:1;min-width:0;border:0;background:transparent;color:var(--tx);font:inherit;font-size:32px;font-weight:800;padding:8px 0;outline:none;text-align:right;direction:ltr}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-amt span{color:var(--mut);font-weight:600}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-quick button{min-height:38px;padding:0 12px;font-size:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-quick button.clr{color:var(--mut)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-types{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-ty{display:flex;align-items:center;gap:8px;min-height:52px;border:1.5px solid var(--bd);background:var(--card);border-radius:14px;padding:6px 10px;text-align:start;font-weight:600;font-size:14px;line-height:1.3}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-ty .e{font-size:20px;flex:none}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-ty.on{border-color:var(--ac);background:var(--acs);box-shadow:inset 0 0 0 1px var(--ac)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-ty.add{border-style:dashed;color:var(--mut);justify-content:center}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-chosen{margin-top:10px;font-size:14px;color:var(--mut);min-height:22px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-chosen b{color:var(--ac)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-row2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;margin-top:6px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-fld,#xm .x-fld{width:100%;font:inherit;font-size:16px;color:var(--tx);border:1.5px solid var(--bd);background:var(--bg);border-radius:12px;padding:11px 12px;min-height:48px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-go{width:100%;margin-top:14px;min-height:58px;border:0;border-radius:16px;background:var(--ac);color:var(--on);font-size:19px;font-weight:800}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-go:disabled{opacity:.45;cursor:not-allowed}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-after{font-size:14px;color:var(--mut);text-align:center;margin-top:8px;min-height:22px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-daynav{display:flex;gap:6px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-daynav input{flex:1 1 140px;min-width:0}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-daynav button{font-size:14px;padding:0 12px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-daysum{display:flex;justify-content:space-between;align-items:baseline;background:var(--bg);border-radius:14px;padding:10px 14px;margin-bottom:6px;gap:8px;flex-wrap:wrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-daysum b{font-size:22px;color:var(--out)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:10px 2px;border-bottom:1px solid var(--bd)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it:last-child{border-bottom:0}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .e{width:40px;height:40px;border-radius:12px;background:var(--bg);display:grid;place-items:center;font-size:19px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .t{font-weight:600;overflow-wrap:anywhere}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .s{font-size:13px;color:var(--mut);overflow-wrap:anywhere}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .a{font-weight:700;font-size:17px;color:var(--out)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it.in .a{color:var(--in)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .x{border:0;background:transparent;color:var(--mut);min-width:36px;min-height:36px;padding:0;font-size:16px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-empty{text-align:center;color:var(--mut);padding:26px 10px;font-size:15px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mut);flex:1 1 170px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf label input{flex:1;min-width:0}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf .x-rtl{flex:1 1 100%}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf select{flex:1;min-width:0;font-weight:700;appearance:auto}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rnote{margin:-4px 0 12px;font-size:14px;font-weight:700;color:var(--ac)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf button{min-height:48px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf button.pri{background:var(--ac);color:var(--on);border-color:var(--ac)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}
-@media (max-width:860px){:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rgrid{grid-template-columns:minmax(0,1fr)}}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tb{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:4px 10px;align-items:center;font-size:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tb .n{font-weight:600;overflow-wrap:anywhere}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tb .tr{height:12px;border-radius:6px;background:var(--bg);overflow:hidden}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tb .tr b{display:block;height:100%;background:var(--ac);border-radius:6px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tb .v{font-weight:700;text-align:end;white-space:nowrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tb .v small{color:var(--mut);font-weight:500;margin-inline-start:4px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tw{overflow-x:auto}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) table{width:100%;border-collapse:collapse;font-size:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) th,:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) td{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:start;white-space:nowrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) th{color:var(--mut);font-weight:600;font-size:13px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) td.r,:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) th.r{text-align:end}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) tfoot td{font-weight:700;border-bottom:0;border-top:2px solid var(--bd)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tot{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tot div{flex:1 1 140px;background:var(--bg);border-radius:14px;padding:10px 14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tot span{display:block;font-size:13px;color:var(--mut)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-tot b{font-size:20px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-hero0{text-align:center;padding:30px 18px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-hero0 p{color:var(--mut);margin:0 auto 16px;max-width:42ch}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-hero0 .x-go{max-width:320px}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph){position:fixed;inset:0;z-index:16;background:var(--bg);overflow-y:auto;--acs:color-mix(in srgb,var(--ac) 14%,var(--card));--out:var(--bad);--in:var(--ok);--xsh:0 1px 2px rgba(10,40,42,.06),0 6px 20px rgba(10,40,42,.06)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .xw{max-width:1180px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top,0px)) 16px calc(40px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) button{min-height:44px;padding:4px 14px;border-width:1px;border-radius:12px;font-size:15px;font-weight:700}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .num{font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-brand{flex:1 1 180px;min-width:0}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-brand h1{font-size:22px;margin:0;font-weight:800}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-brand div{color:var(--mut);font-size:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tre{background:var(--ac);color:var(--on);border-radius:20px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;box-shadow:var(--xsh)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-lbl{font-size:13px;opacity:.85;font-weight:600}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tsel{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tsel select{font:inherit;background:color-mix(in srgb,var(--on) 16%,transparent);border:1px solid color-mix(in srgb,var(--on) 35%,transparent);border-radius:10px;padding:6px 10px;font-weight:800;font-size:18px;max-width:100%;color:var(--on)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tsel option{color:#13211f;background:#fff}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tdate{font-size:14px;opacity:.9}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-big{font-size:clamp(34px,7vw,48px);font-weight:800;line-height:1.15;margin-top:10px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-big small{font-size:16px;font-weight:600;opacity:.85;margin-inline-start:6px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-big.neg{text-decoration:underline wavy}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-bar{height:8px;border-radius:99px;background:color-mix(in srgb,var(--on) 22%,transparent);overflow:hidden;margin-top:12px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-bar b{display:block;height:100%;background:var(--on);border-radius:99px;transition:width .4s}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-meta div{background:color-mix(in srgb,var(--on) 12%,transparent);border-radius:14px;padding:10px 12px;min-width:0}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-meta b{display:block;font-size:19px;font-weight:700;overflow-wrap:anywhere}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tact{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tact button{border:1px solid color-mix(in srgb,var(--on) 40%,transparent);background:color-mix(in srgb,var(--on) 10%,transparent);color:var(--on)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tact button.pri{background:var(--on);color:var(--ac);border-color:var(--on)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-meta b{white-space:nowrap;overflow-wrap:normal;font-size:clamp(14px,1.6vw + 6px,19px)}
+@media (max-width:900px){:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tre{grid-template-columns:minmax(0,1fr)}:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-meta div{padding:10px 8px}}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+@media (max-width:860px){:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-cols{grid-template-columns:minmax(0,1fr)}}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:18px;box-shadow:var(--xsh);min-width:0}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-card h2{font-size:17px;font-weight:800;margin:0 0 12px;color:var(--tx)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-card h3{font-size:14px;color:var(--mut);margin:16px 0 8px;font-weight:600}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-amt{display:flex;align-items:center;border:2px solid var(--bd);border-radius:16px;background:var(--bg);padding:4px 14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-amt:focus-within{border-color:var(--ac)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-amt input{flex:1;min-width:0;border:0;background:transparent;color:var(--tx);font:inherit;font-size:32px;font-weight:800;padding:8px 0;outline:none;text-align:right;direction:ltr}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-amt span{color:var(--mut);font-weight:600}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-quick button{min-height:38px;padding:0 12px;font-size:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-quick button.clr{color:var(--mut)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-types{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-ty{display:flex;align-items:center;gap:8px;min-height:52px;border:1.5px solid var(--bd);background:var(--card);border-radius:14px;padding:6px 10px;text-align:start;font-weight:600;font-size:14px;line-height:1.3}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-ty .e{font-size:20px;flex:none}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-ty.on{border-color:var(--ac);background:var(--acs);box-shadow:inset 0 0 0 1px var(--ac)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-ty.add{border-style:dashed;color:var(--mut);justify-content:center}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-chosen{margin-top:10px;font-size:14px;color:var(--mut);min-height:22px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-chosen b{color:var(--ac)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-row2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;margin-top:6px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-fld,#xm .x-fld{width:100%;font:inherit;font-size:16px;color:var(--tx);border:1.5px solid var(--bd);background:var(--bg);border-radius:12px;padding:11px 12px;min-height:48px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-go{width:100%;margin-top:14px;min-height:58px;border:0;border-radius:16px;background:var(--ac);color:var(--on);font-size:19px;font-weight:800}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-go:disabled{opacity:.45;cursor:not-allowed}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-after{font-size:14px;color:var(--mut);text-align:center;margin-top:8px;min-height:22px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-daynav{display:flex;gap:6px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-daynav input{flex:1 1 140px;min-width:0}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-daynav button{font-size:14px;padding:0 12px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-daysum{display:flex;justify-content:space-between;align-items:baseline;background:var(--bg);border-radius:14px;padding:10px 14px;margin-bottom:6px;gap:8px;flex-wrap:wrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-daysum b{font-size:22px;color:var(--out)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:10px 2px;border-bottom:1px solid var(--bd)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it:last-child{border-bottom:0}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .e{width:40px;height:40px;border-radius:12px;background:var(--bg);display:grid;place-items:center;font-size:19px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .t{font-weight:600;overflow-wrap:anywhere}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .s{font-size:13px;color:var(--mut);overflow-wrap:anywhere}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .a{font-weight:700;font-size:17px;color:var(--out)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it.in .a{color:var(--in)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .x{border:0;background:transparent;color:var(--mut);min-width:36px;min-height:36px;padding:0;font-size:16px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-empty{text-align:center;color:var(--mut);padding:26px 10px;font-size:15px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mut);flex:1 1 170px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf label input{flex:1;min-width:0}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf .x-rtl{flex:1 1 100%}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf select{flex:1;min-width:0;font-weight:700;appearance:auto}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rnote{margin:-4px 0 12px;font-size:14px;font-weight:700;color:var(--ac)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf button{min-height:48px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf button.pri{background:var(--ac);color:var(--on);border-color:var(--ac)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}
+@media (max-width:860px){:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rgrid{grid-template-columns:minmax(0,1fr)}}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tb{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:4px 10px;align-items:center;font-size:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tb .n{font-weight:600;overflow-wrap:anywhere}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tb .tr{height:12px;border-radius:6px;background:var(--bg);overflow:hidden}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tb .tr b{display:block;height:100%;background:var(--ac);border-radius:6px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tb .v{font-weight:700;text-align:end;white-space:nowrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tb .v small{color:var(--mut);font-weight:500;margin-inline-start:4px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tw{overflow-x:auto}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) table{width:100%;border-collapse:collapse;font-size:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) th,:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) td{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:start;white-space:nowrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) th{color:var(--mut);font-weight:600;font-size:13px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) td.r,:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) th.r{text-align:end}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) tfoot td{font-weight:700;border-bottom:0;border-top:2px solid var(--bd)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tot{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tot div{flex:1 1 140px;background:var(--bg);border-radius:14px;padding:10px 14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tot span{display:block;font-size:13px;color:var(--mut)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-tot b{font-size:20px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-hero0{text-align:center;padding:30px 18px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-hero0 p{color:var(--mut);margin:0 auto 16px;max-width:42ch}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-hero0 .x-go{max-width:320px}
 #xm .mb{max-height:calc((100vh / var(--zm,1)) - 32px);overflow-y:auto;display:flex;flex-direction:column;gap:12px;max-width:440px}
 #xm h3{margin:0;font-size:18px}
 #xm label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--mut);font-weight:600}
@@ -399,50 +399,50 @@ button.flash{animation:flash .5s ease-out}
 #xm .x-tyr button{min-height:44px;padding:0;border-width:1px;border-radius:10px;color:var(--bad)}
 #xm .x-addt{min-height:44px;border-style:dashed;border-width:1px;font-weight:700}
 /* 3.3v: مؤقت + صور الفواتير */
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pend{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;margin-top:10px;text-align:start;border:1.5px dashed var(--bd);background:var(--card);border-radius:14px;padding:10px 14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pend b{font-size:15px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pend span{font-size:13px;color:var(--mut);font-weight:500}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pend.on{border-style:solid;border-color:var(--pc);background:var(--pbg);box-shadow:inset 0 0 0 1px var(--pc)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pend.on b{color:var(--pc)}
-:is(#xv,#sv,#dv,#rv,#rp,#jd),#xm{--pc:#b45309;--pbg:#fff4e0}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(#xv,#sv,#dv,#rv,#rp,#jd),:root:not([data-theme="light"]) #xm{--pc:#f5b25a;--pbg:#3a2a12}}
-:root[data-theme="dark"] :is(#xv,#sv,#dv,#rv,#rp,#jd),:root[data-theme="dark"] #xm{--pc:#f5b25a;--pbg:#3a2a12}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-inv,#xm .x-inv{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--bg)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-invl,#xm .x-invl{font-weight:700;font-size:14px;flex:1 1 100%}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-inv button,#xm .x-inv button{min-height:44px;padding:0 14px;font-size:15px;font-weight:700;border-width:1px;border-radius:12px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-th,#xm .x-th{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-th:empty,#xm .x-th:empty{display:none}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pend{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;margin-top:10px;text-align:start;border:1.5px dashed var(--bd);background:var(--card);border-radius:14px;padding:10px 14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pend b{font-size:15px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pend span{font-size:13px;color:var(--mut);font-weight:500}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pend.on{border-style:solid;border-color:var(--pc);background:var(--pbg);box-shadow:inset 0 0 0 1px var(--pc)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pend.on b{color:var(--pc)}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#xm{--pc:#b45309;--pbg:#fff4e0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),:root:not([data-theme="light"]) #xm{--pc:#f5b25a;--pbg:#3a2a12}}
+:root[data-theme="dark"] :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),:root[data-theme="dark"] #xm{--pc:#f5b25a;--pbg:#3a2a12}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-inv,#xm .x-inv{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--bg)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-invl,#xm .x-invl{font-weight:700;font-size:14px;flex:1 1 100%}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-inv button,#xm .x-inv button{min-height:44px;padding:0 14px;font-size:15px;font-weight:700;border-width:1px;border-radius:12px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-th,#xm .x-th{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-th:empty,#xm .x-th:empty{display:none}
 .x-tm{position:relative;width:64px;height:64px;border-radius:10px;overflow:hidden;background:var(--card);border:1px solid var(--bd);flex:none}
 .x-tm img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
 .x-tm button{position:absolute;top:2px;inset-inline-end:2px;width:24px;height:24px;min-height:0!important;padding:0!important;border-radius:50%!important;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:12px;line-height:24px}
 .x-tm .ld{display:grid;place-items:center;width:100%;height:100%;font-size:12px;color:var(--mut)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it{cursor:pointer;border-radius:12px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it{cursor:pointer;border-radius:12px}
 /* 3.9v: أزرار تعديل وحذف واضحة + كل المصاريف */
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it{grid-template-columns:40px minmax(0,1fr) auto}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .acts{grid-column:2/-1;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-start}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .acts button{min-height:36px;padding:0 12px;font-size:14px;font-weight:700;border:1px solid var(--bd);background:var(--card);border-radius:10px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .acts .dl{color:var(--bad)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-seg{display:flex;background:var(--bg);border-radius:14px;padding:4px;gap:4px;margin-bottom:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-seg button{flex:1;border:0;background:transparent;min-height:42px;border-radius:10px;font-weight:700;color:var(--mut)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-af{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:10px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-af #xAQ{grid-column:1/-1}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-af select{appearance:auto;min-width:0}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-afc{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-dh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:14px 0 2px;padding:6px 10px;border-radius:10px;background:var(--bg);font-weight:800;font-size:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-dh b{color:var(--out)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-more{width:100%;margin-top:10px;border-style:dashed}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it:hover{background:color-mix(in srgb,var(--ac) 5%,transparent)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it.pd .e{background:var(--pbg)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .bdg{display:inline-block;font-size:12px;font-weight:800;color:var(--pc);background:var(--pbg);border-radius:999px;padding:1px 8px;margin-inline-start:6px;vertical-align:middle}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-it .iv{border:1px solid var(--bd);background:var(--card);min-width:40px;min-height:36px;padding:0 8px;font-size:15px;border-radius:10px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pbox{background:var(--pbg);border:1.5px solid var(--pc);border-radius:20px;padding:14px 16px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pbox h2{margin:0 0 4px;font-size:16px;font-weight:800;color:var(--pc)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pbox p{margin:0 0 10px;font-size:14px;color:var(--mut)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pl{display:flex;flex-direction:column;gap:6px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pl button{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:start;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 12px;min-height:48px;font-weight:600}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pl button small{display:block;color:var(--mut);font-weight:500;font-size:13px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-pl button b{color:var(--out);white-space:nowrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it{grid-template-columns:40px minmax(0,1fr) auto}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .acts{grid-column:2/-1;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-start}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .acts button{min-height:36px;padding:0 12px;font-size:14px;font-weight:700;border:1px solid var(--bd);background:var(--card);border-radius:10px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .acts .dl{color:var(--bad)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-seg{display:flex;background:var(--bg);border-radius:14px;padding:4px;gap:4px;margin-bottom:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-seg button{flex:1;border:0;background:transparent;min-height:42px;border-radius:10px;font-weight:700;color:var(--mut)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-seg button.on{background:var(--card);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-af{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:10px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-af #xAQ{grid-column:1/-1}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-af select{appearance:auto;min-width:0}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-afc{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-dh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:14px 0 2px;padding:6px 10px;border-radius:10px;background:var(--bg);font-weight:800;font-size:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-dh b{color:var(--out)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-more{width:100%;margin-top:10px;border-style:dashed}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it:hover{background:color-mix(in srgb,var(--ac) 5%,transparent)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it.pd .e{background:var(--pbg)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .bdg{display:inline-block;font-size:12px;font-weight:800;color:var(--pc);background:var(--pbg);border-radius:999px;padding:1px 8px;margin-inline-start:6px;vertical-align:middle}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-it .iv{border:1px solid var(--bd);background:var(--card);min-width:40px;min-height:36px;padding:0 8px;font-size:15px;border-radius:10px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pbox{background:var(--pbg);border:1.5px solid var(--pc);border-radius:20px;padding:14px 16px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pbox h2{margin:0 0 4px;font-size:16px;font-weight:800;color:var(--pc)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pbox p{margin:0 0 10px;font-size:14px;color:var(--mut)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pl{display:flex;flex-direction:column;gap:6px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pl button{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:start;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 12px;min-height:48px;font-weight:600}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pl button small{display:block;color:var(--mut);font-weight:500;font-size:13px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-pl button b{color:var(--out);white-space:nowrap}
 #xm select.x-fld{appearance:auto}
 #xm .x-ck{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:var(--pbg);color:var(--tx);font-weight:600}
 #xm .x-ck input{width:20px;height:20px;accent-color:var(--pc)}
@@ -472,15 +472,15 @@ button.flash{animation:flash .5s ease-out}
 .dfw.off>input.dfi{position:static;opacity:1;height:auto}
 .dfw.dfmi{width:100%;padding:14px;border-radius:12px;border:2px solid var(--bd);background:var(--bg);color:var(--tx);margin-bottom:12px}
 #rng .dfw{flex:1;font-size:16px;padding:8px;border-radius:10px;border:2px solid var(--bd);background:var(--bg);color:var(--tx);min-height:44px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-daynav .dfw{flex:1 1 140px;width:auto}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-rf label .dfw{flex:1;width:auto}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-daynav .dfw{flex:1 1 140px;width:auto}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-rf label .dfw{flex:1;width:auto}
 /* 3.4v: منو انطى ومنو اشترى */
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-who h3{margin:14px 0 6px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-chips{display:flex;flex-wrap:wrap;gap:6px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-chip{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--bd);background:var(--card);font-weight:600;font-size:14px}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-chip.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-chip.add{border-style:dashed;color:var(--mut)}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .x-chip.ed{color:var(--mut);padding:0 12px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-who h3{margin:14px 0 6px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-chips{display:flex;flex-wrap:wrap;gap:6px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-chip{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--bd);background:var(--card);font-weight:600;font-size:14px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-chip.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-chip.add{border-style:dashed;color:var(--mut)}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .x-chip.ed{color:var(--mut);padding:0 12px}
 /* وجبات الشراء (3.8v) */
 #lotm .mb{max-height:calc((100vh / var(--zm,1)) - 32px);overflow-y:auto;max-width:460px}
 .lotinfo{background:var(--bg);border-radius:12px;padding:10px 12px;margin:6px 0 14px;font-size:15px;line-height:1.6}
@@ -563,32 +563,32 @@ button.flash{animation:flash .5s ease-out}
 #xm .sp-ps button.on.un{border-color:var(--bad);color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--card))}
 
 /* 5.0v: سطر المصروف — النوع والأزرار فوق، الملاحظة كبيرة، الأسماء بألوان هادئة، والمبلغ */
-:is(#xv,#rv) .x-it.xr{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:12px;margin-bottom:8px;border:1px solid var(--bd);border-radius:14px;background:var(--card)}
-:is(#xv,#rv) .x-it.xr:last-child{border-bottom:1px solid var(--bd)}
-:is(#xv,#rv) .x-it.xr.pd{border-color:color-mix(in srgb,var(--pc) 45%,var(--bd));background:color-mix(in srgb,var(--pbg) 55%,var(--card))}
-:is(#xv,#rv) .x-it.xr.in{border-color:color-mix(in srgb,var(--in) 40%,var(--bd))}
-:is(#xv,#rv) .xr-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
-:is(#xv,#rv) .xr-h .e{width:34px;height:34px;font-size:17px;border-radius:10px;flex:0 0 auto}
-:is(#xv,#rv) .xr-t{font-size:15px;font-weight:700;color:var(--mut)}
-:is(#xv,#rv) .xr-sp{flex:1 1 0}
-:is(#xv,#rv) .xr-b{display:flex;gap:6px;flex:0 0 auto}
-:is(#xv,#rv) .xr-b button{min-height:36px;padding:0 10px;font-size:13.5px;font-weight:700;border:1px solid var(--bd);background:var(--card);border-radius:10px;color:var(--tx)}
-:is(#xv,#rv) .xr-b .dl{color:var(--bad)}
-:is(#xv,#rv) .xr-n{font-size:19px;font-weight:600;line-height:1.55;color:var(--tx);overflow-wrap:anywhere;white-space:pre-line;padding-inline-start:2px}
-:is(#xv,#rv) .xr-n.em{font-size:14px;font-weight:400;color:var(--mut);font-style:italic}
-:is(#xv,#rv) .xr-f{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap}
-:is(#xv,#rv) .xr-w{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;min-width:0;font-size:13px;color:var(--mut)}
-:is(#xv,#rv) .xr-l{display:inline-flex;align-items:center;gap:3px}
-:is(#xv,#rv) .xr-m{font-size:13px;color:var(--mut)}
-:is(#xv,#rv) .xr-a{font-size:21px;font-weight:800;color:var(--out);white-space:nowrap;margin-inline-start:auto}
-:is(#xv,#rv) .x-it.xr.in .xr-a{color:var(--in)}
-:is(#xv,#rv) .bdg.lk{color:var(--ac);background:var(--acs)}
+:is(#xv,#rv,#ph) .x-it.xr{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:12px;margin-bottom:8px;border:1px solid var(--bd);border-radius:14px;background:var(--card)}
+:is(#xv,#rv,#ph) .x-it.xr:last-child{border-bottom:1px solid var(--bd)}
+:is(#xv,#rv,#ph) .x-it.xr.pd{border-color:color-mix(in srgb,var(--pc) 45%,var(--bd));background:color-mix(in srgb,var(--pbg) 55%,var(--card))}
+:is(#xv,#rv,#ph) .x-it.xr.in{border-color:color-mix(in srgb,var(--in) 40%,var(--bd))}
+:is(#xv,#rv,#ph) .xr-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+:is(#xv,#rv,#ph) .xr-h .e{width:34px;height:34px;font-size:17px;border-radius:10px;flex:0 0 auto}
+:is(#xv,#rv,#ph) .xr-t{font-size:15px;font-weight:700;color:var(--mut)}
+:is(#xv,#rv,#ph) .xr-sp{flex:1 1 0}
+:is(#xv,#rv,#ph) .xr-b{display:flex;gap:6px;flex:0 0 auto}
+:is(#xv,#rv,#ph) .xr-b button{min-height:36px;padding:0 10px;font-size:13.5px;font-weight:700;border:1px solid var(--bd);background:var(--card);border-radius:10px;color:var(--tx)}
+:is(#xv,#rv,#ph) .xr-b .dl{color:var(--bad)}
+:is(#xv,#rv,#ph) .xr-n{font-size:19px;font-weight:600;line-height:1.55;color:var(--tx);overflow-wrap:anywhere;white-space:pre-line;padding-inline-start:2px}
+:is(#xv,#rv,#ph) .xr-n.em{font-size:14px;font-weight:400;color:var(--mut);font-style:italic}
+:is(#xv,#rv,#ph) .xr-f{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap}
+:is(#xv,#rv,#ph) .xr-w{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;min-width:0;font-size:13px;color:var(--mut)}
+:is(#xv,#rv,#ph) .xr-l{display:inline-flex;align-items:center;gap:3px}
+:is(#xv,#rv,#ph) .xr-m{font-size:13px;color:var(--mut)}
+:is(#xv,#rv,#ph) .xr-a{font-size:21px;font-weight:800;color:var(--out);white-space:nowrap;margin-inline-start:auto}
+:is(#xv,#rv,#ph) .x-it.xr.in .xr-a{color:var(--in)}
+:is(#xv,#rv,#ph) .bdg.lk{color:var(--ac);background:var(--acs)}
 .nm{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.6;background:hsl(var(--h) 55% 94%);color:hsl(var(--h) 38% 30%);border:1px solid hsl(var(--h) 35% 84%)}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-chip.nmc{background:hsl(var(--h) 55% 95%);color:hsl(var(--h) 38% 28%);border-color:hsl(var(--h) 35% 82%)}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-chip.nmc.on{background:hsl(var(--h) 42% 44%);color:#fff;border-color:hsl(var(--h) 42% 44%)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nm,:root:not([data-theme="light"]) :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-chip.nmc{background:hsl(var(--h) 22% 21%);color:hsl(var(--h) 55% 82%);border-color:hsl(var(--h) 20% 32%)}:root:not([data-theme="light"]) :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-chip.nmc.on{background:hsl(var(--h) 40% 58%);color:#0b1216;border-color:hsl(var(--h) 40% 58%)}}
-:root[data-theme="dark"] .nm,:root[data-theme="dark"] :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-chip.nmc{background:hsl(var(--h) 22% 21%);color:hsl(var(--h) 55% 82%);border-color:hsl(var(--h) 20% 32%)}
-:root[data-theme="dark"] :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-chip.nmc.on{background:hsl(var(--h) 40% 58%);color:#0b1216;border-color:hsl(var(--h) 40% 58%)}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-chip.nmc{background:hsl(var(--h) 55% 95%);color:hsl(var(--h) 38% 28%);border-color:hsl(var(--h) 35% 82%)}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-chip.nmc.on{background:hsl(var(--h) 42% 44%);color:#fff;border-color:hsl(var(--h) 42% 44%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nm,:root:not([data-theme="light"]) :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-chip.nmc{background:hsl(var(--h) 22% 21%);color:hsl(var(--h) 55% 82%);border-color:hsl(var(--h) 20% 32%)}:root:not([data-theme="light"]) :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-chip.nmc.on{background:hsl(var(--h) 40% 58%);color:#0b1216;border-color:hsl(var(--h) 40% 58%)}}
+:root[data-theme="dark"] .nm,:root[data-theme="dark"] :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-chip.nmc{background:hsl(var(--h) 22% 21%);color:hsl(var(--h) 55% 82%);border-color:hsl(var(--h) 20% 32%)}
+:root[data-theme="dark"] :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-chip.nmc.on{background:hsl(var(--h) 40% 58%);color:#0b1216;border-color:hsl(var(--h) 40% 58%)}
 /* 5.0v: ديون الكادر */
 #dv .dv-mv.debt .a{color:var(--bad)}
 #dv .dv-mv.pay{background:color-mix(in srgb,var(--ok) 6%,transparent)}
@@ -606,25 +606,43 @@ button.flash{animation:flash .5s ease-out}
 #xm .dv-who{font-size:18px;font-weight:800;padding:8px 12px;border-radius:12px;background:var(--bg)}
 #xm .dv-hint{font-size:13px;color:var(--mut)}
 /* 5.3v: الإيراد الشهري */
-#rv .rv-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
-#rv .rv-nav b{font-size:20px;font-weight:800;text-align:center;flex:1}
-#rv .rv-nav button{min-height:44px;padding:0 12px;font-size:14px;font-weight:700;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
-#rv .rv-nav button:disabled{opacity:.4}
-#rv .rv-chk{border-width:2px}#rv .rv-chk.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 7%,var(--card))}#rv .rv-chk.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 6%,var(--card))}
-#rv .rv-chk>b{font-size:18px}#rv .rv-chk.ok>b{color:var(--ok)}#rv .rv-chk.bad>b{color:var(--bad)}#rv .rv-chk p{margin:6px 0 0;color:var(--mut)}
-#rv .rv-eq{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-#rv .rv-eq span{display:flex;flex-direction:column;padding:6px 12px;border-radius:12px;background:var(--bg);min-width:0}
-#rv .rv-eq small{font-size:12px;color:var(--mut)}#rv .rv-eq b{font-size:16px}
-#rv .rv-eq .r b,#rv .rv-eq .t b{color:var(--ac)}#rv .rv-eq .t{background:var(--acs)}
-#rv .rv-ks{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
-#rv .rv-k{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-radius:10px;background:var(--bg);font-size:15px}
-#rv .rv-k b{color:var(--bad)}#rv .rv-k.k-in b{color:var(--ok)}
-#rv .x-it.xr.in{background:color-mix(in srgb,var(--ok) 6%,var(--card))}
+:is(#rv,#ph) .rv-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
+:is(#rv,#ph) .rv-nav b{font-size:20px;font-weight:800;text-align:center;flex:1}
+:is(#rv,#ph) .rv-nav button{min-height:44px;padding:0 12px;font-size:14px;font-weight:700;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
+:is(#rv,#ph) .rv-nav button:disabled{opacity:.4}
+:is(#rv,#ph) .rv-chk{border-width:2px}:is(#rv,#ph) .rv-chk.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 7%,var(--card))}:is(#rv,#ph) .rv-chk.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 6%,var(--card))}
+:is(#rv,#ph) .rv-chk>b{font-size:18px}:is(#rv,#ph) .rv-chk.ok>b{color:var(--ok)}:is(#rv,#ph) .rv-chk.bad>b{color:var(--bad)}:is(#rv,#ph) .rv-chk p{margin:6px 0 0;color:var(--mut)}
+:is(#rv,#ph) .rv-eq{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+:is(#rv,#ph) .rv-eq span{display:flex;flex-direction:column;padding:6px 12px;border-radius:12px;background:var(--bg);min-width:0}
+:is(#rv,#ph) .rv-eq small{font-size:12px;color:var(--mut)}:is(#rv,#ph) .rv-eq b{font-size:16px}
+:is(#rv,#ph) .rv-eq .r b,:is(#rv,#ph) .rv-eq .t b{color:var(--ac)}:is(#rv,#ph) .rv-eq .t{background:var(--acs)}
+:is(#rv,#ph) .rv-ks{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+:is(#rv,#ph) .rv-k{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;border-radius:10px;background:var(--bg);font-size:15px}
+:is(#rv,#ph) .rv-k b{color:var(--bad)}:is(#rv,#ph) .rv-k.k-in b{color:var(--ok)}
+:is(#rv,#ph) .x-it.xr.in{background:color-mix(in srgb,var(--ok) 6%,var(--card))}
+/* 8.4v: إيراد الصيدلية */
+#ph .ph-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
+#ph .ph-d{display:flex;flex-direction:column;align-items:stretch;gap:1px;min-height:62px;padding:6px 8px;border:1px solid var(--bd);border-radius:12px;background:var(--card);text-align:start;font-size:12.5px;font-weight:600;color:var(--mut)}
+#ph .ph-d .dn{display:flex;justify-content:space-between;gap:4px}#ph .ph-d .dn b{color:var(--tx);font-size:14px}
+#ph .ph-d .da{font-size:15px;font-weight:800;color:var(--ok);overflow-wrap:anywhere}
+#ph .ph-d.miss{border-color:color-mix(in srgb,#d97706 55%,var(--bd));background:color-mix(in srgb,#d97706 8%,var(--card))}#ph .ph-d.miss .da{color:#b45309;font-size:13px}
+#ph .ph-d.off{opacity:.55}#ph .ph-d.off .da{color:var(--mut);font-size:13px}
+#ph .ph-d.fut{opacity:.35;pointer-events:none}
+#ph .ph-d.td{border-color:var(--ac);box-shadow:0 0 0 2px color-mix(in srgb,var(--ac) 15%,transparent)}
+#ph .ph-dsum{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--mut);font-size:14px}#ph .ph-dsum b{color:var(--tx)}
+#ph .ph-flt{margin-bottom:10px}
+#ph .ph-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:12px}
+#ph .ph-info div{background:var(--bg);border-radius:12px;padding:8px 12px;min-width:0}#ph .ph-info small{display:block;color:var(--mut);font-size:12px}#ph .ph-info b{font-size:16px}
+#ph .ph-info .ok b{color:var(--ok)}#ph .ph-info .bad b{color:var(--bad)}
+#xm .ph-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xm .ph-seg button{min-height:46px;font-weight:700}#xm .ph-seg button.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+#xm .ph-dsc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#xm .ph-net{background:var(--bg);border-radius:12px;padding:8px 12px;font-weight:700}#xm .ph-net b{color:var(--ok)}
+#xm .ph-hint{font-size:13px;color:var(--mut);margin:-4px 0 0}
 #xm .rv-kb .adv{border-style:dashed;color:var(--ac)}
 #xm .rv-prev{background:var(--bg);border-radius:12px;padding:10px 12px;line-height:1.8}#xm .rv-prev .ok{color:var(--ok);font-weight:800}#xm .rv-prev .bad{color:var(--bad);font-weight:800}
 /* زر الوضع الليلي/النهاري بكل الشاشات (3.2v) */
 .thb{min-height:44px;min-width:48px;padding:4px 12px;font-size:21px;line-height:1}
-:is(:is(#xv,#sv,#dv,#rv,#rp,#jd),#sv) .thb,.hmt .thb{font-size:21px;padding:4px 12px}
+:is(:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph),#sv) .thb,.hmt .thb{font-size:21px;padding:4px 12px}
 .thl{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));inset-inline-start:12px;border-width:1px}
 
 /* ===== 5.6v: الثيم العام مثل برنامج الحضور (TQAttendance): خط Cairo، رمادي فاتح وأبيض، أسود للأزرار الأساسية، لمسة ليموني خفيفة ===== */
@@ -633,18 +651,18 @@ button{border-width:1px;border-radius:12px}
 .top{border-radius:16px;box-shadow:var(--sh)}
 .go{background:var(--ac);border-color:var(--ac);color:var(--on);border-radius:12px}
 .toast{background:var(--ac);color:var(--on);box-shadow:0 8px 24px rgba(15,23,42,.18);border-radius:12px}
-:is(#xv,#sv,#dv,#rv,#rp,#jd){--xsh:var(--sh)}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-card{border-radius:16px}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-tre{--ac:var(--hero);--on:var(--hero-tx);background:var(--hero);color:var(--hero-tx);border-radius:16px}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-tre .x-tact button.pri{background:var(--lime);color:#0F172A;border-color:var(--lime)}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph){--xsh:var(--sh)}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-card{border-radius:16px}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-tre{--ac:var(--hero);--on:var(--hero-tx);background:var(--hero);color:var(--hero-tx);border-radius:16px}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-tre .x-tact button.pri{background:var(--lime);color:#0F172A;border-color:var(--lime)}
 /* 6.7v: أرقام البطاقات الصغيرة تصغر حسب عرض البطاقة نفسها حتى ما تطلع برا الإطار */
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div{container-type:inline-size;overflow:hidden}
-@supports (font-size:1cqi){:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta b{font-size:clamp(11px,12.5cqi,19px)}}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta b{max-width:100%;overflow:hidden;text-overflow:ellipsis}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta b.two{display:flex;flex-direction:column;gap:2px;white-space:nowrap}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta b.two span{white-space:normal;line-height:1.3}
-@supports (font-size:1cqi){:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta b.two{font-size:clamp(11px,10cqi,16px)}}
-@media (max-width:380px){:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-row2 .dfw .dfw-w{display:none}}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div{container-type:inline-size;overflow:hidden}
+@supports (font-size:1cqi){:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta b{font-size:clamp(11px,12.5cqi,19px)}}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta b{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta b.two{display:flex;flex-direction:column;gap:2px;white-space:nowrap}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta b.two span{white-space:normal;line-height:1.3}
+@supports (font-size:1cqi){:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta b.two{font-size:clamp(11px,10cqi,16px)}}
+@media (max-width:380px){:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-row2 .dfw .dfw-w{display:none}}
 #xm .mb{border-radius:16px}
 /* مربعات البرامج */
 .tl{--tc:var(--tcl,#475569);background:color-mix(in srgb,var(--tc) 7%,var(--card));border:1px solid color-mix(in srgb,var(--tc) 16%,var(--bd));color:var(--tx);box-shadow:var(--sh);border-radius:16px;padding:14px 16px;font-weight:700;aspect-ratio:1.45}
@@ -760,8 +778,8 @@ button{border-width:1px;border-radius:12px}
 .tb-bc{position:absolute;top:-5px;left:-5px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--bad);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;box-sizing:border-box}
 .tb-bc[hidden]{display:none}
 body.has-sb{padding-top:var(--tbh);padding-right:var(--sbw)}
-body.has-sb #home,body.has-sb :is(#xv,#sv,#dv,#rv,#rp,#jd){top:var(--tbh);right:var(--sbw)}
-body.has-sb :is(#xHome,#spHome,#dvHome,#rvHome,#rpHome,#homeb,#hmOut){display:none}
+body.has-sb #home,body.has-sb :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph){top:var(--tbh);right:var(--sbw)}
+body.has-sb :is(#xHome,#spHome,#dvHome,#rvHome,#rpHome,#phHome,#homeb,#hmOut){display:none}
 body.has-sb :is(.hmt,.top,.x-top) .thb{display:none}
 body.has-sb .side .panel{top:calc(var(--tbh) + 8px);max-height:calc((100dvh / var(--zm,1)) - var(--tbh) - 16px)}
 /* البحث السريع */
@@ -782,7 +800,7 @@ body.has-sb .side .panel{top:calc(var(--tbh) + 8px);max-height:calc((100dvh / va
 @media (max-width:900px){
  :root{--tbh:56px}
  body.has-sb{padding-right:0}
- body.has-sb #home,body.has-sb :is(#xv,#sv,#dv,#rv,#rp,#jd){right:0}
+ body.has-sb #home,body.has-sb :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph){right:0}
  .tb{right:0;padding:0 10px;gap:8px}
  .tb-ham{display:grid}
  .tb-search{flex:1 1 auto}.tb-search kbd{display:none}
@@ -852,13 +870,13 @@ body.has-sb .side .panel{top:calc(var(--tbh) + 8px);max-height:calc((100dvh / va
 #jd .jd-meta{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
 /* ===== 7.0v: ترتيب الشكل العام — نفس الثيم، بس كل شاشة بنفس النظام: ترويسة بسطر، مسافات ثابتة، أرقام واضحة، أزرار متساوية ===== */
 /* (1) الترويسة: [رجوع] العنوان ........ [أزرار التصدير] بسطر واحد، ما ينزل زر لحاله بسطر */
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-top{flex-wrap:nowrap;gap:8px}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-brand{flex:1 1 0;min-width:0}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-brand h1{line-height:1.3;overflow-wrap:anywhere}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-top>button{flex:none;white-space:nowrap}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-top{flex-wrap:nowrap;gap:8px}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-brand{flex:1 1 0;min-width:0}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-brand h1{line-height:1.3;overflow-wrap:anywhere}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-top>button{flex:none;white-space:nowrap}
 body.has-sb #jdHome{display:none}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) :is(.x-bk,.rv-nav button){display:inline-flex;align-items:center;justify-content:center;gap:6px}
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .ar{font-weight:800;font-size:17px;line-height:1}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) :is(.x-bk,.rv-nav button){display:inline-flex;align-items:center;justify-content:center;gap:6px}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .ar{font-weight:800;font-size:17px;line-height:1}
 /* (2) كل قسم تحت اللي قبله بنفس المسافة (قبل جانت البطاقة لازگة بالمربع الغامق) */
 :is(#dvList,#dvP,#spList,#spSup,#rpList,#rpView,#jdList,#jdRun){display:flex;flex-direction:column;gap:14px;min-width:0}
 /* (3) ترويسة الصفحة الفرعية (مورد / موظف): رجوع، الاسم، تعديل — بسطر */
@@ -867,11 +885,11 @@ body.has-sb #jdHome{display:none}
 :is(#sv,#dv) .sp-hn h2{font-size:20px;line-height:1.35}
 :is(#sv,#dv) .sp-head>button{flex:none;white-space:nowrap}
 /* (4) المربع الغامق: الرقم الكبير تحت عنوانه (يمين) */
-:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-big{text-align:right}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-big{text-align:right}
 /* (5) تبديل الشهر بالإيراد: شريط واحد */
-#rv .rv-nav{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:6px;margin:0;box-shadow:var(--sh)}
-#rv .rv-nav b{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-#rv .rv-nav button{border-color:transparent;background:var(--bg);min-width:44px;flex:none}
+:is(#rv,#ph) .rv-nav{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:6px;margin:0;box-shadow:var(--sh)}
+:is(#rv,#ph) .rv-nav b{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+:is(#rv,#ph) .rv-nav button{border-color:transparent;background:var(--bg);min-width:44px;flex:none}
 /* (6) النوافذ: أزرار الحفظ/الإلغاء ثابتة جوه وتبين دائمًا، والمحتوى هو اللي ينزل */
 #xm .mb{max-height:calc((100dvh / var(--zm,1)) - 32px)}
 #xm .mb:has(>.x-mbb:last-child){padding-bottom:0}
@@ -882,23 +900,23 @@ body.has-sb #jdHome{display:none}
 .toast{padding:9px 18px;font-size:14.5px;line-height:1.6;max-width:min(92vw,460px);width:max-content}
 .toast{top:calc(9px + env(safe-area-inset-top,0px))}
 @media (max-width:560px){
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-brand h1{font-size:20px}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-brand div{font-size:13px}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-top>button{min-height:40px;padding:0 10px;font-size:13.5px}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-brand h1{font-size:20px}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-brand div{font-size:13px}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-top>button{min-height:40px;padding:0 10px;font-size:13.5px}
  :is(#sv,#dv) .sp-hn h2{font-size:18px}
  :is(#sv,#dv) .sp-head>button{min-height:40px;padding:0 10px;font-size:13.5px}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) :is(.x-top,.sp-head,.rv-nav) .bt{display:none}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) :is(.x-bk,.rv-nav button){width:42px;min-width:42px;padding:0}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) :is(.x-top,.sp-head,.rv-nav) .bt{display:none}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) :is(.x-bk,.rv-nav button){width:42px;min-width:42px;padding:0}
  /* المربع الغامق بالموبايل: الأرقام الفرعية سطور (العنوان يمين والرقم كامل يسار) والأزرار متساوية */
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-tre{padding:16px;gap:14px}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta{grid-template-columns:minmax(0,1fr);gap:0;background:color-mix(in srgb,var(--on) 9%,transparent);border-radius:14px;padding:2px 14px}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div{display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border-radius:0;padding:10px 0;container-type:normal;font-size:14px;overflow:visible}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div+div{border-top:1px solid color-mix(in srgb,var(--on) 13%,transparent)}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div b{font-size:16px;flex:0 1 auto;min-width:0}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div b.two{font-size:13.5px;align-items:flex-end}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-tact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-tact>button{padding-inline:8px;font-size:14.5px;min-width:0}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-tact>button:first-child:nth-last-child(odd){grid-column:1/-1}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-tre{padding:16px;gap:14px}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta{grid-template-columns:minmax(0,1fr);gap:0;background:color-mix(in srgb,var(--on) 9%,transparent);border-radius:14px;padding:2px 14px}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div{display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border-radius:0;padding:10px 0;container-type:normal;font-size:14px;overflow:visible}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div+div{border-top:1px solid color-mix(in srgb,var(--on) 13%,transparent)}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div b{font-size:16px;flex:0 1 auto;min-width:0}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div b.two{font-size:13.5px;align-items:flex-end}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-tact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-tact>button{padding-inline:8px;font-size:14.5px;min-width:0}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-tact>button:first-child:nth-last-child(odd){grid-column:1/-1}
  /* شاشة البرامج: الاسم والأزرار بسطر */
  .hmt{flex-wrap:nowrap;margin-bottom:12px}
  .hmt h1{flex:1 1 0;min-width:0;font-size:19px;gap:8px}
@@ -971,7 +989,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 :root[data-skin="ocean"]{--bg:#F2F5FA;--card:#FFFFFF;--tx:#0F1E3D;--mut:#5E6E8C;--bd:#DDE4F0;--ac:#14284B;--hero:#14284B;--lime:#9CCBFF;--lime-soft:#E1EFFF}
 :root[data-skin="ocean"][data-theme="dark"]{--bg:#0B0F17;--card:#131924;--tx:#E3E9F5;--mut:#94A3BF;--bd:#232C3D;--ac:#E3E9F5;--on:#0B0F17;--hero:#182338;--hero-tx:#E3E9F5;--lime:#9CCBFF}
 /* العرض الفعلي بعد التكبير ≤380px: نفس قواعد الشاشات الضيقة كلش */
-:root[data-nar] :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-row2 .dfw .dfw-w{display:none}
+:root[data-nar] :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-row2 .dfw .dfw-w{display:none}
 :root[data-nar] .tb-st{display:none}:root[data-nar] .tb-search{flex:0 0 40px;width:40px;padding:0;justify-content:center}:root[data-nar] .tb-act{gap:4px}
 .zmp{position:fixed;z-index:19;top:calc(var(--tb1) - 4px);left:14px;display:flex;align-items:center;gap:4px;padding:6px;border-radius:14px;background:var(--card);border:1px solid var(--bd);box-shadow:0 12px 32px rgba(15,23,42,.16)}
 .zmp[hidden]{display:none}
@@ -1051,14 +1069,14 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 :root[data-theme="dark"] #sv .sp-pdn{background:#3d2f10;border-color:#5a4718;color:#ffd88a}
 #dv .bdg.xs{color:#1f5f6b;background:#e0f2f4}:root[data-theme="dark"] #dv .bdg.xs{color:#9fdbe3;background:#173338}
 /* 7.6v: المربع الغامق يرتب نفسه حسب عرضه الفعلي (ويه الشريط الجانبي المساحة أضيق من الشاشة): أضيق من 860 → عمود واحد، وأضيق من 560 → الأرقام سطور */
-:is(#xv,#sv,#dv,#rv,#rp,#jd) :has(>.x-tre){container-type:inline-size}
-@container (max-width:860px){:is(#xv,#sv,#dv,#rv,#rp,#jd) .x-tre{grid-template-columns:minmax(0,1fr)}}
+:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) :has(>.x-tre){container-type:inline-size}
+@container (max-width:860px){:is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-tre{grid-template-columns:minmax(0,1fr)}}
 @container (max-width:560px){
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta{grid-template-columns:minmax(0,1fr);gap:0;background:color-mix(in srgb,var(--on) 9%,transparent);border-radius:14px;padding:2px 14px}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div{display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border-radius:0;padding:10px 0;container-type:normal;font-size:14px;overflow:visible}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div+div{border-top:1px solid color-mix(in srgb,var(--on) 13%,transparent)}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div b{font-size:16px;flex:0 1 auto;min-width:0}
- :is(#xv,#sv,#dv,#rv,#rp,#jd) .x-meta>div b.two{font-size:13.5px;align-items:flex-end}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta{grid-template-columns:minmax(0,1fr);gap:0;background:color-mix(in srgb,var(--on) 9%,transparent);border-radius:14px;padding:2px 14px}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div{display:flex;justify-content:space-between;align-items:center;gap:12px;background:none;border-radius:0;padding:10px 0;container-type:normal;font-size:14px;overflow:visible}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div+div{border-top:1px solid color-mix(in srgb,var(--on) 13%,transparent)}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div b{font-size:16px;flex:0 1 auto;min-width:0}
+ :is(#xv,#sv,#dv,#rv,#rp,#jd,#ph) .x-meta>div b.two{font-size:13.5px;align-items:flex-end}
 }
 /* 7.8v: دين للمندوبين */
 .lnh{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
@@ -1171,7 +1189,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجيب آخر نسخة من النت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 8.3v Online<small>شنو الجديد بهذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 8.4v Online<small>شنو الجديد بهذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات اللي تختارها — سوّي نسخة احتياطية قبلها</small></button>
 </div></section>
 </div></div></div>
@@ -1185,7 +1203,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع حتى تغيّر اسمه أو لونه أو أيقونته، أو تحذفه. وبعدها اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.3v Online · ℹ️ شنو الجديد؟</button>
+<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.4v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1260,6 +1278,14 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <section class="x-card rv-chk" id="rvChk"></section>
 <section class="x-card"><h2>الحركات على إيراد هذا الشهر</h2><div class="rv-ks" id="rvKinds"></div><div id="rvRows"></div></section>
 </div></div>
+<div id="ph" hidden><div class="xw">
+<div class="x-top"><button id="phHome" title="رجوع لشاشة البرامج">🏠 البرامج</button><div class="x-brand"><h1>إيراد الصيدلية</h1><div>الإيراد اليومي وخزنة الصيدلية</div></div><button id="phPdf">📄 PDF</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button></div>
+<div class="rv-nav"><button id="phPrev" aria-label="الشهر السابق"><span class="ar">→</span><span class="bt">الشهر السابق</span></button><b id="phMon"></b><button id="phNext" aria-label="الشهر التالي"><span class="bt">الشهر التالي</span><span class="ar">←</span></button></div>
+<section id="phSum"></section>
+<section class="x-card" id="phEq"></section>
+<section class="x-card"><h2>الإيراد اليومي</h2><div class="ph-days" id="phDays"></div><div class="ph-dsum" id="phDsum"></div></section>
+<section class="x-card"><h2>الحركات</h2><div class="x-afc ph-flt" id="phFlt"></div><div id="phRows"></div></section>
+</div></div>
 <div id="dv" hidden><div class="xw">
 <div class="x-top"><button id="dvHome" title="رجوع لشاشة البرامج">🏠 البرامج</button><div class="x-brand"><h1>ديون الكادر</h1><div id="dvClock"></div></div><button id="dvExp">📊 Excel</button><button id="dvPdf">📄 PDF</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button></div>
 <div id="dvList">
@@ -1323,7 +1349,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="شنو الجديد بهذه النسخة؟">8.3v Online · ℹ️ شنو الجديد؟</button>
+<button id="ver" title="شنو الجديد بهذه النسخة؟">8.4v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1348,13 +1374,13 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 8.3v Online</div><div class="vd">تاريخ التحديث: 05/12/2026</div>
+<div class="vh">ℹ️ 8.4v Online</div><div class="vd">تاريخ التحديث: 13/12/2026</div>
 <ul class="vl">
-<li><b>🔐 شاشة دخول جديدة:</b> تبويبين فوق — «الموظفين» و«الإدارة» — حتى ما يدوس أحد على الدخول الغلط.</li>
-<li><b>👥 الموظفين:</b> زر «دخول موظف» بدون باسوورد، وتحته أسماء الموظفين اللي عندهم باسوورد شخصي.</li>
-<li><b>🔒 الإدارة:</b> خانة الباسوورد صارت بنفس الشاشة (بدون نافذة)، وتحتها حسابات الإدارة بالاسم. والجهاز يتذكر آخر تبويب استخدمته.</li>
+<li><b>💊 برنامج جديد «إيراد الصيدلية» (للإدارة):</b> تسجيل إيراد كل يوم، والحركات عليه — تسديد المذاخر (ويه الخصم)، المصاريف، السلف، الرواتب، الإيجار، التسليم للإدارة، ورجوع السلف.</li>
+<li><b>💵 الخزنة:</b> يطلعلك هسه شگد بالخزنة، وإيراد الشهر، وشگد انسدد، وشگد انصرف، وصافي الشهر وباقي السلفة.</li>
+<li><b>📅 الإيراد اليومي:</b> أيام الشهر بمربعات، واليوم اللي ما مسجّل بيه إيراد يطلع برتقالي حتى ما تنساه. و«📄 كشف الشهر PDF» بكل التفاصيل.</li>
 </ul>
-<div class="vold"><b>8.2v Online</b>: تأكيد مصاريف اليوم السابق «هل هذا كلشي؟».<br><b>8.1v Online</b>: دخول الإدارة بدون باسوورد (خاص بالجهاز).<br><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.<br><b>7.7v Online</b>: كشف دين الموظف مرتب حسب الدين وتحته تسديداته.</div>
+<div class="vold"><b>8.3v Online</b>: شاشة دخول بتبويبين — الموظفين / الإدارة.<br><b>8.2v Online</b>: تأكيد مصاريف اليوم السابق «هل هذا كلشي؟».<br><b>8.1v Online</b>: دخول الإدارة بدون باسوورد (خاص بالجهاز).<br><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="off"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1372,7 +1398,7 @@ var DEF=[
 ["سرنجات وإبر",["سرنجات 3 سيسي","نيدلات 30","سرنجات 1 مل","نيدلات 27","سرنجات 10 مل","مقشر اكسو للشهر القادم"]]];
 function defCats(){return DEF.map(function(d,i){return {n:d[0],c:i,items:d[1].slice()}})}
 var xcfDays=function(){return []},xcfAsk=function(){};
-var S={emp:null,cat:null,item:null,n:1,edit:false,pin:"",emps:["موظف 1","موظف 2","موظف 3"],cats:defCats(),log:[],stock:{},thr:5,ext:{},exe:{},exs:null,lots:{},sup:{},smv:{},stf:{},sdb:{},rvm:{},rvs:{},jrd:{},jri:{},lnd:{},xcf:{}};
+var S={emp:null,cat:null,item:null,n:1,edit:false,pin:"",emps:["موظف 1","موظف 2","موظف 3"],cats:defCats(),log:[],stock:{},thr:5,ext:{},exe:{},exs:null,lots:{},sup:{},smv:{},stf:{},sdb:{},rvm:{},rvs:{},jrd:{},jri:{},lnd:{},xcf:{},phm:{}};
 var $=function(i){return document.getElementById(i)};
 function pad(v){return String(v).padStart(2,"0")}
 function fd(d){return pad(d.getDate())+"/"+pad(d.getMonth()+1)+"/"+d.getFullYear()}
@@ -1381,12 +1407,12 @@ function today(){var d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)
 function tick(){var d=new Date();$("clock").textContent=fd(d)+" · "+ft(d)}
 S.day=today();S.exp=false;S.freq={};S.prev=null;S.hist=[];
 function load(){try{var v=JSON.parse(localStorage.getItem("wd_state")||"null");if(v){S.emps=v.emps||S.emps;S.emp=v.emp||null;S.log=v.log||[];S.pin=v.pin||"";S.stock=v.stock||{};S.thr=(typeof v.thr==="number")?v.thr:5;if(v.cats&&v.cats.length)S.cats=v.cats;
- S.exp=!!v.exp;S.bk=v.bk||0;S.xp=v.xp||{};S.xpd=(typeof v.xpd==="number")?v.xpd:30;S.xpw=(v.xpw&&typeof v.xpw==="object")?v.xpw:{};S.ce=v.ce||null;S.cpub=v.cpub||null;S.ren=v.ren||[];S.prev=v.prev||null;S.hist=v.hist||[];S.apps=Array.isArray(v.apps)?v.apps:null;S.ext=(v.ext&&typeof v.ext==="object")?v.ext:{};S.exe=(v.exe&&typeof v.exe==="object")?v.exe:{};S.exs=v.exs||null;S.lots=(v.lots&&typeof v.lots==="object")?v.lots:{};S.sup=(v.sup&&typeof v.sup==="object")?v.sup:{};S.spimp=v.spimp||null;S.spreset=v.spreset||null;S.spmig=v.spmig||null;S.org=(v.org&&typeof v.org==="object")?v.org:null;S.usr=(v.usr&&typeof v.usr==="object")?v.usr:null;S.cpend=v.cpend||0;S.smv=(v.smv&&typeof v.smv==="object")?v.smv:{};S.stf=(v.stf&&typeof v.stf==="object")?v.stf:{};S.sdb=(v.sdb&&typeof v.sdb==="object")?v.sdb:{};S.rvm=(v.rvm&&typeof v.rvm==="object")?v.rvm:{};S.rvs=(v.rvs&&typeof v.rvs==="object")?v.rvs:{};S.minf=(v.minf&&typeof v.minf==="object")?v.minf:{};S.jrd=(v.jrd&&typeof v.jrd==="object")?v.jrd:{};S.jri=(v.jri&&typeof v.jri==="object")?v.jri:{};S.lnd=(v.lnd&&typeof v.lnd==="object")?v.lnd:{};S.xcf=(v.xcf&&typeof v.xcf==="object")?v.xcf:{};S.rvimp=v.rvimp||null;S.stfseed=v.stfseed||null;
+ S.exp=!!v.exp;S.bk=v.bk||0;S.xp=v.xp||{};S.xpd=(typeof v.xpd==="number")?v.xpd:30;S.xpw=(v.xpw&&typeof v.xpw==="object")?v.xpw:{};S.ce=v.ce||null;S.cpub=v.cpub||null;S.ren=v.ren||[];S.prev=v.prev||null;S.hist=v.hist||[];S.apps=Array.isArray(v.apps)?v.apps:null;S.ext=(v.ext&&typeof v.ext==="object")?v.ext:{};S.exe=(v.exe&&typeof v.exe==="object")?v.exe:{};S.exs=v.exs||null;S.lots=(v.lots&&typeof v.lots==="object")?v.lots:{};S.sup=(v.sup&&typeof v.sup==="object")?v.sup:{};S.spimp=v.spimp||null;S.spreset=v.spreset||null;S.spmig=v.spmig||null;S.org=(v.org&&typeof v.org==="object")?v.org:null;S.usr=(v.usr&&typeof v.usr==="object")?v.usr:null;S.cpend=v.cpend||0;S.smv=(v.smv&&typeof v.smv==="object")?v.smv:{};S.stf=(v.stf&&typeof v.stf==="object")?v.stf:{};S.sdb=(v.sdb&&typeof v.sdb==="object")?v.sdb:{};S.rvm=(v.rvm&&typeof v.rvm==="object")?v.rvm:{};S.rvs=(v.rvs&&typeof v.rvs==="object")?v.rvs:{};S.minf=(v.minf&&typeof v.minf==="object")?v.minf:{};S.jrd=(v.jrd&&typeof v.jrd==="object")?v.jrd:{};S.jri=(v.jri&&typeof v.jri==="object")?v.jri:{};S.lnd=(v.lnd&&typeof v.lnd==="object")?v.lnd:{};S.xcf=(v.xcf&&typeof v.xcf==="object")?v.xcf:{};S.phm=(v.phm&&typeof v.phm==="object")?v.phm:{};S.rvimp=v.rvimp||null;S.stfseed=v.stfseed||null;
  if(!v.hist&&S.prev&&S.prev.log)S.hist.push({day:S.prev.day,log:S.prev.log});
  if(v.freq){S.freq=v.freq}else{S.log.forEach(function(x){S.freq[x.i]=(S.freq[x.i]||0)+1})}
  if(v.day){S.day=v.day}else{var d=today(),old=S.log.filter(function(x){return x.d!==d});if(old.length)S.hist.push({day:old[0].d,log:old});S.log=S.log.filter(function(x){return x.d===d});S.day=d}}}catch(e){}}
 function save(){FC={};saveLocal();clPush()}
-function saveLocal(){clIds();try{localStorage.setItem("wd_state",JSON.stringify({emps:S.emps,emp:S.emp,log:S.log,pin:S.pin,cats:S.cats,stock:S.stock,thr:S.thr,day:S.day,exp:S.exp,freq:S.freq,prev:S.prev,hist:S.hist,bk:S.bk||0,ce:S.ce,cpub:S.cpub||null,ren:S.ren,xp:S.xp,xpd:S.xpd,xpw:S.xpw,apps:S.apps||null,ext:S.ext,exe:S.exe,exs:S.exs||null,lots:S.lots,sup:S.sup,smv:S.smv,stf:S.stf,sdb:S.sdb,rvm:S.rvm,rvs:S.rvs,minf:S.minf||{},jrd:S.jrd||{},jri:S.jri||{},lnd:S.lnd||{},xcf:S.xcf||{},rvimp:S.rvimp||null,stfseed:S.stfseed||null,spimp:S.spimp||null,spreset:S.spreset||null,spmig:S.spmig||null,org:S.org||null,usr:S.usr||null,cpend:S.cpend||0}))}catch(e){toast("⚠ الذاكرة ممتلئة — صدّر ملفاتك")}}
+function saveLocal(){clIds();try{localStorage.setItem("wd_state",JSON.stringify({emps:S.emps,emp:S.emp,log:S.log,pin:S.pin,cats:S.cats,stock:S.stock,thr:S.thr,day:S.day,exp:S.exp,freq:S.freq,prev:S.prev,hist:S.hist,bk:S.bk||0,ce:S.ce,cpub:S.cpub||null,ren:S.ren,xp:S.xp,xpd:S.xpd,xpw:S.xpw,apps:S.apps||null,ext:S.ext,exe:S.exe,exs:S.exs||null,lots:S.lots,sup:S.sup,smv:S.smv,stf:S.stf,sdb:S.sdb,rvm:S.rvm,rvs:S.rvs,minf:S.minf||{},jrd:S.jrd||{},jri:S.jri||{},lnd:S.lnd||{},xcf:S.xcf||{},phm:S.phm||{},rvimp:S.rvimp||null,stfseed:S.stfseed||null,spimp:S.spimp||null,spreset:S.spreset||null,spmig:S.spmig||null,org:S.org||null,usr:S.usr||null,cpend:S.cpend||0}))}catch(e){toast("⚠ الذاكرة ممتلئة — صدّر ملفاتك")}}
 function dayLbl(v){var p=v.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
 function hasSt(n){return typeof S.stock[n]==="number"}
 function stLeft(n){return hasSt(n)?S.stock[n]:Infinity}
@@ -1593,7 +1619,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="8.3";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="8.4";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -1761,7 +1787,7 @@ document.querySelectorAll(".thb").forEach(function(b){b.onclick=function(){setTh
 document.addEventListener("pointerdown",function(e){var b=e.target.closest&&e.target.closest("button");if(!b||b.disabled)return;b.classList.remove("flash");void b.offsetWidth;b.classList.add("flash");try{if(navigator.vibrate)navigator.vibrate(12)}catch(x){}},true);
 /* ===== 5.7v: أيقونات Bootstrap Icons (نفس أيقونات برنامج الحضور TQAttendance، رخصة MIT — lib/LICENSE-bootstrap-icons.txt)
    أي زر يبدي بإيموجي معروف (مثل 🌙 🏠 ✎ 🗑 📄) يتبدل تلقائيًا بالأيقونة المقابلة */
-var BI={"zoom-in":"<path fill-rule=\"evenodd\" d=\"M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11M13 6.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0\"/><path d=\"M10.344 11.742q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1 6.5 6.5 0 0 1-1.398 1.4z\"/><path fill-rule=\"evenodd\" d=\"M6.5 3a.5.5 0 0 1 .5.5V6h2.5a.5.5 0 0 1 0 1H7v2.5a.5.5 0 0 1-1 0V7H3.5a.5.5 0 0 1 0-1H6V3.5a.5.5 0 0 1 .5-.5\"/>","zoom-out":"<path fill-rule=\"evenodd\" d=\"M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11M13 6.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0\"/><path d=\"M10.344 11.742q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1 6.5 6.5 0 0 1-1.398 1.4z\"/><path fill-rule=\"evenodd\" d=\"M3 6.5a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5\"/>","list":"<path fill-rule=\"evenodd\" d=\"M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5\"/>","chevron-down":"<path fill-rule=\"evenodd\" d=\"M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708\"/>","chevron-left":"<path fill-rule=\"evenodd\" d=\"M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0\"/>","bar-chart":"<path d=\"M4 11H2v3h2zm5-4H7v7h2zm5-5v12h-2V2zm-2-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM6 7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm-5 4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1z\"/>","alarm":"<path d=\"M8.5 5.5a.5.5 0 0 0-1 0v3.362l-1.429 2.38a.5.5 0 1 0 .858.515l1.5-2.5A.5.5 0 0 0 8.5 9z\"/> <path d=\"M6.5 0a.5.5 0 0 0 0 1H7v1.07a7.001 7.001 0 0 0-3.273 12.474l-.602.602a.5.5 0 0 0 .707.708l.746-.746A6.97 6.97 0 0 0 8 16a6.97 6.97 0 0 0 3.422-.892l.746.746a.5.5 0 0 0 .707-.708l-.601-.602A7.001 7.001 0 0 0 9 2.07V1h.5a.5.5 0 0 0 0-1zm1.038 3.018a6 6 0 0 1 .924 0 6 6 0 1 1-.924 0M0 3.5c0 .753.333 1.429.86 1.887A8.04 8.04 0 0 1 4.387 1.86 2.5 2.5 0 0 0 0 3.5M13.5 1c-.753 0-1.429.333-1.887.86a8.04 8.04 0 0 1 3.527 3.527A2.5 2.5 0 0 0 13.5 1\"/>","arrow-counterclockwise":"<path fill-rule=\"evenodd\" d=\"M8 3a5 5 0 1 1-4.546 2.914.5.5 0 0 0-.908-.417A6 6 0 1 0 8 2z\"/> <path d=\"M8 4.466V.534a.25.25 0 0 0-.41-.192L5.23 2.308a.25.25 0 0 0 0 .384l2.36 1.966A.25.25 0 0 0 8 4.466\"/>","arrow-down-circle":"<path fill-rule=\"evenodd\" d=\"M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z\"/>","arrow-right":"<path fill-rule=\"evenodd\" d=\"M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8\"/>","bank":"<path d=\"m8 0 6.61 3h.89a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5H15v7a.5.5 0 0 1 .485.38l.5 2a.498.498 0 0 1-.485.62H.5a.498.498 0 0 1-.485-.62l.5-2A.5.5 0 0 1 1 13V6H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 3h.89zM3.777 3h8.447L8 1zM2 6v7h1V6zm2 0v7h2.5V6zm3.5 0v7h1V6zm2 0v7H12V6zM13 6v7h1V6zm2-1V4H1v1zm-.39 9H1.39l-.25 1h13.72z\"/>","bell":"<path d=\"M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6\"/>","box-arrow-right":"<path fill-rule=\"evenodd\" d=\"M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z\"/> <path fill-rule=\"evenodd\" d=\"M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z\"/>","box-seam":"<path d=\"M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2zm3.564 1.426L5.596 5 8 5.961 14.154 3.5zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z\"/>","calculator":"<path d=\"M12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z\"/> <path d=\"M4 2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1-.5-.5zm0 4a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z\"/>","calendar-event":"<path d=\"M11 6.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z\"/> <path d=\"M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z\"/>","camera":"<path d=\"M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z\"/> <path d=\"M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0\"/>","card-list":"<path d=\"M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2z\"/> <path d=\"M5 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 5 8m0-2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m0 5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m-1-5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0M4 8a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m0 2.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0\"/>","cart3":"<path d=\"M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2\"/>","cash-coin":"<path fill-rule=\"evenodd\" d=\"M11 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8m5-4a5 5 0 1 1-10 0 5 5 0 0 1 10 0\"/> <path d=\"M9.438 11.944c.047.596.518 1.06 1.363 1.116v.44h.375v-.443c.875-.061 1.386-.529 1.386-1.207 0-.618-.39-.936-1.09-1.1l-.296-.07v-1.2c.376.043.614.248.671.532h.658c-.047-.575-.54-1.024-1.329-1.073V8.5h-.375v.45c-.747.073-1.255.522-1.255 1.158 0 .562.378.92 1.007 1.066l.248.061v1.272c-.384-.058-.639-.27-.696-.563h-.668zm1.36-1.354c-.369-.085-.569-.26-.569-.522 0-.294.216-.514.572-.578v1.1zm.432.746c.449.104.655.272.655.569 0 .339-.257.571-.709.614v-1.195z\"/> <path d=\"M1 0a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4.083q.088-.517.258-1H3a2 2 0 0 0-2-2V3a2 2 0 0 0 2-2h10a2 2 0 0 0 2 2v3.528c.38.34.717.728 1 1.154V1a1 1 0 0 0-1-1z\"/> <path d=\"M9.998 5.083 10 5a2 2 0 1 0-3.132 1.65 6 6 0 0 1 3.13-1.567\"/>","cash-stack":"<path d=\"M1 3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1zm7 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4\"/> <path d=\"M0 5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1zm3 0a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2V7a2 2 0 0 1-2-2z\"/>","check2":"<path d=\"M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0\"/>","check2-square":"<path d=\"M3 14.5A1.5 1.5 0 0 1 1.5 13V3A1.5 1.5 0 0 1 3 1.5h8a.5.5 0 0 1 0 1H3a.5.5 0 0 0-.5.5v10a.5.5 0 0 0 .5.5h10a.5.5 0 0 0 .5-.5V8a.5.5 0 0 1 1 0v5a1.5 1.5 0 0 1-1.5 1.5z\"/> <path d=\"m8.354 10.354 7-7a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0\"/>","cloud":"<path d=\"M4.406 3.342A5.53 5.53 0 0 1 8 2c2.69 0 4.923 2 5.166 4.579C14.758 6.804 16 8.137 16 9.773 16 11.569 14.502 13 12.687 13H3.781C1.708 13 0 11.366 0 9.318c0-1.763 1.266-3.223 2.942-3.593.143-.863.698-1.723 1.464-2.383m.653.757c-.757.653-1.153 1.44-1.153 2.056v.448l-.445.049C2.064 6.805 1 7.952 1 9.318 1 10.785 2.23 12 3.781 12h8.906C13.98 12 15 10.988 15 9.773c0-1.216-1.02-2.228-2.313-2.228h-.5v-.5C12.188 4.825 10.328 3 8 3a4.53 4.53 0 0 0-2.941 1.1z\"/>","credit-card":"<path d=\"M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v1h14V4a1 1 0 0 0-1-1zm13 4H1v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1z\"/> <path d=\"M2 10a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z\"/>","eraser":"<path d=\"M8.086 2.207a2 2 0 0 1 2.828 0l3.879 3.879a2 2 0 0 1 0 2.828l-5.5 5.5A2 2 0 0 1 7.879 15H5.12a2 2 0 0 1-1.414-.586l-2.5-2.5a2 2 0 0 1 0-2.828zm2.121.707a1 1 0 0 0-1.414 0L4.16 7.547l5.293 5.293 4.633-4.633a1 1 0 0 0 0-1.414zM8.746 13.547 3.453 8.254 1.914 9.793a1 1 0 0 0 0 1.414l2.5 2.5a1 1 0 0 0 .707.293H7.88a1 1 0 0 0 .707-.293z\"/>","exclamation-triangle":"<path d=\"M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.15.15 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.2.2 0 0 1-.054.06.1.1 0 0 1-.066.017H1.146a.1.1 0 0 1-.066-.017.2.2 0 0 1-.054-.06.18.18 0 0 1 .002-.183L7.884 2.073a.15.15 0 0 1 .054-.057m1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767z\"/> <path d=\"M7.002 12a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 5.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z\"/>","file-earmark-pdf":"<path d=\"M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2M9.5 3A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5z\"/> <path d=\"M4.603 14.087a.8.8 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.7 7.7 0 0 1 1.482-.645 20 20 0 0 0 1.062-2.227 7.3 7.3 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a11 11 0 0 0 .98 1.686 5.8 5.8 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.86.86 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.7 5.7 0 0 1-.911-.95 11.7 11.7 0 0 0-1.997.406 11.3 11.3 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.8.8 0 0 1-.58.029m1.379-1.901q-.25.115-.459.238c-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361q.016.032.026.044l.035-.012c.137-.056.355-.235.635-.572a8 8 0 0 0 .45-.606m1.64-1.33a13 13 0 0 1 1.01-.193 12 12 0 0 1-.51-.858 21 21 0 0 1-.5 1.05zm2.446.45q.226.245.435.41c.24.19.407.253.498.256a.1.1 0 0 0 .07-.015.3.3 0 0 0 .094-.125.44.44 0 0 0 .059-.2.1.1 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a4 4 0 0 0-.612-.053zM8.078 7.8a7 7 0 0 0 .2-.828q.046-.282.038-.465a.6.6 0 0 0-.032-.198.5.5 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822q.036.167.09.346z\"/>","file-earmark-spreadsheet":"<path d=\"M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2M9.5 3A1.5 1.5 0 0 0 11 4.5h2V9H3V2a1 1 0 0 1 1-1h5.5zM3 12v-2h2v2zm0 1h2v2H4a1 1 0 0 1-1-1zm3 2v-2h3v2zm4 0v-2h3v1a1 1 0 0 1-1 1zm3-3h-3v-2h3zm-7 0v-2h3v2z\"/>","floppy":"<path d=\"M11 2H9v3h2z\"/> <path d=\"M1.5 0h11.586a1.5 1.5 0 0 1 1.06.44l1.415 1.414A1.5 1.5 0 0 1 16 2.914V14.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 14.5v-13A1.5 1.5 0 0 1 1.5 0M1 1.5v13a.5.5 0 0 0 .5.5H2v-4.5A1.5 1.5 0 0 1 3.5 9h9a1.5 1.5 0 0 1 1.5 1.5V15h.5a.5.5 0 0 0 .5-.5V2.914a.5.5 0 0 0-.146-.353l-1.415-1.415A.5.5 0 0 0 13.086 1H13v4.5A1.5 1.5 0 0 1 11.5 7h-7A1.5 1.5 0 0 1 3 5.5V1H1.5a.5.5 0 0 0-.5.5m3 4a.5.5 0 0 0 .5.5h7a.5.5 0 0 0 .5-.5V1H4zM3 15h10v-4.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5z\"/>","folder":"<path d=\"M.54 3.87.5 3a2 2 0 0 1 2-2h3.672a2 2 0 0 1 1.414.586l.828.828A2 2 0 0 0 9.828 3h3.982a2 2 0 0 1 1.992 2.181l-.637 7A2 2 0 0 1 13.174 14H2.826a2 2 0 0 1-1.991-1.819l-.637-7a2 2 0 0 1 .342-1.31zM2.19 4a1 1 0 0 0-.996 1.09l.637 7a1 1 0 0 0 .995.91h10.348a1 1 0 0 0 .995-.91l.637-7A1 1 0 0 0 13.81 4zm4.69-1.707A1 1 0 0 0 6.172 2H2.5a1 1 0 0 0-1 .981l.006.139q.323-.119.684-.12h5.396z\"/>","folder2-open":"<path d=\"M1 3.5A1.5 1.5 0 0 1 2.5 2h2.764c.958 0 1.76.56 2.311 1.184C7.985 3.648 8.48 4 9 4h4.5A1.5 1.5 0 0 1 15 5.5v.64c.57.265.94.876.856 1.546l-.64 5.124A2.5 2.5 0 0 1 12.733 15H3.266a2.5 2.5 0 0 1-2.481-2.19l-.64-5.124A1.5 1.5 0 0 1 1 6.14zM2 6h12v-.5a.5.5 0 0 0-.5-.5H9c-.964 0-1.71-.629-2.174-1.154C6.374 3.334 5.82 3 5.264 3H2.5a.5.5 0 0 0-.5.5zm-.367 1a.5.5 0 0 0-.496.562l.64 5.124A1.5 1.5 0 0 0 3.266 14h9.468a1.5 1.5 0 0 0 1.489-1.314l.64-5.124A.5.5 0 0 0 14.367 7z\"/>","gear":"<path d=\"M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492M5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0\"/> <path d=\"M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115z\"/>","graph-up-arrow":"<path fill-rule=\"evenodd\" d=\"M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5\"/>","heart-pulse":"<path d=\"m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053.918 3.995.78 5.323 1.508 7H.43c-2.128-5.697 4.165-8.83 7.394-5.857q.09.083.176.171a3 3 0 0 1 .176-.17c3.23-2.974 9.522.159 7.394 5.856h-1.078c.728-1.677.59-3.005.108-3.947C13.486.878 10.4.28 8.717 2.01zM2.212 10h1.315C4.593 11.183 6.05 12.458 8 13.795c1.949-1.337 3.407-2.612 4.473-3.795h1.315c-1.265 1.566-3.14 3.25-5.788 5-2.648-1.75-4.523-3.434-5.788-5\"/> <path d=\"M10.464 3.314a.5.5 0 0 0-.945.049L7.921 8.956 6.464 5.314a.5.5 0 0 0-.88-.091L3.732 8H.5a.5.5 0 0 0 0 1H4a.5.5 0 0 0 .416-.223l1.473-2.209 1.647 4.118a.5.5 0 0 0 .945-.049l1.598-5.593 1.457 3.642A.5.5 0 0 0 12 9h3.5a.5.5 0 0 0 0-1h-3.162z\"/>","hospital":"<path d=\"M8.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM13.25 9a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zm-11-4a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5A.25.25 0 0 0 3 9.75v-.5A.25.25 0 0 0 2.75 9zm0 2a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25z\"/> <path d=\"M5 1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 1 1v4h3a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V3a1 1 0 0 1 1-1zm2 14h2v-3H7zm3 0h1V3H5v12h1v-3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1zm0-14H6v1h4zm2 7v7h3V8zm-8 7V8H1v7z\"/>","hourglass-split":"<path d=\"M2.5 15a.5.5 0 1 1 0-1h1v-1a4.5 4.5 0 0 1 2.557-4.06c.29-.139.443-.377.443-.59v-.7c0-.213-.154-.451-.443-.59A4.5 4.5 0 0 1 3.5 3V2h-1a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-1v1a4.5 4.5 0 0 1-2.557 4.06c-.29.139-.443.377-.443.59v.7c0 .213.154.451.443.59A4.5 4.5 0 0 1 12.5 13v1h1a.5.5 0 0 1 0 1zm2-13v1c0 .537.12 1.045.337 1.5h6.326c.216-.455.337-.963.337-1.5V2zm3 6.35c0 .701-.478 1.236-1.011 1.492A3.5 3.5 0 0 0 4.5 13s.866-1.299 3-1.48zm1 0v3.17c2.134.181 3 1.48 3 1.48a3.5 3.5 0 0 0-1.989-3.158C8.978 9.586 8.5 9.052 8.5 8.351z\"/>","house":"<path d=\"M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z\"/>","image":"<path d=\"M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0\"/> <path d=\"M2.002 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm12 1a1 1 0 0 1 1 1v6.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12V3a1 1 0 0 1 1-1z\"/>","info-circle":"<path d=\"M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16\"/> <path d=\"m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0\"/>","key":"<path d=\"M0 8a4 4 0 0 1 7.465-2H14a.5.5 0 0 1 .354.146l1.5 1.5a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0L13 9.207l-.646.647a.5.5 0 0 1-.708 0L11 9.207l-.646.647a.5.5 0 0 1-.708 0L9 9.207l-.646.647A.5.5 0 0 1 8 10h-.535A4 4 0 0 1 0 8m4-3a3 3 0 1 0 2.712 4.285A.5.5 0 0 1 7.163 9h.63l.853-.854a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.793-.793-1-1h-6.63a.5.5 0 0 1-.451-.285A3 3 0 0 0 4 5\"/> <path d=\"M4 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0\"/>","lightbulb":"<path d=\"M2 6a6 6 0 1 1 10.174 4.31c-.203.196-.359.4-.453.619l-.762 1.769A.5.5 0 0 1 10.5 13a.5.5 0 0 1 0 1 .5.5 0 0 1 0 1l-.224.447a1 1 0 0 1-.894.553H6.618a1 1 0 0 1-.894-.553L5.5 15a.5.5 0 0 1 0-1 .5.5 0 0 1 0-1 .5.5 0 0 1-.46-.302l-.761-1.77a2 2 0 0 0-.453-.618A5.98 5.98 0 0 1 2 6m6-5a5 5 0 0 0-3.479 8.592c.263.254.514.564.676.941L5.83 12h4.342l.632-1.467c.162-.377.413-.687.676-.941A5 5 0 0 0 8 1\"/>","link-45deg":"<path d=\"M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z\"/> <path d=\"M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z\"/>","lock":"<path d=\"M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2m3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2M5 8h6a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1\"/>","moon-stars":"<path d=\"M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286\"/> <path d=\"M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z\"/>","palette":"<path d=\"M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3\"/> <path d=\"M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7\"/>","pencil":"<path d=\"M12.146.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1 0 .708l-10 10a.5.5 0 0 1-.168.11l-5 2a.5.5 0 0 1-.65-.65l2-5a.5.5 0 0 1 .11-.168zM11.207 2.5 13.5 4.793 14.793 3.5 12.5 1.207zm1.586 3L10.5 3.207 4 9.707V10h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.293zm-9.761 5.175-.106.106-1.528 3.821 3.821-1.528.106-.106A.5.5 0 0 1 5 12.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.468-.325\"/>","people":"<path d=\"M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1zm-7.978-1L7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002-.014.002zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.936 9.28a6 6 0 0 0-1.23-.247A7 7 0 0 0 5 9c-4 0-5 3-5 4q0 1 1 1h4.216A2.24 2.24 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816M4.92 10A5.5 5.5 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4\"/>","person":"<path d=\"M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z\"/>","person-badge":"<path d=\"M6.5 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0\"/> <path d=\"M4.5 0A2.5 2.5 0 0 0 2 2.5V14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2.5A2.5 2.5 0 0 0 11.5 0zM3 2.5A1.5 1.5 0 0 1 4.5 1h7A1.5 1.5 0 0 1 13 2.5v10.795a4.2 4.2 0 0 0-.776-.492C11.392 12.387 10.063 12 8 12s-3.392.387-4.224.803a4.2 4.2 0 0 0-.776.492z\"/>","pin":"<path d=\"M4.146.146A.5.5 0 0 1 4.5 0h7a.5.5 0 0 1 .5.5c0 .68-.342 1.174-.646 1.479-.126.125-.25.224-.354.298v4.431l.078.048c.203.127.476.314.751.555C12.36 7.775 13 8.527 13 9.5a.5.5 0 0 1-.5.5h-4v4.5c0 .276-.224 1.5-.5 1.5s-.5-1.224-.5-1.5V10h-4a.5.5 0 0 1-.5-.5c0-.973.64-1.725 1.17-2.189A6 6 0 0 1 5 6.708V2.277a3 3 0 0 1-.354-.298C4.342 1.674 4 1.179 4 .5a.5.5 0 0 1 .146-.354m1.58 1.408-.002-.001zm-.002-.001.002.001A.5.5 0 0 1 6 2v5a.5.5 0 0 1-.276.447h-.002l-.012.007-.054.03a5 5 0 0 0-.827.58c-.318.278-.585.596-.725.936h7.792c-.14-.34-.407-.658-.725-.936a5 5 0 0 0-.881-.61l-.012-.006h-.002A.5.5 0 0 1 10 7V2a.5.5 0 0 1 .295-.458 1.8 1.8 0 0 0 .351-.271c.08-.08.155-.17.214-.271H5.14q.091.15.214.271a1.8 1.8 0 0 0 .37.282\"/>","plus-lg":"<path fill-rule=\"evenodd\" d=\"M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2\"/>","receipt":"<path d=\"M1.92.506a.5.5 0 0 1 .434.14L3 1.293l.646-.647a.5.5 0 0 1 .708 0L5 1.293l.646-.647a.5.5 0 0 1 .708 0L7 1.293l.646-.647a.5.5 0 0 1 .708 0L9 1.293l.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .801.13l.5 1A.5.5 0 0 1 15 2v12a.5.5 0 0 1-.053.224l-.5 1a.5.5 0 0 1-.8.13L13 14.707l-.646.647a.5.5 0 0 1-.708 0L11 14.707l-.646.647a.5.5 0 0 1-.708 0L9 14.707l-.646.647a.5.5 0 0 1-.708 0L7 14.707l-.646.647a.5.5 0 0 1-.708 0L5 14.707l-.646.647a.5.5 0 0 1-.708 0L3 14.707l-.646.647a.5.5 0 0 1-.801-.13l-.5-1A.5.5 0 0 1 1 14V2a.5.5 0 0 1 .053-.224l.5-1a.5.5 0 0 1 .367-.27m.217 1.338L2 2.118v11.764l.137.274.51-.51a.5.5 0 0 1 .707 0l.646.647.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.509.509.137-.274V2.118l-.137-.274-.51.51a.5.5 0 0 1-.707 0L12 1.707l-.646.647a.5.5 0 0 1-.708 0L10 1.707l-.646.647a.5.5 0 0 1-.708 0L8 1.707l-.646.647a.5.5 0 0 1-.708 0L6 1.707l-.646.647a.5.5 0 0 1-.708 0L4 1.707l-.646.647a.5.5 0 0 1-.708 0z\"/> <path d=\"M3 4.5a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5m8-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5\"/>","search":"<path d=\"M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0\"/>","send":"<path d=\"M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576zm6.787-8.201L1.591 6.602l4.339 2.76z\"/>","shop":"<path d=\"M2.97 1.35A1 1 0 0 1 3.73 1h8.54a1 1 0 0 1 .76.35l2.609 3.044A1.5 1.5 0 0 1 16 5.37v.255a2.375 2.375 0 0 1-4.25 1.458A2.37 2.37 0 0 1 9.875 8 2.37 2.37 0 0 1 8 7.083 2.37 2.37 0 0 1 6.125 8a2.37 2.37 0 0 1-1.875-.917A2.375 2.375 0 0 1 0 5.625V5.37a1.5 1.5 0 0 1 .361-.976zm1.78 4.275a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 1 0 2.75 0V5.37a.5.5 0 0 0-.12-.325L12.27 2H3.73L1.12 5.045A.5.5 0 0 0 1 5.37v.255a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0M1.5 8.5A.5.5 0 0 1 2 9v6h1v-5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5h6V9a.5.5 0 0 1 1 0v6h.5a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1H1V9a.5.5 0 0 1 .5-.5M4 15h3v-5H4zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm3 0h-2v3h2z\"/>","square":"<path d=\"M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z\"/>","star":"<path d=\"M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z\"/>","sun":"<path d=\"M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708\"/>","telephone":"<path d=\"M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z\"/>","tools":"<path d=\"M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3q0-.405-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708M3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026z\"/>","trash3":"<path d=\"M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5\"/>","truck":"<path d=\"M0 3.5A1.5 1.5 0 0 1 1.5 2h9A1.5 1.5 0 0 1 12 3.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-3.998-.085A1.5 1.5 0 0 1 0 10.5zm1.294 7.456A2 2 0 0 1 4.732 11h5.536a2 2 0 0 1 .732-.732V3.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v7a.5.5 0 0 0 .294.456M12 10a2 2 0 0 1 1.732 1h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12zm-9 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2\"/>","wallet2":"<path d=\"M12.136.326A1.5 1.5 0 0 1 14 1.78V3h.5A1.5 1.5 0 0 1 16 4.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 13.5v-9a1.5 1.5 0 0 1 1.432-1.499zM5.562 3H13V1.78a.5.5 0 0 0-.621-.484zM1.5 4a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5z\"/>","x-lg":"<path d=\"M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z\"/>"};
+var BI={"capsule":"<path d=\"M1.828 8.9 8.9 1.827a4 4 0 1 1 5.657 5.657l-7.07 7.071A4 4 0 1 1 1.827 8.9Zm9.128.771 2.893-2.893a3 3 0 1 0-4.243-4.242L6.713 5.429z\"/>","zoom-in":"<path fill-rule=\"evenodd\" d=\"M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11M13 6.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0\"/><path d=\"M10.344 11.742q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1 6.5 6.5 0 0 1-1.398 1.4z\"/><path fill-rule=\"evenodd\" d=\"M6.5 3a.5.5 0 0 1 .5.5V6h2.5a.5.5 0 0 1 0 1H7v2.5a.5.5 0 0 1-1 0V7H3.5a.5.5 0 0 1 0-1H6V3.5a.5.5 0 0 1 .5-.5\"/>","zoom-out":"<path fill-rule=\"evenodd\" d=\"M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11M13 6.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0\"/><path d=\"M10.344 11.742q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1 6.5 6.5 0 0 1-1.398 1.4z\"/><path fill-rule=\"evenodd\" d=\"M3 6.5a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5\"/>","list":"<path fill-rule=\"evenodd\" d=\"M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5\"/>","chevron-down":"<path fill-rule=\"evenodd\" d=\"M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708\"/>","chevron-left":"<path fill-rule=\"evenodd\" d=\"M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0\"/>","bar-chart":"<path d=\"M4 11H2v3h2zm5-4H7v7h2zm5-5v12h-2V2zm-2-1a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM6 7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm-5 4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1z\"/>","alarm":"<path d=\"M8.5 5.5a.5.5 0 0 0-1 0v3.362l-1.429 2.38a.5.5 0 1 0 .858.515l1.5-2.5A.5.5 0 0 0 8.5 9z\"/> <path d=\"M6.5 0a.5.5 0 0 0 0 1H7v1.07a7.001 7.001 0 0 0-3.273 12.474l-.602.602a.5.5 0 0 0 .707.708l.746-.746A6.97 6.97 0 0 0 8 16a6.97 6.97 0 0 0 3.422-.892l.746.746a.5.5 0 0 0 .707-.708l-.601-.602A7.001 7.001 0 0 0 9 2.07V1h.5a.5.5 0 0 0 0-1zm1.038 3.018a6 6 0 0 1 .924 0 6 6 0 1 1-.924 0M0 3.5c0 .753.333 1.429.86 1.887A8.04 8.04 0 0 1 4.387 1.86 2.5 2.5 0 0 0 0 3.5M13.5 1c-.753 0-1.429.333-1.887.86a8.04 8.04 0 0 1 3.527 3.527A2.5 2.5 0 0 0 13.5 1\"/>","arrow-counterclockwise":"<path fill-rule=\"evenodd\" d=\"M8 3a5 5 0 1 1-4.546 2.914.5.5 0 0 0-.908-.417A6 6 0 1 0 8 2z\"/> <path d=\"M8 4.466V.534a.25.25 0 0 0-.41-.192L5.23 2.308a.25.25 0 0 0 0 .384l2.36 1.966A.25.25 0 0 0 8 4.466\"/>","arrow-down-circle":"<path fill-rule=\"evenodd\" d=\"M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293z\"/>","arrow-right":"<path fill-rule=\"evenodd\" d=\"M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8\"/>","bank":"<path d=\"m8 0 6.61 3h.89a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5H15v7a.5.5 0 0 1 .485.38l.5 2a.498.498 0 0 1-.485.62H.5a.498.498 0 0 1-.485-.62l.5-2A.5.5 0 0 1 1 13V6H.5a.5.5 0 0 1-.5-.5v-2A.5.5 0 0 1 .5 3h.89zM3.777 3h8.447L8 1zM2 6v7h1V6zm2 0v7h2.5V6zm3.5 0v7h1V6zm2 0v7H12V6zM13 6v7h1V6zm2-1V4H1v1zm-.39 9H1.39l-.25 1h13.72z\"/>","bell":"<path d=\"M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6\"/>","box-arrow-right":"<path fill-rule=\"evenodd\" d=\"M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z\"/> <path fill-rule=\"evenodd\" d=\"M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z\"/>","box-seam":"<path d=\"M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2zm3.564 1.426L5.596 5 8 5.961 14.154 3.5zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z\"/>","calculator":"<path d=\"M12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z\"/> <path d=\"M4 2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1-.5-.5zm0 4a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z\"/>","calendar-event":"<path d=\"M11 6.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z\"/> <path d=\"M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z\"/>","camera":"<path d=\"M15 12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h1.172a3 3 0 0 0 2.12-.879l.83-.828A1 1 0 0 1 6.827 3h2.344a1 1 0 0 1 .707.293l.828.828A3 3 0 0 0 12.828 5H14a1 1 0 0 1 1 1zM2 4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-1.172a2 2 0 0 1-1.414-.586l-.828-.828A2 2 0 0 0 9.172 2H6.828a2 2 0 0 0-1.414.586l-.828.828A2 2 0 0 1 3.172 4z\"/> <path d=\"M8 11a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m0 1a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 6.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0\"/>","card-list":"<path d=\"M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2z\"/> <path d=\"M5 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 5 8m0-2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m0 5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m-1-5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0M4 8a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m0 2.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0\"/>","cart3":"<path d=\"M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2\"/>","cash-coin":"<path fill-rule=\"evenodd\" d=\"M11 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8m5-4a5 5 0 1 1-10 0 5 5 0 0 1 10 0\"/> <path d=\"M9.438 11.944c.047.596.518 1.06 1.363 1.116v.44h.375v-.443c.875-.061 1.386-.529 1.386-1.207 0-.618-.39-.936-1.09-1.1l-.296-.07v-1.2c.376.043.614.248.671.532h.658c-.047-.575-.54-1.024-1.329-1.073V8.5h-.375v.45c-.747.073-1.255.522-1.255 1.158 0 .562.378.92 1.007 1.066l.248.061v1.272c-.384-.058-.639-.27-.696-.563h-.668zm1.36-1.354c-.369-.085-.569-.26-.569-.522 0-.294.216-.514.572-.578v1.1zm.432.746c.449.104.655.272.655.569 0 .339-.257.571-.709.614v-1.195z\"/> <path d=\"M1 0a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4.083q.088-.517.258-1H3a2 2 0 0 0-2-2V3a2 2 0 0 0 2-2h10a2 2 0 0 0 2 2v3.528c.38.34.717.728 1 1.154V1a1 1 0 0 0-1-1z\"/> <path d=\"M9.998 5.083 10 5a2 2 0 1 0-3.132 1.65 6 6 0 0 1 3.13-1.567\"/>","cash-stack":"<path d=\"M1 3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1zm7 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4\"/> <path d=\"M0 5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1zm3 0a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2V7a2 2 0 0 1-2-2z\"/>","check2":"<path d=\"M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0\"/>","check2-square":"<path d=\"M3 14.5A1.5 1.5 0 0 1 1.5 13V3A1.5 1.5 0 0 1 3 1.5h8a.5.5 0 0 1 0 1H3a.5.5 0 0 0-.5.5v10a.5.5 0 0 0 .5.5h10a.5.5 0 0 0 .5-.5V8a.5.5 0 0 1 1 0v5a1.5 1.5 0 0 1-1.5 1.5z\"/> <path d=\"m8.354 10.354 7-7a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0\"/>","cloud":"<path d=\"M4.406 3.342A5.53 5.53 0 0 1 8 2c2.69 0 4.923 2 5.166 4.579C14.758 6.804 16 8.137 16 9.773 16 11.569 14.502 13 12.687 13H3.781C1.708 13 0 11.366 0 9.318c0-1.763 1.266-3.223 2.942-3.593.143-.863.698-1.723 1.464-2.383m.653.757c-.757.653-1.153 1.44-1.153 2.056v.448l-.445.049C2.064 6.805 1 7.952 1 9.318 1 10.785 2.23 12 3.781 12h8.906C13.98 12 15 10.988 15 9.773c0-1.216-1.02-2.228-2.313-2.228h-.5v-.5C12.188 4.825 10.328 3 8 3a4.53 4.53 0 0 0-2.941 1.1z\"/>","credit-card":"<path d=\"M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v1h14V4a1 1 0 0 0-1-1zm13 4H1v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1z\"/> <path d=\"M2 10a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z\"/>","eraser":"<path d=\"M8.086 2.207a2 2 0 0 1 2.828 0l3.879 3.879a2 2 0 0 1 0 2.828l-5.5 5.5A2 2 0 0 1 7.879 15H5.12a2 2 0 0 1-1.414-.586l-2.5-2.5a2 2 0 0 1 0-2.828zm2.121.707a1 1 0 0 0-1.414 0L4.16 7.547l5.293 5.293 4.633-4.633a1 1 0 0 0 0-1.414zM8.746 13.547 3.453 8.254 1.914 9.793a1 1 0 0 0 0 1.414l2.5 2.5a1 1 0 0 0 .707.293H7.88a1 1 0 0 0 .707-.293z\"/>","exclamation-triangle":"<path d=\"M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.15.15 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.2.2 0 0 1-.054.06.1.1 0 0 1-.066.017H1.146a.1.1 0 0 1-.066-.017.2.2 0 0 1-.054-.06.18.18 0 0 1 .002-.183L7.884 2.073a.15.15 0 0 1 .054-.057m1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767z\"/> <path d=\"M7.002 12a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 5.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z\"/>","file-earmark-pdf":"<path d=\"M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2M9.5 3A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5.5z\"/> <path d=\"M4.603 14.087a.8.8 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.7 7.7 0 0 1 1.482-.645 20 20 0 0 0 1.062-2.227 7.3 7.3 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a11 11 0 0 0 .98 1.686 5.8 5.8 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.86.86 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.7 5.7 0 0 1-.911-.95 11.7 11.7 0 0 0-1.997.406 11.3 11.3 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.8.8 0 0 1-.58.029m1.379-1.901q-.25.115-.459.238c-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361q.016.032.026.044l.035-.012c.137-.056.355-.235.635-.572a8 8 0 0 0 .45-.606m1.64-1.33a13 13 0 0 1 1.01-.193 12 12 0 0 1-.51-.858 21 21 0 0 1-.5 1.05zm2.446.45q.226.245.435.41c.24.19.407.253.498.256a.1.1 0 0 0 .07-.015.3.3 0 0 0 .094-.125.44.44 0 0 0 .059-.2.1.1 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a4 4 0 0 0-.612-.053zM8.078 7.8a7 7 0 0 0 .2-.828q.046-.282.038-.465a.6.6 0 0 0-.032-.198.5.5 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822q.036.167.09.346z\"/>","file-earmark-spreadsheet":"<path d=\"M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2M9.5 3A1.5 1.5 0 0 0 11 4.5h2V9H3V2a1 1 0 0 1 1-1h5.5zM3 12v-2h2v2zm0 1h2v2H4a1 1 0 0 1-1-1zm3 2v-2h3v2zm4 0v-2h3v1a1 1 0 0 1-1 1zm3-3h-3v-2h3zm-7 0v-2h3v2z\"/>","floppy":"<path d=\"M11 2H9v3h2z\"/> <path d=\"M1.5 0h11.586a1.5 1.5 0 0 1 1.06.44l1.415 1.414A1.5 1.5 0 0 1 16 2.914V14.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 14.5v-13A1.5 1.5 0 0 1 1.5 0M1 1.5v13a.5.5 0 0 0 .5.5H2v-4.5A1.5 1.5 0 0 1 3.5 9h9a1.5 1.5 0 0 1 1.5 1.5V15h.5a.5.5 0 0 0 .5-.5V2.914a.5.5 0 0 0-.146-.353l-1.415-1.415A.5.5 0 0 0 13.086 1H13v4.5A1.5 1.5 0 0 1 11.5 7h-7A1.5 1.5 0 0 1 3 5.5V1H1.5a.5.5 0 0 0-.5.5m3 4a.5.5 0 0 0 .5.5h7a.5.5 0 0 0 .5-.5V1H4zM3 15h10v-4.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5z\"/>","folder":"<path d=\"M.54 3.87.5 3a2 2 0 0 1 2-2h3.672a2 2 0 0 1 1.414.586l.828.828A2 2 0 0 0 9.828 3h3.982a2 2 0 0 1 1.992 2.181l-.637 7A2 2 0 0 1 13.174 14H2.826a2 2 0 0 1-1.991-1.819l-.637-7a2 2 0 0 1 .342-1.31zM2.19 4a1 1 0 0 0-.996 1.09l.637 7a1 1 0 0 0 .995.91h10.348a1 1 0 0 0 .995-.91l.637-7A1 1 0 0 0 13.81 4zm4.69-1.707A1 1 0 0 0 6.172 2H2.5a1 1 0 0 0-1 .981l.006.139q.323-.119.684-.12h5.396z\"/>","folder2-open":"<path d=\"M1 3.5A1.5 1.5 0 0 1 2.5 2h2.764c.958 0 1.76.56 2.311 1.184C7.985 3.648 8.48 4 9 4h4.5A1.5 1.5 0 0 1 15 5.5v.64c.57.265.94.876.856 1.546l-.64 5.124A2.5 2.5 0 0 1 12.733 15H3.266a2.5 2.5 0 0 1-2.481-2.19l-.64-5.124A1.5 1.5 0 0 1 1 6.14zM2 6h12v-.5a.5.5 0 0 0-.5-.5H9c-.964 0-1.71-.629-2.174-1.154C6.374 3.334 5.82 3 5.264 3H2.5a.5.5 0 0 0-.5.5zm-.367 1a.5.5 0 0 0-.496.562l.64 5.124A1.5 1.5 0 0 0 3.266 14h9.468a1.5 1.5 0 0 0 1.489-1.314l.64-5.124A.5.5 0 0 0 14.367 7z\"/>","gear":"<path d=\"M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492M5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0\"/> <path d=\"M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115z\"/>","graph-up-arrow":"<path fill-rule=\"evenodd\" d=\"M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5\"/>","heart-pulse":"<path d=\"m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053.918 3.995.78 5.323 1.508 7H.43c-2.128-5.697 4.165-8.83 7.394-5.857q.09.083.176.171a3 3 0 0 1 .176-.17c3.23-2.974 9.522.159 7.394 5.856h-1.078c.728-1.677.59-3.005.108-3.947C13.486.878 10.4.28 8.717 2.01zM2.212 10h1.315C4.593 11.183 6.05 12.458 8 13.795c1.949-1.337 3.407-2.612 4.473-3.795h1.315c-1.265 1.566-3.14 3.25-5.788 5-2.648-1.75-4.523-3.434-5.788-5\"/> <path d=\"M10.464 3.314a.5.5 0 0 0-.945.049L7.921 8.956 6.464 5.314a.5.5 0 0 0-.88-.091L3.732 8H.5a.5.5 0 0 0 0 1H4a.5.5 0 0 0 .416-.223l1.473-2.209 1.647 4.118a.5.5 0 0 0 .945-.049l1.598-5.593 1.457 3.642A.5.5 0 0 0 12 9h3.5a.5.5 0 0 0 0-1h-3.162z\"/>","hospital":"<path d=\"M8.5 5.034v1.1l.953-.55.5.867L9 7l.953.55-.5.866-.953-.55v1.1h-1v-1.1l-.953.55-.5-.866L7 7l-.953-.55.5-.866.953.55v-1.1zM13.25 9a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM13 11.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25zm.25 1.75a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zm-11-4a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5A.25.25 0 0 0 3 9.75v-.5A.25.25 0 0 0 2.75 9zm0 2a.25.25 0 0 0-.25.25v.5c0 .138.112.25.25.25h.5a.25.25 0 0 0 .25-.25v-.5a.25.25 0 0 0-.25-.25zM2 13.25a.25.25 0 0 1 .25-.25h.5a.25.25 0 0 1 .25.25v.5a.25.25 0 0 1-.25.25h-.5a.25.25 0 0 1-.25-.25z\"/> <path d=\"M5 1a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 1 1v4h3a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V3a1 1 0 0 1 1-1zm2 14h2v-3H7zm3 0h1V3H5v12h1v-3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1zm0-14H6v1h4zm2 7v7h3V8zm-8 7V8H1v7z\"/>","hourglass-split":"<path d=\"M2.5 15a.5.5 0 1 1 0-1h1v-1a4.5 4.5 0 0 1 2.557-4.06c.29-.139.443-.377.443-.59v-.7c0-.213-.154-.451-.443-.59A4.5 4.5 0 0 1 3.5 3V2h-1a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-1v1a4.5 4.5 0 0 1-2.557 4.06c-.29.139-.443.377-.443.59v.7c0 .213.154.451.443.59A4.5 4.5 0 0 1 12.5 13v1h1a.5.5 0 0 1 0 1zm2-13v1c0 .537.12 1.045.337 1.5h6.326c.216-.455.337-.963.337-1.5V2zm3 6.35c0 .701-.478 1.236-1.011 1.492A3.5 3.5 0 0 0 4.5 13s.866-1.299 3-1.48zm1 0v3.17c2.134.181 3 1.48 3 1.48a3.5 3.5 0 0 0-1.989-3.158C8.978 9.586 8.5 9.052 8.5 8.351z\"/>","house":"<path d=\"M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z\"/>","image":"<path d=\"M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0\"/> <path d=\"M2.002 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm12 1a1 1 0 0 1 1 1v6.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12V3a1 1 0 0 1 1-1z\"/>","info-circle":"<path d=\"M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16\"/> <path d=\"m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0\"/>","key":"<path d=\"M0 8a4 4 0 0 1 7.465-2H14a.5.5 0 0 1 .354.146l1.5 1.5a.5.5 0 0 1 0 .708l-1.5 1.5a.5.5 0 0 1-.708 0L13 9.207l-.646.647a.5.5 0 0 1-.708 0L11 9.207l-.646.647a.5.5 0 0 1-.708 0L9 9.207l-.646.647A.5.5 0 0 1 8 10h-.535A4 4 0 0 1 0 8m4-3a3 3 0 1 0 2.712 4.285A.5.5 0 0 1 7.163 9h.63l.853-.854a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.793-.793-1-1h-6.63a.5.5 0 0 1-.451-.285A3 3 0 0 0 4 5\"/> <path d=\"M4 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0\"/>","lightbulb":"<path d=\"M2 6a6 6 0 1 1 10.174 4.31c-.203.196-.359.4-.453.619l-.762 1.769A.5.5 0 0 1 10.5 13a.5.5 0 0 1 0 1 .5.5 0 0 1 0 1l-.224.447a1 1 0 0 1-.894.553H6.618a1 1 0 0 1-.894-.553L5.5 15a.5.5 0 0 1 0-1 .5.5 0 0 1 0-1 .5.5 0 0 1-.46-.302l-.761-1.77a2 2 0 0 0-.453-.618A5.98 5.98 0 0 1 2 6m6-5a5 5 0 0 0-3.479 8.592c.263.254.514.564.676.941L5.83 12h4.342l.632-1.467c.162-.377.413-.687.676-.941A5 5 0 0 0 8 1\"/>","link-45deg":"<path d=\"M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z\"/> <path d=\"M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z\"/>","lock":"<path d=\"M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2m3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2M5 8h6a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1\"/>","moon-stars":"<path d=\"M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286\"/> <path d=\"M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z\"/>","palette":"<path d=\"M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3\"/> <path d=\"M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7\"/>","pencil":"<path d=\"M12.146.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1 0 .708l-10 10a.5.5 0 0 1-.168.11l-5 2a.5.5 0 0 1-.65-.65l2-5a.5.5 0 0 1 .11-.168zM11.207 2.5 13.5 4.793 14.793 3.5 12.5 1.207zm1.586 3L10.5 3.207 4 9.707V10h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.293zm-9.761 5.175-.106.106-1.528 3.821 3.821-1.528.106-.106A.5.5 0 0 1 5 12.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.468-.325\"/>","people":"<path d=\"M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1zm-7.978-1L7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002-.014.002zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0M6.936 9.28a6 6 0 0 0-1.23-.247A7 7 0 0 0 5 9c-4 0-5 3-5 4q0 1 1 1h4.216A2.24 2.24 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.526-.569.846-.816M4.92 10A5.5 5.5 0 0 0 4 13H1c0-.26.164-1.03.76-1.724.545-.636 1.492-1.256 3.16-1.275ZM1.5 5.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-2a2 2 0 1 0 0 4 2 2 0 0 0 0-4\"/>","person":"<path d=\"M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z\"/>","person-badge":"<path d=\"M6.5 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0\"/> <path d=\"M4.5 0A2.5 2.5 0 0 0 2 2.5V14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2.5A2.5 2.5 0 0 0 11.5 0zM3 2.5A1.5 1.5 0 0 1 4.5 1h7A1.5 1.5 0 0 1 13 2.5v10.795a4.2 4.2 0 0 0-.776-.492C11.392 12.387 10.063 12 8 12s-3.392.387-4.224.803a4.2 4.2 0 0 0-.776.492z\"/>","pin":"<path d=\"M4.146.146A.5.5 0 0 1 4.5 0h7a.5.5 0 0 1 .5.5c0 .68-.342 1.174-.646 1.479-.126.125-.25.224-.354.298v4.431l.078.048c.203.127.476.314.751.555C12.36 7.775 13 8.527 13 9.5a.5.5 0 0 1-.5.5h-4v4.5c0 .276-.224 1.5-.5 1.5s-.5-1.224-.5-1.5V10h-4a.5.5 0 0 1-.5-.5c0-.973.64-1.725 1.17-2.189A6 6 0 0 1 5 6.708V2.277a3 3 0 0 1-.354-.298C4.342 1.674 4 1.179 4 .5a.5.5 0 0 1 .146-.354m1.58 1.408-.002-.001zm-.002-.001.002.001A.5.5 0 0 1 6 2v5a.5.5 0 0 1-.276.447h-.002l-.012.007-.054.03a5 5 0 0 0-.827.58c-.318.278-.585.596-.725.936h7.792c-.14-.34-.407-.658-.725-.936a5 5 0 0 0-.881-.61l-.012-.006h-.002A.5.5 0 0 1 10 7V2a.5.5 0 0 1 .295-.458 1.8 1.8 0 0 0 .351-.271c.08-.08.155-.17.214-.271H5.14q.091.15.214.271a1.8 1.8 0 0 0 .37.282\"/>","plus-lg":"<path fill-rule=\"evenodd\" d=\"M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2\"/>","receipt":"<path d=\"M1.92.506a.5.5 0 0 1 .434.14L3 1.293l.646-.647a.5.5 0 0 1 .708 0L5 1.293l.646-.647a.5.5 0 0 1 .708 0L7 1.293l.646-.647a.5.5 0 0 1 .708 0L9 1.293l.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .708 0l.646.647.646-.647a.5.5 0 0 1 .801.13l.5 1A.5.5 0 0 1 15 2v12a.5.5 0 0 1-.053.224l-.5 1a.5.5 0 0 1-.8.13L13 14.707l-.646.647a.5.5 0 0 1-.708 0L11 14.707l-.646.647a.5.5 0 0 1-.708 0L9 14.707l-.646.647a.5.5 0 0 1-.708 0L7 14.707l-.646.647a.5.5 0 0 1-.708 0L5 14.707l-.646.647a.5.5 0 0 1-.708 0L3 14.707l-.646.647a.5.5 0 0 1-.801-.13l-.5-1A.5.5 0 0 1 1 14V2a.5.5 0 0 1 .053-.224l.5-1a.5.5 0 0 1 .367-.27m.217 1.338L2 2.118v11.764l.137.274.51-.51a.5.5 0 0 1 .707 0l.646.647.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.646.646.646-.646a.5.5 0 0 1 .708 0l.509.509.137-.274V2.118l-.137-.274-.51.51a.5.5 0 0 1-.707 0L12 1.707l-.646.647a.5.5 0 0 1-.708 0L10 1.707l-.646.647a.5.5 0 0 1-.708 0L8 1.707l-.646.647a.5.5 0 0 1-.708 0L6 1.707l-.646.647a.5.5 0 0 1-.708 0L4 1.707l-.646.647a.5.5 0 0 1-.708 0z\"/> <path d=\"M3 4.5a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 1 1 0 1h-6a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5m8-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 0 1h-1a.5.5 0 0 1-.5-.5\"/>","search":"<path d=\"M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0\"/>","send":"<path d=\"M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576zm6.787-8.201L1.591 6.602l4.339 2.76z\"/>","shop":"<path d=\"M2.97 1.35A1 1 0 0 1 3.73 1h8.54a1 1 0 0 1 .76.35l2.609 3.044A1.5 1.5 0 0 1 16 5.37v.255a2.375 2.375 0 0 1-4.25 1.458A2.37 2.37 0 0 1 9.875 8 2.37 2.37 0 0 1 8 7.083 2.37 2.37 0 0 1 6.125 8a2.37 2.37 0 0 1-1.875-.917A2.375 2.375 0 0 1 0 5.625V5.37a1.5 1.5 0 0 1 .361-.976zm1.78 4.275a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0 1.375 1.375 0 1 0 2.75 0V5.37a.5.5 0 0 0-.12-.325L12.27 2H3.73L1.12 5.045A.5.5 0 0 0 1 5.37v.255a1.375 1.375 0 0 0 2.75 0 .5.5 0 0 1 1 0M1.5 8.5A.5.5 0 0 1 2 9v6h1v-5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5h6V9a.5.5 0 0 1 1 0v6h.5a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1H1V9a.5.5 0 0 1 .5-.5M4 15h3v-5H4zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1zm3 0h-2v3h2z\"/>","square":"<path d=\"M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z\"/>","star":"<path d=\"M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z\"/>","sun":"<path d=\"M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708\"/>","telephone":"<path d=\"M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z\"/>","tools":"<path d=\"M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3q0-.405-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708M3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026z\"/>","trash3":"<path d=\"M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5.03a.5.5 0 0 1 .47-.53Zm5.058 0a.5.5 0 0 1 .47.53l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .528-.47M8 4.5a.5.5 0 0 1 .5.5v8.5a.5.5 0 0 1-1 0V5a.5.5 0 0 1 .5-.5\"/>","truck":"<path d=\"M0 3.5A1.5 1.5 0 0 1 1.5 2h9A1.5 1.5 0 0 1 12 3.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-3.998-.085A1.5 1.5 0 0 1 0 10.5zm1.294 7.456A2 2 0 0 1 4.732 11h5.536a2 2 0 0 1 .732-.732V3.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v7a.5.5 0 0 0 .294.456M12 10a2 2 0 0 1 1.732 1h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12zm-9 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2m9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2\"/>","wallet2":"<path d=\"M12.136.326A1.5 1.5 0 0 1 14 1.78V3h.5A1.5 1.5 0 0 1 16 4.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 13.5v-9a1.5 1.5 0 0 1 1.432-1.499zM5.562 3H13V1.78a.5.5 0 0 0-.621-.484zM1.5 4a.5.5 0 0 0-.5.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5z\"/>","x-lg":"<path d=\"M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8z\"/>"};
 var BIE={"✎":"pencil","📄":"file-earmark-pdf","💵":"cash-coin","👥":"people","🌙":"moon-stars","☀":"sun","🏠":"house","💾":"floppy","⏳":"hourglass-split","📊":"file-earmark-spreadsheet","📤":"send","🗑":"trash3","🖼":"image","🧮":"calculator","📷":"camera","✕":"x-lg","🧾":"receipt","✓":"check2","📅":"calendar-event","📦":"box-seam","📋":"card-list","💰":"wallet2","🔔":"bell","☁":"cloud","⚙":"gear","📂":"folder2-open","↩":"arrow-counterclockwise","👷":"person-badge","🏦":"bank","💳":"credit-card","🏪":"shop","⏰":"alarm","🔑":"key","🧹":"eraser","🔒":"lock","⚠":"exclamation-triangle","✔":"check2","🚪":"box-arrow-right","🔍":"search","🛒":"cart3","🆕":"plus-lg","🔗":"link-45deg","☑":"check2-square","☐":"square","💡":"lightbulb","👤":"person","🔻":"arrow-down-circle","🛠":"tools","💸":"cash-stack","📌":"pin","🏥":"hospital","ℹ":"info-circle","🎨":"palette","📞":"telephone","＋":"plus-lg","🗂":"folder","🔙":"arrow-right"};
 var BIRE=/^\s*([\u2190-\u2BFF\u2600-\u27BF\uFF0B]|[\uD83C-\uD83E][\uDC00-\uDFFF])\uFE0F?\s*/;
 BI["clipboard2-check"]='<path d="M9.5 0a.5.5 0 0 1 .5.5.5.5 0 0 0 .5.5.5.5 0 0 1 .5.5V2a.5.5 0 0 1-.5.5h-5A.5.5 0 0 1 5 2v-.5a.5.5 0 0 1 .5-.5.5.5 0 0 0 .5-.5.5.5 0 0 1 .5-.5z"/><path d="M3 2.5a.5.5 0 0 1 .5-.5H4a.5.5 0 0 0 0-1h-.5A1.5 1.5 0 0 0 2 2.5v12A1.5 1.5 0 0 0 3.5 16h9a1.5 1.5 0 0 0 1.5-1.5v-12A1.5 1.5 0 0 0 12.5 1H12a.5.5 0 0 0 0 1h.5a.5.5 0 0 1 .5.5v12a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5z"/><path d="M10.854 7.854a.5.5 0 0 0-.708-.708L7.5 9.793 6.354 8.646a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0z"/>';
@@ -1798,7 +1824,7 @@ $("rsf").onchange=function(){var f=this.files&&this.files[0];if(!f)return;var r=
   sure("استرجاع نسخة "+fd(new Date(o.at))+" · "+ft(new Date(o.at))+(o.org?" — "+o.org:"")+"؟\n📦 "+c.wd+" سجل سحب"+("exe" in st?" · 🧾 "+c.ex+" مصروف":"")+("smv" in st?" · 🏪 "+c.inv+" قائمة":"")+(im.length?" · 📷 "+im.length+" صورة":"")+"\n⚠ ستُستبدل كل البيانات الحالية على هذا الجهاز بالنسخة.",function(){
    var put=im.length&&typeof XU!=="undefined"?im.reduce(function(p,id){return p.then(function(){return XU.imgPut(id,o.imgs[id]).catch(function(){})})},Promise.resolve()):Promise.resolve();
    put.then(function(){
-   try{if(!("ext" in st)){st.ext=S.ext;st.exe=S.exe;st.exs=S.exs}if(!("sup" in st)){st.sup=S.sup;st.smv=S.smv;st.spimp=S.spimp;st.spreset=S.spreset;st.spmig=S.spmig}if(!("org" in st))st.org=S.org;if(!("stf" in st)){st.stf=S.stf;st.sdb=S.sdb;st.stfseed=S.stfseed}if(!("rvm" in st)){st.rvm=S.rvm;st.rvs=S.rvs;st.rvimp=S.rvimp}if(!("jrd" in st)){st.jrd=S.jrd;st.jri=S.jri}if(!("lnd" in st))st.lnd=S.lnd;if(!("xcf" in st))st.xcf=S.xcf;localStorage.setItem("wd_state",JSON.stringify(st));location.reload()}catch(e){toast("تعذّر الاسترجاع")}})})};
+   try{if(!("ext" in st)){st.ext=S.ext;st.exe=S.exe;st.exs=S.exs}if(!("sup" in st)){st.sup=S.sup;st.smv=S.smv;st.spimp=S.spimp;st.spreset=S.spreset;st.spmig=S.spmig}if(!("org" in st))st.org=S.org;if(!("stf" in st)){st.stf=S.stf;st.sdb=S.sdb;st.stfseed=S.stfseed}if(!("rvm" in st)){st.rvm=S.rvm;st.rvs=S.rvs;st.rvimp=S.rvimp}if(!("jrd" in st)){st.jrd=S.jrd;st.jri=S.jri}if(!("lnd" in st))st.lnd=S.lnd;if(!("xcf" in st))st.xcf=S.xcf;if(!("phm" in st))st.phm=S.phm;localStorage.setItem("wd_state",JSON.stringify(st));location.reload()}catch(e){toast("تعذّر الاسترجاع")}})})};
  r.readAsText(f)};
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 /* ===== المستخدمون والكلفة ===== */
@@ -1928,7 +1954,7 @@ function renCost(a,b){if(CK()){if(a in S.cost){S.cost[b]=S.cost[a];delete S.cost
 function applyRen(){if(!S.ren||!S.ren.length)return;S.ren.forEach(function(r){if(r[0] in S.cost){S.cost[r[1]]=S.cost[r[0]];delete S.cost[r[0]]}svRen(r[0],r[1])});S.ren=[];saveCost()}
 function pwDlg(msg,cb){var i=$("mi");PWF=true;dlg(msg,"",true,function(v){i.type="text";i.setAttribute("autocomplete","off");cb(v)})}
 function enter(role){S.role=role;S.edit=false;$("login").hidden=true;renderAll();upd();drawLog();xpSync();sysNotify(false);if("Notification" in window&&Notification.permission==="granted")xpRegPeriodic();var l=xpList();if(l.length)setTimeout(function(){toast("⏳ "+l.length+" مادة قريبة الانتهاء أو منتهية — اضغط 🔔")},600);showHome()}
-function showLogin(){$("home").hidden=true;$("sv").hidden=true;$("dv").hidden=true;$("rv").hidden=true;$("lotm").hidden=true;$("xv").hidden=true;$("xm").hidden=true;$("xiv").hidden=true;$("apm").hidden=true;S.hmEd=false;S.role=null;S.cost={};S.key=null;S.edit=false;$("hs").hidden=true;$("cm").hidden=true;$("rp").hidden=true;$("jd").hidden=true;S.uid=null;LGS="";lgUpd();var ap=$("lgAP");if(ap){ap.value="";ap.parentNode.classList.remove("bad")}lgTab(lgTabGet());$("login").hidden=false}
+function showLogin(){$("home").hidden=true;$("sv").hidden=true;$("dv").hidden=true;$("rv").hidden=true;$("ph").hidden=true;$("lotm").hidden=true;$("xv").hidden=true;$("xm").hidden=true;$("xiv").hidden=true;$("apm").hidden=true;S.hmEd=false;S.role=null;S.cost={};S.key=null;S.edit=false;$("hs").hidden=true;$("cm").hidden=true;$("rp").hidden=true;$("jd").hidden=true;S.uid=null;LGS="";lgUpd();var ap=$("lgAP");if(ap){ap.value="";ap.parentNode.classList.remove("bad")}lgTab(lgTabGet());$("login").hidden=false}
 $("lgE").onclick=function(){enter("emp")};
 /* 8.1v: دخول الإدارة بدون باسوورد — خاص بالجهاز: الباسوورد ينحفظ بهذا الجهاز بس (wd_apw) وزر «الإدارة» يدخل بيه مباشرة.
    ما ينحذف شي: الكلف تبقى مشفرة بنفس الباسوورد، والأجهزة الثانية تبقى تطلبه. يتطفى من الإعدادات. */
@@ -2091,7 +2117,7 @@ var FBV="https://www.gstatic.com/firebasejs/12.19.0/";
 /* مشروع Firebase الخاص بالعيادة (هذه معرّفات عامة وليست باسوورد — الحماية برمز الربط السري) */
 var FBCFG={apiKey:"AIzaSyDNQ_O0nhh-FQlm_t2QeXQMi4t8BFMYvPg",authDomain:"sahobat-35dc1.firebaseapp.com",projectId:"sahobat-35dc1",storageBucket:"sahobat-35dc1.firebasestorage.app",messagingSenderId:"408946713435",appId:"1:408946713435:web:9d15ffaa5bb4e0e93df07e"};
 var CL={cfg:null,F:null,db:null,ref:null,mcol:null,base:null,sent:null,ready:false,exists:true,st:"",err:"",ce0:null,lastM:null,lastH:null,uns:[]};
-var CLJ=["emps","pin","cats","thr","day","exp","prev","ce","cpub","ren","xpd","apps","exs","spimp","spreset","spmig","org","stfseed","rvimp","usr","cpend"],CLM=["stock","xp","freq","logm","xpw","ext","exe","lots","sup","smv","stf","sdb","rvm","rvs","minf","jrd","jri","lnd","xcf"];
+var CLJ=["emps","pin","cats","thr","day","exp","prev","ce","cpub","ren","xpd","apps","exs","spimp","spreset","spmig","org","stfseed","rvimp","usr","cpend"],CLM=["stock","xp","freq","logm","xpw","ext","exe","lots","sup","smv","stf","sdb","rvm","rvs","minf","jrd","jri","lnd","xcf","phm"];
 var CLD={emps:null,cats:null,day:null,thr:5,exp:false,prev:null,ce:null,cpub:null,ren:[],xpd:30,pin:"",apps:null,exs:null,spimp:null,spreset:null,spmig:null,org:null,stfseed:null,rvimp:null,usr:null,cpend:0};
 function srt(v){if(Array.isArray(v))return v.map(srt);if(v&&typeof v==="object"){var o={};Object.keys(v).sort().forEach(function(k){if(v[k]!==undefined)o[k]=srt(v[k])});return o}return v}
 function sStr(v){return JSON.stringify(srt(v===undefined?null:v))}
@@ -2119,7 +2145,7 @@ function clSetMain(e){
 function clSetH(h){var a=[];Object.keys(h).sort().forEach(function(k){a=a.concat(JSON.parse(h[k])||[])});S.hist=a}
 function clSaveCfg(){try{if(CL.cfg)localStorage.setItem("wd_cloud",JSON.stringify(CL.cfg));else localStorage.removeItem("wd_cloud")}catch(e){}}
 function clSaveBase(){try{if(CL.base)localStorage.setItem("wd_cloud_base",JSON.stringify(CL.base));else localStorage.removeItem("wd_cloud_base")}catch(e){}}
-function clRender(){FC={};if(!$("home").hidden)drawHome();if(typeof xRender==="function")xRender();if(typeof spRender==="function")spRender();if(typeof dvRender==="function")dvRender();if(typeof rvRender==="function")rvRender();if(typeof jdRender==="function")jdRender();if(S.role){renderAll();upd();drawLog();if(!$("hs").hidden)drawCal()}dayCheck();bellUpd();xpSync()}
+function clRender(){FC={};if(!$("home").hidden)drawHome();if(typeof xRender==="function")xRender();if(typeof spRender==="function")spRender();if(typeof dvRender==="function")dvRender();if(typeof rvRender==="function")rvRender();if(typeof phRender==="function")phRender();if(typeof jdRender==="function")jdRender();if(S.role){renderAll();upd();drawLog();if(!$("hs").hidden)drawCal()}dayCheck();bellUpd();xpSync()}
 /* إرسال التغييرات المحلية: الفرق بين الحالة الحالية وآخر ما أُرسل */
 function clPush(){if(!CL.ready||!CL.F)return;var F=CL.F,l=clEnc(),b=CL.sent||CL.base,bt=F.writeBatch(CL.db),n=0;
  try{
@@ -2224,18 +2250,18 @@ cart:'<path d="M3 4h2.5l2.2 11h10.6l2-8H6.6"/><circle cx="9.5" cy="19" r="1.4"/>
 star:'<path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
 tooth:'<path d="M7.5 3.5c-2.5 0-4 2-4 4.5 0 2.2 1 3.4 1.6 5.4.7 2.4.8 7.1 2.6 7.1 1.6 0 1.6-4.5 4.3-4.5s2.7 4.5 4.3 4.5c1.8 0 1.9-4.7 2.6-7.1.6-2 1.6-3.2 1.6-5.4 0-2.5-1.5-4.5-4-4.5-1.9 0-2.8 1-4.5 1s-2.6-1-4.5-1z"/>',
 link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'};
-var DEF_APPS=[{id:"wd-emp",k:"wd",n:"تسجيل السحوبات",i:"box",c:0,w:"emp"},{id:"wd-acc",k:"wd",n:"السحوبات والمخزن",i:"calc",c:5,w:"acc"},{id:"exp",k:"xp",n:"مصاريف العيادة",i:"wallet",c:9,w:"acc"},{id:"sup",k:"sp",n:"الموردين والديون",i:"clip",c:3,w:"acc"},{id:"stf",k:"dv",n:"ديون الكادر",i:"users",c:7,w:"acc"},{id:"rev",k:"rv",n:"الإيراد الشهري",i:"chart",c:1,w:"acc"},{id:"rep",k:"rp",n:"التقارير",i:"rep",c:2,w:"acc"},{id:"jard",k:"jd",n:"جرد المخزن",i:"jard",c:6,w:"all"}];
+var DEF_APPS=[{id:"wd-emp",k:"wd",n:"تسجيل السحوبات",i:"box",c:0,w:"emp"},{id:"wd-acc",k:"wd",n:"السحوبات والمخزن",i:"calc",c:5,w:"acc"},{id:"exp",k:"xp",n:"مصاريف العيادة",i:"wallet",c:9,w:"acc"},{id:"sup",k:"sp",n:"الموردين والديون",i:"clip",c:3,w:"acc"},{id:"stf",k:"dv",n:"ديون الكادر",i:"users",c:7,w:"acc"},{id:"rev",k:"rv",n:"الإيراد الشهري",i:"chart",c:1,w:"acc"},{id:"rep",k:"rp",n:"التقارير",i:"rep",c:2,w:"acc"},{id:"jard",k:"jd",n:"جرد المخزن",i:"jard",c:6,w:"all"},{id:"phr",k:"ph",n:"إيراد الصيدلية",i:"phar",c:4,w:"acc"}];
 function apps(){var l=(Array.isArray(S.apps)&&S.apps.length)?S.apps:DEF_APPS;
  /* 3.1v: «مصاريف العيادة» صار داخل البرنامج بدل رابط claude.ai */
  l=l.map(function(a){return a.id==="wd-acc"&&a.n==="تسجيل الحسابات"?Object.assign({},a,{n:"السحوبات والمخزن"}):a});
  l=l.map(function(a){return a.id==="exp"&&a.k!=="xp"?{id:a.id,k:"xp",n:a.n,i:a.i,c:a.c,w:a.w}:a});
  /* 4.0v: البرامج الأساسية الجديدة تنضاف تلقائيًا يم البقية */
  DEF_APPS.forEach(function(d){if(!l.some(function(a){return a.id===d.id}))l=l.concat([d])});return l}
-var ICOBI={"jard": "clipboard2-check", "rep": "bar-chart", "box": "box-seam", "calc": "calculator", "wallet": "wallet2", "chart": "graph-up-arrow", "users": "people", "cal": "calendar-event", "clip": "truck", "med": "heart-pulse", "cart": "cart3", "star": "star", "link": "link-45deg"};
+var ICOBI={"phar": "capsule", "jard": "clipboard2-check", "rep": "bar-chart", "box": "box-seam", "calc": "calculator", "wallet": "wallet2", "chart": "graph-up-arrow", "users": "people", "cal": "calendar-event", "clip": "truck", "med": "heart-pulse", "cart": "cart3", "star": "star", "link": "link-45deg"};
 function icoEl(k){var s=document.createElement("span");if(ICOBI[k]&&typeof BI==="object"&&BI[ICOBI[k]]){s.className="ti";s.innerHTML=biSvg(ICOBI[k]);return s}if(ICO[k]){s.className="ti";s.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICO[k]+'</svg>'}else{s.className="te";s.textContent=k||"⭐"}return s}
 /* 5.6v: مربعات البرامج بألوان هادئة + رسمة شفافة تدل على شغل كل برنامج */
 var TP=[["#7C3AED","#A78BFA"],["#047857","#34D399"],["#BE185D","#F472B6"],["#C2410C","#FB923C"],["#0E7490","#22D3EE"],["#1D4ED8","#60A5FA"],["#B45309","#FBBF24"],["#B91C1C","#F87171"],["#92400E","#D6A36A"],["#0F766E","#2DD4BF"],["#475569","#94A3B8"],["#0369A1","#38BDF8"]];
-var WMK={jd:'<rect x="14" y="8" width="36" height="50" rx="5"/><path d="M24 8V5h16v3"/><path d="M21 24l3 3 6-6M21 38l3 3 6-6M34 25h10M34 39h10M21 50h23"/>',wde:'<path d="M10 24l22-10 22 10v22L32 56 10 46z"/><path d="M10 24l22 10 22-10M32 34v22"/><path d="M21 19l22 10"/>',
+var WMK={ph:'<rect x="18" y="16" width="28" height="40" rx="6"/><path d="M22 8h20v8H22z"/><path d="M32 28v16M24 36h16"/>',jd:'<rect x="14" y="8" width="36" height="50" rx="5"/><path d="M24 8V5h16v3"/><path d="M21 24l3 3 6-6M21 38l3 3 6-6M34 25h10M34 39h10M21 50h23"/>',wde:'<path d="M10 24l22-10 22 10v22L32 56 10 46z"/><path d="M10 24l22 10 22-10M32 34v22"/><path d="M21 19l22 10"/>',
  wda:'<rect x="14" y="6" width="36" height="52" rx="6"/><rect x="20" y="12" width="24" height="10" rx="2"/><path d="M22 31h4M30 31h4M38 31h4M22 39h4M30 39h4M38 39h4M22 47h4M30 47h12"/>',
  xp:'<path d="M8 20h44a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z"/><path d="M8 20l34-11 4 11"/><path d="M56 31H45a5 5 0 0 0 0 10h11"/><circle cx="46" cy="36" r="1.6"/>',
  sp:'<path d="M4 15h34v29H4z"/><path d="M38 25h12l10 10v9H38z"/><circle cx="15" cy="48" r="5"/><circle cx="49" cy="48" r="5"/><path d="M11 24h18M11 32h12"/>',
@@ -2244,7 +2270,7 @@ var WMK={jd:'<rect x="14" y="8" width="36" height="50" rx="5"/><path d="M24 8V5h
  rv:'<path d="M8 56h50"/><rect x="12" y="38" width="8" height="14" rx="1.5"/><rect x="26" y="29" width="8" height="23" rx="1.5"/><rect x="40" y="20" width="8" height="32" rx="1.5"/><path d="M10 26l14-10 10 6 18-14"/><path d="M44 8h8v8"/>',
  link:'<circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c7 7 7 37 0 44M32 10c-7 7-7 37 0 44"/>',
  def:'<path d="M32 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16L9 25l16-2z"/>'};
-function tileDesc(a){return a.k==="wd"?(a.w==="emp"?"تسجيل سحب المواد":"السحوبات والأرصدة والكلف"):a.k==="xp"?"الخزينة والمصاريف اليومية":a.k==="sp"?"قوائم الموردين والتسديدات":a.k==="dv"?"سلف وديون الكادر":a.k==="rv"?"حركات الإيراد والمطابقة":a.k==="rp"?"المخزون والإكسباير والمصاريف والموردين":a.k==="jd"?"الجرد الشهري للمخزن":a.k==="link"?(function(){try{return new URL(a.u).hostname.replace(/^www\./,"")}catch(e){return "رابط"}})():""}
+function tileDesc(a){return a.k==="wd"?(a.w==="emp"?"تسجيل سحب المواد":"السحوبات والأرصدة والكلف"):a.k==="xp"?"الخزينة والمصاريف اليومية":a.k==="sp"?"قوائم الموردين والتسديدات":a.k==="dv"?"سلف وديون الكادر":a.k==="rv"?"حركات الإيراد والمطابقة":a.k==="rp"?"المخزون والإكسباير والمصاريف والموردين":a.k==="jd"?"الجرد الشهري للمخزن":a.k==="ph"?"الإيراد اليومي وخزنة الصيدلية":a.k==="link"?(function(){try{return new URL(a.u).hostname.replace(/^www\./,"")}catch(e){return "رابط"}})():""}
 function tileFill(t,a){var g=GR[(a.c|0)%GR.length],p=TP[(a.c|0)%TP.length];t.style.setProperty("--g1",g[0]);t.style.setProperty("--g2",g[1]);t.style.setProperty("--tcl",p[0]);t.style.setProperty("--tcd",p[1]);t.innerHTML="";
  var wk=a.k==="wd"?(a.w==="emp"?"wde":"wda"):a.k==="link"?"link":WMK[a.k]?a.k:"def",w=document.createElement("span");w.className="twm";w.setAttribute("aria-hidden","true");w.innerHTML='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">'+WMK[wk]+'</svg>';t.appendChild(w);
  t.appendChild(icoEl(a.i));var tt=document.createElement("span");tt.className="ttx";var n=document.createElement("span");n.className="tn";n.textContent=a.n||"برنامج";tt.appendChild(n);var dsc=tileDesc(a);if(dsc){var d=document.createElement("span");d.className="tds";d.textContent=dsc;tt.appendChild(d)}t.appendChild(tt)}
@@ -2261,6 +2287,7 @@ function drawHome(){if(!S.role)return;var acc=ACC(),T=$("tiles");T.innerHTML="";
   else if(a.k==="sp"){t.onclick=function(){if(winGo)winGo("sp");else spOpen()};var oc=typeof spOverdue==="function"?spOverdue():0;if(oc){var bo=document.createElement("span");bo.className="tbd";bo.textContent="⏰ "+oc;bo.title=oc+" قائمة متأخرة";t.appendChild(bo)}}
   else if(a.k==="rv"){t.onclick=function(){if(winGo)winGo("rv");else rvOpen()}}
   else if(a.k==="rp"){t.onclick=function(){if(winGo)winGo("rp");else rpOpen()}}
+  else if(a.k==="ph"){t.onclick=function(){if(winGo)winGo("ph");else phOpen()};var pm=typeof phMiss==="function"?phMiss().length:0;if(pm){var bp=document.createElement("span");bp.className="tbd";bp.textContent="⏳ "+pm;bp.title=pm+" يوم ما مسجّل بيه إيراد";t.appendChild(bp)}}
   else if(a.k==="jd"){t.onclick=function(){if(winGo)winGo("jd");else jdOpen()};var jo=0;try{Object.keys(S.jrd||{}).forEach(function(k){if(S.jrd[k].st==="open")jo++})}catch(x){}if(jo){var bj=document.createElement("span");bj.className="tbd";bj.textContent="🟢 جاري";bj.title="أكو جرد مفتوح";t.appendChild(bj)}}
   else if(a.k==="dv"){t.onclick=function(){if(winGo)winGo("dv");else dvOpen()};var dn=0;try{Object.keys(S.stf||{}).forEach(function(k){var b=0;Object.keys(S.sdb||{}).forEach(function(i){var m=S.sdb[i];if(m.sid===k)b+=m.k==="debt"?m.amount:-m.amount});if(b>0)dn++})}catch(x){}if(dn){var bq=document.createElement("span");bq.className="tbd";bq.textContent="👤 "+dn;bq.title=dn+" عليهم دين";t.appendChild(bq)}}
   else if(a.k==="xp"){t.onclick=function(){if(winGo)winGo("xp");else xOpen()};var pc=typeof xPendCount==="function"?xPendCount():0;if(pc){var bd=document.createElement("span");bd.className="tbd";bd.textContent="⏳ "+pc;bd.title=pc+" مصروف مؤقت لازم تكمله";t.appendChild(bd)}}
@@ -2496,7 +2523,7 @@ function pdfMat(o){var CS={};o.cats.forEach(function(n){CS[n]=1});var cat={},ite
  pdfReport({title:title,sub:sub,plain:!per,info:[(allCats?"كل الفئات":"الفئات: "+catTxt)+" · "+items.length+" مادة"+(per?" · "+T.length+" سحب بالفترة":"")],cards:cards,secs:secs,foot:foot,name:name})})}
 /* ===== 4.9v: نسخة احتياطية كاملة من شاشة البرامج — كل البيانات + صور الفواتير والوصولات ===== */
 function bkImgIds(){var ids={};function add(a){(a||[]).forEach(function(i){if(i)ids[i]=1})}
- Object.keys(S.exe||{}).forEach(function(k){add((S.exe[k]||{}).imgs)});Object.keys(S.smv||{}).forEach(function(k){var m=S.smv[k]||{};add(m.imgs);add(m.pimgs)});[S.sdb,S.rvm].forEach(function(M){Object.keys(M||{}).forEach(function(k){add((M[k]||{}).imgs)})});Object.keys(S.minf||{}).forEach(function(k){var m=S.minf[k];if(m&&m.im)add([m.im])});return Object.keys(ids)}
+ Object.keys(S.exe||{}).forEach(function(k){add((S.exe[k]||{}).imgs)});Object.keys(S.smv||{}).forEach(function(k){var m=S.smv[k]||{};add(m.imgs);add(m.pimgs)});[S.sdb,S.rvm,S.phm].forEach(function(M){Object.keys(M||{}).forEach(function(k){add((M[k]||{}).imgs)})});Object.keys(S.minf||{}).forEach(function(k){var m=S.minf[k];if(m&&m.im)add([m.im])});return Object.keys(ids)}
 function bkCounts(st){var n=(st.log||[]).length;(st.hist||[]).forEach(function(h){n+=(h.log||[]).length});
  var ex=Object.keys(st.exe||{}).length,inv=Object.keys(st.smv||{}).length,sp=Object.keys(st.sup||{}).length;return {wd:n,ex:ex,inv:inv,sp:sp}}
 function bkAgo(){if(!S.bk)return null;return Math.floor((Date.now()-S.bk)/864e5)}
@@ -3724,6 +3751,209 @@ g("rvPrev").onclick=function(){P.mon=mShift(P.mon,-1);render()};g("rvNext").oncl
 g("rvPdf").onclick=function(){pdfMon(P.mon)};
 })();
 
+/* ===== 8.4v: «إيراد الصيدلية» (#ph، k:"ph") — خزنة الصيدلية: الإيراد اليومي والحركات عليه =====
+   S.phm = {id:{k,amount,date,ts,who,note,by,imgs, disc,dpct (خصم التسديد), src:"adv" (مصروف من سلفة المصاريف), fx:1 (سلفة للمصاريف اليومية)}}
+   داخل: rev إيراد يومي، ret رجوع سلفة شخصية، din إيداع / إضافة، open رصيد افتتاحي (معرّف ثابت "open").
+   خارج: pay تسديد مذخر (المدفوع = amount − disc)، exp مصاريف (src:"adv" = من السلفة فما ينقص الخزنة)، adv سلفة (fx = للمصاريف اليومية، وإلا شخصية ترجع بـ ret)،
+         sal رواتب، rent إيجار، out تسليم للإدارة، oth أخرى. الخزنة = مجموع التأثير لكل الحركات لحد التاريخ.
+   المصروف = مصاريف (كلها) + رواتب + إيجار + أخرى. صافي الشهر = الإيراد − المسدد − المصروف. ===== */
+var phOpen,phRender,phBack,phMiss;
+(function(){
+var U=XU,el=U.el,fmn=U.fmn,num=U.num,dmy=U.dmy,wd=U.wd,tdy=U.tdy,shift=U.shift;
+var MONS=["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"];
+var KD={rev:{n:"إيراد يومي",i:"💰",io:1,h:"",ph:""},
+ pay:{n:"تسديد مذخر",i:"🧾",h:"اسم المذخر",ph:"مثلًا: مذخر الرافدين"},
+ exp:{n:"مصاريف",i:"🛠️",h:"شنو المصروف؟",ph:"مثلًا: أكياس، تنظيف، مولدة"},
+ adv:{n:"سلفة",i:"🔻",h:"لمنو السلفة؟",ph:"مثلًا: الصيدلاني"},
+ sal:{n:"رواتب",i:"👥",h:"راتب منو؟",ph:"اسم الموظف أو «رواتب الكل»"},
+ rent:{n:"إيجار",i:"🏠",h:"تفاصيل",ph:"مثلًا: إيجار الشهر"},
+ out:{n:"تسليم للإدارة",i:"💸",h:"منو استلم المبلغ؟",ph:"مثلًا: الدكتورة / الإدارة"},
+ ret:{n:"رجوع سلفة",i:"↩️",io:1,h:"منو رجّع السلفة؟",ph:"اسم الشخص"},
+ din:{n:"إيداع / إضافة",i:"➕",io:1,h:"منين انضاف؟",ph:"مثلًا: من الإدارة"},
+ oth:{n:"أخرى",i:"📌",h:"تفاصيل",ph:""},
+ open:{n:"رصيد افتتاحي",i:"🏁",io:1,h:"",ph:""}};
+var KO=["rev","pay","exp","adv","sal","rent","out","ret","din","oth"];
+var P={mon:tdy().slice(0,7),f:"all"};
+function g(i){return document.getElementById(i)}
+function mName(m){var p=m.split("-");return MONS[+p[1]-1]+" "+p[0]}
+function mShift(m,n){var p=m.split("-"),d=new Date(+p[0],+p[1]-1+n,1);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")}
+function mLast(m){return new Date(+m.slice(0,4),+m.slice(5),0).getDate()}
+function isFri(d){var p=d.split("-");return new Date(+p[0],p[1]-1,+p[2]).getDay()===5}
+function all(){var M=S.phm||{};return Object.keys(M).map(function(id){return Object.assign({id:id},M[id])}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:(a.ts||0)-(b.ts||0)})}
+function paid(x){return Math.max(0,(x.amount||0)-(x.disc||0))}
+function isIn(x){return !!(KD[x.k]&&KD[x.k].io)}
+function eff(x){var a=x.amount||0;if(isIn(x))return a;if(x.k==="pay")return -paid(x);if(x.k==="exp"&&x.src==="adv")return 0;return -a}
+function balTo(d,A){var b=0;(A||all()).forEach(function(x){if(x.date<=d)b+=eff(x)});return b}
+/* باقي سلفة المصاريف لحد تاريخ، وسلف الأشخاص الباقية */
+function advFx(d,A){var r=0;(A||all()).forEach(function(x){if(x.date>d)return;if(x.k==="adv"&&x.fx)r+=x.amount||0;if(x.k==="exp"&&x.src==="adv")r-=x.amount||0});return r}
+function advP(d,A){var o={};(A||all()).forEach(function(x){if(x.date>d||!x.who)return;if(x.k==="adv"&&!x.fx)o[x.who]=(o[x.who]||0)+(x.amount||0);if(x.k==="ret")o[x.who]=(o[x.who]||0)-(x.amount||0)});
+ return Object.keys(o).filter(function(n){return o[n]>0.5}).map(function(n){return [n,o[n]]}).sort(function(a,b){return b[1]-a[1]})}
+function stat(mon){var A=all(),f=mon+"-01",l=mon+"-"+String(mLast(mon)).padStart(2,"0"),M=A.filter(function(x){return x.date>=f&&x.date<=l});
+ var t={},c={},open=0,disc=0,paidN=0,expC=0,expA=0,days={};
+ A.forEach(function(x){if(x.date<f)open+=eff(x)});
+ M.forEach(function(x){t[x.k]=(t[x.k]||0)+(x.amount||0);c[x.k]=(c[x.k]||0)+1;
+  if(x.k==="pay"){disc+=x.disc||0;paidN+=paid(x)}if(x.k==="exp"){if(x.src==="adv")expA+=x.amount||0;else expC+=x.amount||0}
+  if(x.k==="rev")days[x.date]=(days[x.date]||0)+(x.amount||0)});
+ var spent=(t.exp||0)+(t.sal||0)+(t.rent||0)+(t.oth||0),close=open;M.forEach(function(x){close+=eff(x)});
+ return {A:A,M:M,t:t,c:c,f:f,l:l,open:open,close:close,disc:disc,paid:paidN,expC:expC,expA:expA,spent:spent,rev:t.rev||0,net:(t.rev||0)-paidN-spent,days:days,afx:advFx(l,A),ap:advP(l,A)}}
+/* الأيام اللي ما انسجل بيها إيراد (بالشهر الحالي لحد أمس، بدون الجمع، ومن أول حركة) */
+phMiss=function(){if(!S.phm||!Object.keys(S.phm).length)return [];var A=all(),first=A[0].date,y=shift(tdy(),-1),d=tdy().slice(0,7)+"-01",o=[],has={};
+ A.forEach(function(x){if(x.k==="rev")has[x.date]=1});if(d<first)d=first;
+ for(var i=0;i<31&&d<=y;i++){if(!has[d]&&!isFri(d))o.push(d);d=shift(d,1)}return o};
+/* ---------- الشاشة ---------- */
+function draw(){var mon=P.mon,cur=tdy().slice(0,7),s=stat(mon);g("phMon").textContent=mName(mon);g("phNext").disabled=mon>=cur;
+ var bal=mon===cur?balTo(tdy(),s.A):s.close,B=g("phSum");B.innerHTML="";
+ B.appendChild(el("div",{class:"x-tre"},[el("div",{},[el("div",{class:"x-lbl",text:mon===cur?"💵 بالخزنة هسه":"💵 بالخزنة بنهاية "+mName(mon)}),el("div",{class:"x-big num"+(bal<0?" neg":"")},[fmn(bal),el("small",{text:"دينار"})])]),
+  el("div",{style:"min-width:0"},[el("div",{class:"x-meta"},[el("div",{},[el("span",{class:"x-lbl",text:"إيراد الشهر"}),el("b",{class:"num",text:fmn(s.rev)})]),el("div",{},[el("span",{class:"x-lbl",text:"المسدد للمذاخر"}),el("b",{class:"num",text:fmn(s.paid)})]),el("div",{},[el("span",{class:"x-lbl",text:"المصروف"}),el("b",{class:"num",text:fmn(s.spent)})])])]),
+  el("div",{class:"x-tact"},[el("button",{class:"pri",text:"+ إيراد اليوم",on:{click:function(){revForm(mon===cur?tdy():s.l)}}}),el("button",{text:"+ حركة",title:"تسديد، مصاريف، سلفة، رواتب، إيجار، تسليم…",on:{click:function(){mvForm(null)}}}),el("button",{text:S.phm&&S.phm.open?"🏁 الرصيد الافتتاحي":"🏁 رصيد افتتاحي",on:{click:openForm}}),el("button",{text:"📄 كشف الشهر PDF",on:{click:function(){pdfMon(P.mon)}}})])]));
+ /* خلاصة الشهر */
+ var E=g("phEq");E.innerHTML="";E.appendChild(el("h2",{text:"خلاصة "+mName(mon)}));
+ var eq=el("div",{class:"rv-eq"});eqParts(s).forEach(function(p){eq.appendChild(el("span",{class:p[2]||""},[el("small",{text:p[0]}),el("b",{class:"num",text:p[1]})]))});E.appendChild(eq);
+ var inf=el("div",{class:"ph-info"});
+ inf.appendChild(el("div",{class:s.net<0?"bad":"ok"},[el("small",{text:"صافي الشهر (الإيراد − المسدد − المصروف)"}),el("b",{class:"num",text:fmn(s.net)})]));
+ if(s.disc)inf.appendChild(el("div",{class:"ok"},[el("small",{text:"خصم التسديدات (وفّرنا)"}),el("b",{class:"num",text:fmn(s.disc)})]));
+ if(s.afx||s.t.adv)inf.appendChild(el("div",{class:s.afx<0?"bad":""},[el("small",{text:"باقي سلفة المصاريف"}),el("b",{class:"num",text:fmn(s.afx)})]));
+ s.ap.forEach(function(p){inf.appendChild(el("div",{class:"bad"},[el("small",{text:"سلفة على "+p[0]}),el("b",{class:"num",text:fmn(p[1])})]))});
+ E.appendChild(inf);
+ drawDays(s,mon,cur);drawRows(s,mon)}
+function eqParts(s){var p=s.open||!s.t.open?[["رصيد أول الشهر",fmn(s.open)]]:[];if(s.t.open)p.push(["+ رصيد افتتاحي",fmn(s.t.open)]);
+ p.push(["+ الإيراد",fmn(s.rev),"r"]);if(s.t.ret)p.push(["+ رجوع سلف",fmn(s.t.ret)]);if(s.t.din)p.push(["+ إيداع / إضافة",fmn(s.t.din)]);
+ if(s.paid)p.push(["− تسديد المذاخر",fmn(s.paid)]);if(s.expC)p.push(["− مصاريف من الخزنة",fmn(s.expC)]);if(s.t.adv)p.push(["− سلف",fmn(s.t.adv)]);
+ ["sal","rent","out","oth"].forEach(function(k){if(s.t[k])p.push(["− "+KD[k].n,fmn(s.t[k])])});
+ p.push(["= بالخزنة بنهاية الشهر",fmn(s.close),"t"]);return p}
+function drawDays(s,mon,cur){var D=g("phDays"),t=tdy();D.innerHTML="";var n=mLast(mon),cnt=0,miss=0,fst=s.A.length?s.A[0].date:t;
+ for(var i=1;i<=n;i++){var d=mon+"-"+String(i).padStart(2,"0"),v=s.days[d],fut=d>t,fr=isFri(d),ms=!fut&&!v&&!fr&&d<t&&d>=fst;if(fut)break;if(v)cnt++;if(ms)miss++;
+  var b=el("button",{type:"button",class:"ph-d"+(v?"":fut?" fut":fr?" off":ms?" miss":"")+(d===t?" td":""),title:wd(d)+" "+dmy(d)},[el("span",{class:"dn"},[el("b",{text:String(i)}),el("span",{text:wd(d).replace(/^ال/,"")})]),el("span",{class:"da num",text:v?fmn(v):fut?"":fr?"عطلة":ms?"ما مسجّل":"—"})]);
+  (function(d){b.addEventListener("click",function(){revForm(d)})})(d);D.appendChild(b)}
+ var S2=g("phDsum");S2.innerHTML="";S2.appendChild(el("span",{},["المجموع ",el("b",{class:"num",text:fmn(s.rev)})," دينار"]));S2.appendChild(el("span",{},[el("b",{text:String(cnt)})," يوم"]));
+ if(cnt)S2.appendChild(el("span",{},["المعدل ",el("b",{class:"num",text:fmn(Math.round(s.rev/cnt))})," باليوم"]));if(miss)S2.appendChild(el("span",{style:"color:#b45309"},["⚠ ",el("b",{text:String(miss)})," يوم ما مسجّل — اضغط على اليوم وسجّله"]))}
+function drawRows(s,mon){var F=g("phFlt");F.innerHTML="";var ks=KO.concat(["open"]).filter(function(k){return s.c[k]});if(P.f!=="all"&&ks.indexOf(P.f)<0)P.f="all";
+ function chip(k,t){var b=el("button",{type:"button",class:"x-chip"+(P.f===k?" on":""),text:t,on:{click:function(){P.f=k;drawRows(stat(P.mon),P.mon)}}});F.appendChild(b)}
+ chip("all","الكل ("+s.M.length+")");ks.forEach(function(k){chip(k,KD[k].i+" "+KD[k].n+" ("+s.c[k]+")")});
+ var R=g("phRows");R.innerHTML="";var L=s.M.filter(function(x){return P.f==="all"||x.k===P.f});
+ if(!L.length){R.appendChild(el("div",{class:"x-empty",text:s.M.length?"ما أكو حركات من هذا النوع.":"ما أكو حركات بـ "+mName(mon)+" بعد. اضغط «+ إيراد اليوم» أو «+ حركة»."}));return}
+ var last=null;L.slice().reverse().forEach(function(x){if(x.date!==last){last=x.date;R.appendChild(el("div",{class:"x-dh"},[el("span",{text:wd(x.date)+" "+dmy(x.date)})]))}R.appendChild(rowOf(x))})}
+function rowOf(x){var kd=KD[x.k]||KD.oth,ni=(x.imgs||[]).length,io=isIn(x);
+ function edit(){if(x.k==="open")openForm();else if(x.k==="rev")revForm(x.date,x.id);else mvForm(x.id)}
+ var meta=[];if(x.k==="pay"&&x.disc)meta.push("المبلغ "+fmn(x.amount)+" − خصم "+(x.dpct?x.dpct+"% = ":"")+fmn(x.disc));if(x.k==="exp"&&x.src==="adv")meta.push("من سلفة المصاريف — ما نقص من الخزنة");
+ if(x.k==="adv")meta.push(x.fx?"سلفة للمصاريف اليومية":"سلفة شخصية — ترجع");if(x.by)meta.push("مُسلِّم المبلغ: "+x.by);
+ var amt=x.k==="pay"?paid(x):(x.amount||0),r=el("div",{class:"x-it xr rv-it"+(io?" in":""),role:"button",tabindex:"0",on:{click:edit,keydown:function(e){if(e.target===r&&e.key==="Enter")edit()}}},[
+  el("div",{class:"xr-h"},[el("span",{class:"e",text:kd.i}),el("b",{class:"xr-t",text:kd.n}),x.who&&"exp rent oth".indexOf(x.k)<0?nmChip(x.who):null,x.k==="exp"&&x.src==="adv"?el("span",{class:"bdg",text:"من السلفة"}):null,el("span",{class:"xr-sp"}),
+   el("div",{class:"xr-b"},[ni?el("button",{class:"iv",text:"🖼️"+(ni>1?" "+ni:""),on:{click:function(e){e.stopPropagation();U.viewer(x.imgs,0)}}}):null,el("button",{text:"✎ تعديل",on:{click:function(e){e.stopPropagation();edit()}}}),el("button",{class:"dl",text:"🗑 حذف",on:{click:function(e){e.stopPropagation();del(x)}}})])]),
+  (x.note||x.who&&"exp rent oth".indexOf(x.k)>-1)?el("div",{class:"xr-n",text:[("exp rent oth".indexOf(x.k)>-1?x.who:""),x.note].filter(Boolean).join(" — ")}):null,
+  el("div",{class:"xr-f"},[el("span",{class:"xr-m",text:meta.join(" · ")}),el("b",{class:"xr-a num",text:(io?"+":x.k==="exp"&&x.src==="adv"?"":"−")+fmn(amt)})])]);
+ return r}
+/* ---------- النوافذ ---------- */
+function photoBox(imgs,label){var b=U.invBox(imgs);b.classList.add("big");b.querySelector(".x-invl").textContent=label;return b}
+function seg(opts,val,on){var w=el("div",{class:"ph-seg"});opts.forEach(function(o){var b=el("button",{type:"button",text:o[1],on:{click:function(){val=o[0];Array.prototype.forEach.call(w.children,function(c){c.classList.toggle("on",c.dataset.v===String(val))});on(val)}}});b.dataset.v=String(o[0]);if(o[0]===val)b.classList.add("on");w.appendChild(b)});return w}
+function saveRec(id,o,m,imgs,msg){if(m)U.imgDrop((m.imgs||[]).filter(function(x){return imgs.indexOf(x)<0}));if(imgs.length)o.imgs=imgs.slice();else delete o.imgs;
+ Object.keys(o).forEach(function(k){if(o[k]===""||o[k]==null)delete o[k]});S.phm=S.phm||{};S.phm[id]=o;save();U.imgFlush();P.mon=o.date.slice(0,7);render();toast(msg)}
+function revForm(date,id){var A=all();if(!id){var ex=A.filter(function(x){return x.k==="rev"&&x.date===date});if(ex.length)id=ex[0].id}
+ var m=id?S.phm[id]:null,f=el("div",{style:"display:flex;flex-direction:column;gap:12px"}),imgs=m&&m.imgs?m.imgs.slice():[];
+ var am=U.amtField("phRA",m?m.amount:null),d=el("input",{class:"x-fld",id:"phRD",type:"date"}),nt=el("input",{class:"x-fld",id:"phRN",autocomplete:"off",placeholder:"اختياري"});d.value=m?m.date:date||tdy();nt.value=m&&m.note||"";
+ var hint=el("p",{class:"ph-hint"});function hu(){var v=d.value;hint.textContent=v?wd(v)+" "+dmy(v)+(isFri(v)?" — يوم جمعة (عطلة)":""):""}d.addEventListener("input",hu);d.addEventListener("change",hu);hu();
+ f.appendChild(el("label",{},["💰 إيراد اليوم (دينار)",am]));f.appendChild(el("label",{},["التاريخ",d]));f.appendChild(hint);f.appendChild(el("label",{},["ملاحظة",nt]));f.appendChild(photoBox(imgs,"📷 صورة ورقة الإيراد (اختياري)"));
+ var btns=[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var a=num(am.value);if(!(a>0)){toast("اكتب مبلغ الإيراد");return false}var dv=d.value||tdy();
+  if(!m||m.date!==dv){var dup=all().filter(function(x){return x.k==="rev"&&x.date===dv&&x.id!==id})[0];if(dup){toast("يوم "+dmy(dv)+" مسجّل بيه إيراد "+fmn(dup.amount)+" — افتحه وعدّله");return false}}
+  saveRec(id||"p"+rid(),Object.assign({},m||{ts:Date.now()},{k:"rev",amount:a,date:dv,note:nt.value.trim()}),m,imgs,"✔ انسجل إيراد "+wd(dv)+" "+dmy(dv)+": "+fmn(a))}}];
+ if(m)btns.unshift({t:"حذف",cls:"del",fn:function(){setTimeout(function(){del(Object.assign({id:id},m))},0)}});
+ U.modal(m?"تعديل إيراد يوم "+dmy(m.date):"💰 إيراد يوم",f,btns);setTimeout(function(){try{am.focus()}catch(e){}},80)}
+function mvForm(id,k0){var m=id?S.phm[id]:null,k=m?m.k:(k0||"pay"),f=el("div",{style:"display:flex;flex-direction:column;gap:12px"}),imgs=m&&m.imgs?m.imgs.slice():[];
+ if(k==="rev"){revForm(m?m.date:tdy(),id);return}
+ var am=U.amtField("phA",m?m.amount:null),who=el("input",{class:"x-fld",id:"phW",autocomplete:"off",list:"phWL"}),nt=el("input",{class:"x-fld",id:"phN",autocomplete:"off",placeholder:"اختياري"}),by=el("input",{class:"x-fld",id:"phBy",autocomplete:"off",placeholder:"اختياري"}),d=el("input",{class:"x-fld",id:"phD",type:"date"});
+ who.value=m&&m.who||"";nt.value=m&&m.note||"";by.value=m&&m.by||"";d.value=m?m.date:(P.mon===tdy().slice(0,7)?tdy():P.mon+"-"+String(mLast(P.mon)).padStart(2,"0"));
+ var src=m&&m.src==="adv"?"adv":"cash",fx=m?(m.fx?1:0):1;
+ var dp=el("input",{class:"x-fld num",id:"phDp",inputmode:"decimal",autocomplete:"off",placeholder:"%"}),dc=U.amtField("phDc",m&&m.disc?m.disc:null),net=el("div",{class:"ph-net"});if(m&&m.dpct)dp.value=m.dpct;
+ function netU(){var a=num(am.value)||0,c=num(dc.value)||0;net.innerHTML="";net.appendChild(document.createTextNode("المدفوع فعليًا: "));net.appendChild(el("b",{class:"num",text:fmn(Math.max(0,a-c))}));net.appendChild(document.createTextNode(" دينار"))}
+ dp.addEventListener("input",function(){var p=parseFloat(String(dp.value).replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c)}).replace(",","."));var a=num(am.value)||0;dc.value=p>0&&a?fmn(Math.round(a*p/100)):"";netU()});
+ dc.addEventListener("input",function(){dp.value="";netU()});am.addEventListener("input",function(){var p=parseFloat(dp.value);if(p>0){dc.value=fmn(Math.round((num(am.value)||0)*p/100))}netU()});
+ var dscW=el("div",{},[el("div",{class:"ph-dsc"},[el("label",{},["نسبة الخصم %",dp]),el("label",{},["أو مبلغ الخصم",dc])]),net]);
+ var afx=advFx(tdy()),srcW=el("label",{},["منين انصرف؟",seg([["cash","💵 من الخزنة"],["adv","🔻 من سلفة المصاريف"]],src,function(v){src=v})]),srcH=el("p",{class:"ph-hint",text:"باقي سلفة المصاريف: "+fmn(afx)+" دينار — المصروف من السلفة ما ينقص الخزنة لأن السلفة نفسها طلعت منها"});
+ var fxW=el("label",{},["نوع السلفة",seg([[1,"🛠️ للمصاريف اليومية"],[0,"👤 سلفة شخصية (ترجع)"]],fx,function(v){fx=v})]);
+ var retH=el("p",{class:"ph-hint"});var ap=advP(tdy());retH.textContent=ap.length?"السلف الباقية: "+ap.map(function(p){return p[0]+" "+fmn(p[1])}).join(" · "):"ما أكو سلف شخصية باقية";
+ var dl=el("datalist",{id:"phWL"}),wl=el("span"),whoW=el("label",{},[wl,who]),kb=el("div",{class:"sp-qb rv-kb"});
+ function fillDL(){dl.innerHTML="";var seen={},L=(k==="ret"?ap.map(function(p){return p[0]}):[]).concat(k==="sal"?Object.keys(S.stf||{}).map(function(i){return S.stf[i].n}):[]);
+  all().forEach(function(x){if(x.who&&(x.k===k||(k==="ret"&&x.k==="adv")))L.push(x.who)});L.forEach(function(n){if(!seen[n]){seen[n]=1;dl.appendChild(el("option",{value:n}))}})}
+ function setK(v){if(v==="rev"){U.close();setTimeout(function(){revForm(tdy())},0);return}k=v;Array.prototype.forEach.call(kb.children,function(c){c.classList.toggle("on",c.dataset.k===k)});
+  wl.textContent=KD[k].h;who.placeholder=KD[k].ph;dscW.hidden=k!=="pay";srcW.hidden=srcH.hidden=k!=="exp";fxW.hidden=k!=="adv";retH.hidden=k!=="ret";fillDL();netU()}
+ KO.forEach(function(v){if(m&&v==="rev")return;var b=el("button",{type:"button",text:KD[v].i+" "+KD[v].n,on:{click:function(){setK(v)}}});b.dataset.k=v;kb.appendChild(b)});
+ f.appendChild(el("div",{class:"sp-pw"},[el("span",{class:"sp-pl",text:"نوع الحركة"}),kb]));
+ f.appendChild(photoBox(imgs,"📷 صوّر الوصل / القائمة"));
+ f.appendChild(el("label",{},["المبلغ (دينار)",am]));f.appendChild(dscW);f.appendChild(srcW);f.appendChild(srcH);f.appendChild(fxW);f.appendChild(whoW);f.appendChild(retH);f.appendChild(dl);
+ f.appendChild(el("label",{},["التاريخ",d]));f.appendChild(el("label",{},["💵 مُسلِّم المبلغ",by]));f.appendChild(el("label",{},["ملاحظة",nt]));setK(k);
+ var btns=[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var a=num(am.value);if(!(a>0)){toast("اكتب المبلغ");return false}
+  if((k==="pay"||k==="adv"||k==="ret")&&!who.value.trim()){toast(k==="pay"?"اكتب اسم المذخر":"اكتب الاسم");try{who.focus()}catch(e){}return false}
+  var c=k==="pay"?(num(dc.value)||0):0;if(c>=a){toast("الخصم لازم يكون أقل من المبلغ");return false}
+  var o=Object.assign({},m||{ts:Date.now()},{k:k,amount:a,date:d.value||tdy(),who:who.value.trim(),note:nt.value.trim(),by:by.value.trim()});
+  delete o.disc;delete o.dpct;delete o.src;delete o.fx;
+  if(k==="pay"&&c>0){o.disc=c;var pp=parseFloat(dp.value);if(pp>0)o.dpct=pp}
+  if(k==="exp"&&src==="adv")o.src="adv";if(k==="adv"&&fx)o.fx=1;
+  saveRec(id||"p"+rid(),o,m,imgs,"✔ انسجل "+KD[k].n+" "+fmn(k==="pay"?a-c:a))}}];
+ if(m)btns.unshift({t:"حذف",cls:"del",fn:function(){setTimeout(function(){del(Object.assign({id:id},m))},0)}});
+ U.modal(m?"تعديل الحركة":"💊 حركة على إيراد الصيدلية",f,btns)}
+function openForm(){var m=S.phm&&S.phm.open,f=el("div",{style:"display:flex;flex-direction:column;gap:12px"});
+ var am=U.amtField("phOA",m?m.amount:null),d=el("input",{class:"x-fld",id:"phOD",type:"date"}),nt=el("input",{class:"x-fld",id:"phON",autocomplete:"off",placeholder:"اختياري"});
+ var A=all().filter(function(x){return x.k!=="open"});d.value=m?m.date:(A.length?A[0].date:tdy());nt.value=m&&m.note||"";
+ f.appendChild(el("p",{style:"margin:0;color:var(--mut)",text:"المبلغ اللي جان موجود بخزنة الصيدلية قبل ما تبدي التسجيل بالبرنامج. ينحسب مرة وحدة بأول يوم."}));
+ f.appendChild(el("label",{},["🏁 الرصيد الافتتاحي (دينار)",am]));f.appendChild(el("label",{},["بتاريخ",d]));f.appendChild(el("label",{},["ملاحظة",nt]));
+ var btns=[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var a=num(am.value);if(a==null||a<0){toast("اكتب المبلغ");return false}
+  saveRec("open",Object.assign({},m||{ts:0},{k:"open",amount:a,date:d.value||tdy(),note:nt.value.trim()}),m,[],"✔ انحفظ الرصيد الافتتاحي "+fmn(a))}}];
+ if(m)btns.unshift({t:"حذف",cls:"del",fn:function(){setTimeout(function(){del(Object.assign({id:"open"},m))},0)}});
+ U.modal("🏁 الرصيد الافتتاحي لخزنة الصيدلية",f,btns)}
+function del(x){var kd=KD[x.k]||KD.oth;U.modal("حذف الحركة؟",el("p",{style:"margin:0",text:kd.n+" · "+fmn(x.amount)+" دينار · "+dmy(x.date)+(x.who?" · "+x.who:"")}),[{t:"رجوع"},{t:"حذف",cls:"bad",fn:function(){U.imgDrop(x.imgs);delete S.phm[x.id];save();render();toast("انحذفت")}}])}
+/* ---------- كشف الشهر PDF ---------- */
+function pdfMon(mon){var s=stat(mon);if(!s.M.length&&!s.open){toast("ما أكو حركات بـ "+mName(mon));return}
+ ensureOrg(function(){var OK="#1b8a4b",BAD="#c0392b",TEAL="#0F172A",MUT="#5f6f7c",AMB="#b45309";
+  var e={h:"🧮 خلاصة الشهر",cols:[{h:"البند"},{h:"العدد",w:70,a:"c",n:1},{h:"المبلغ",w:150,a:"l",n:1}],rows:[]};
+  if(s.open||!s.t.open)e.rows.push({bg:"#eef6f7",c:[{t:"رصيد الخزنة أول الشهر",b:1},"",{t:fmn(s.open),b:1}]});
+  if(s.t.open)e.rows.push({c:["+ 🏁 رصيد افتتاحي","",{t:"+"+fmn(s.t.open),col:OK,b:1}]});
+  e.rows.push({c:[{t:"+ 💰 الإيراد اليومي",b:1},String(s.c.rev||0),{t:"+"+fmn(s.rev),col:OK,b:1}]});
+  ["ret","din"].forEach(function(k){if(s.t[k])e.rows.push({c:["+ "+KD[k].i+" "+KD[k].n,String(s.c[k]),{t:"+"+fmn(s.t[k]),col:OK,b:1}]})});
+  if(s.c.pay)e.rows.push({c:[{t:"− 🧾 تسديد المذاخر",s:s.disc?"المبلغ "+fmn(s.t.pay)+" − الخصم "+fmn(s.disc):""},String(s.c.pay),{t:"−"+fmn(s.paid),b:1}]});
+  if(s.expC)e.rows.push({c:["− 🛠️ مصاريف من الخزنة","",{t:"−"+fmn(s.expC),b:1}]});
+  if(s.t.adv)e.rows.push({c:["− 🔻 سلف",String(s.c.adv),{t:"−"+fmn(s.t.adv),b:1}]});
+  ["sal","rent","out","oth"].forEach(function(k){if(s.t[k])e.rows.push({c:["− "+KD[k].i+" "+KD[k].n,String(s.c[k]),{t:"−"+fmn(s.t[k]),b:1}]})});
+  e.rows.push({k:"tot",c:["= بالخزنة بنهاية الشهر","",{t:fmn(s.close),col:s.close<0?BAD:TEAL}]});
+  var n2={h:"📊 الإيراد والمصروف",cols:[{h:"البند"},{h:"المبلغ",w:150,a:"l",n:1}],rows:[
+   {c:[{t:"الإيراد",b:1},{t:fmn(s.rev),b:1,col:OK}]},{c:["المسدد للمذاخر (بعد الخصم)",fmn(s.paid)]},
+   {c:[{t:"المصروف",s:"مصاريف "+fmn(s.t.exp||0)+(s.expA?" (منها من السلفة "+fmn(s.expA)+")":"")+" + رواتب "+fmn(s.t.sal||0)+" + إيجار "+fmn(s.t.rent||0)+(s.t.oth?" + أخرى "+fmn(s.t.oth):"")},fmn(s.spent)]},
+   {k:"tot",c:["صافي الشهر",{t:fmn(s.net),col:s.net<0?BAD:OK}]}]};
+  if(s.disc)n2.rows.splice(2,0,{c:["خصم التسديدات (وفّرنا)",{t:fmn(s.disc),col:OK}]});
+  if(s.t.adv||s.afx)n2.rows.push({c:["باقي سلفة المصاريف بنهاية الشهر",{t:fmn(s.afx),col:s.afx<0?BAD:TEAL}]});
+  s.ap.forEach(function(p){n2.rows.push({c:["سلفة شخصية باقية على "+p[0],{t:fmn(p[1]),col:BAD}]})});
+  var secs=[e,n2];
+  /* الإيراد اليومي */
+  var dv={h:"💰 الإيراد اليومي",cols:[{h:"التاريخ",w:90,n:1},{h:"اليوم",w:90},{h:"ملاحظة"},{h:"المبلغ",w:130,a:"l",n:1}],rows:[]},t=tdy(),fst=s.A.length?s.A[0].date:t,wk=0,wn=0;
+  for(var i=1;i<=mLast(mon);i++){var d=mon+"-"+String(i).padStart(2,"0");if(d>t)break;var v=s.days[d],fr=isFri(d),rn=s.M.filter(function(x){return x.k==="rev"&&x.date===d}).map(function(x){return x.note}).filter(Boolean).join(" · ");
+   if(v){dv.rows.push({c:[dmy(d),wd(d),rn,{t:fmn(v),b:1}]});wk+=v;wn++}
+   else if(fr)dv.rows.push({c:[{t:dmy(d),col:MUT},{t:wd(d),col:MUT},{t:"عطلة",col:MUT},{t:"—",col:MUT}]});
+   else if(d>=fst&&d<t)dv.rows.push({bg:"#fff7ed",c:[dmy(d),wd(d),{t:"⚠ ما مسجّل",col:AMB,b:1},{t:"—",col:AMB}]});
+   if(new Date(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8)).getDay()===4&&wk){dv.rows.push({bg:"#f3f5f7",c:["","",{t:"مجموع الأسبوع ("+wn+" يوم)",b:1},{t:fmn(wk),b:1}]});wk=0;wn=0}}
+  if(wk&&wn<(s.c.rev||0))dv.rows.push({bg:"#f3f5f7",c:["","",{t:"مجموع الأسبوع ("+wn+" يوم)",b:1},{t:fmn(wk),b:1}]});
+  dv.rows.push({k:"tot",c:["","",{t:"المجموع ("+Object.keys(s.days).length+" يوم)"},fmn(s.rev)]});secs.push(dv);
+  /* الحركات حسب النوع */
+  ["pay","exp","adv","sal","rent","out","ret","din","oth"].forEach(function(k){var L=s.M.filter(function(x){return x.k===k});if(!L.length)return;var sec;
+   if(k==="pay"){sec={h:"🧾 تسديد المذاخر",cols:[{h:"التاريخ",w:80,n:1},{h:"المذخر"},{h:"صورة",w:70,a:"c"},{h:"المبلغ",w:96,a:"l",n:1},{h:"الخصم",w:90,a:"l",n:1},{h:"المدفوع",w:100,a:"l",n:1}],rows:[]};
+    L.forEach(function(x){sec.rows.push({im:x.imgs,imc:2,cap:dmy(x.date)+" · "+x.who+" · "+fmn(paid(x)),c:[dmy(x.date),{t:x.who||"—",b:1,s:[x.note,x.by?"المُسلِّم: "+x.by:""].filter(Boolean).join(" · ")},(x.imgs||[]).length?{t:"📷",col:"#1d4ed8"}:"",fmn(x.amount),x.disc?{t:(x.dpct?x.dpct+"% · ":"")+fmn(x.disc),col:OK}:"—",{t:fmn(paid(x)),b:1}]})});
+    sec.rows.push({k:"tot",c:["","المجموع ("+L.length+")","",fmn(s.t.pay),fmn(s.disc),fmn(s.paid)]})}
+   else{sec={h:KD[k].i+" "+(k==="adv"?"السلف":k==="exp"?"المصاريف":KD[k].n),cols:[{h:"التاريخ",w:84,n:1},{h:k==="exp"?"المصروف":k==="rent"||k==="oth"?"التفاصيل":"الاسم"},{h:"صورة",w:80,a:"c"},{h:"المبلغ",w:120,a:"l",n:1}],rows:[]};
+    L.forEach(function(x){var sub=[x.who?x.note:"",k==="exp"&&x.src==="adv"?"من سلفة المصاريف":"",k==="adv"?(x.fx?"للمصاريف اليومية":"سلفة شخصية"):"",x.by?"المُسلِّم: "+x.by:""].filter(Boolean).join(" · ");
+     sec.rows.push({im:x.imgs,imc:2,cap:dmy(x.date)+" · "+(x.who||x.note||"—")+" · "+fmn(x.amount),c:[dmy(x.date),{t:x.who||x.note||"—",b:1,s:sub},(x.imgs||[]).length?{t:"📷",col:"#1d4ed8"}:"",{t:fmn(x.amount),b:1,col:isIn(x)?OK:""}]})});
+    sec.rows.push({k:"tot",c:["","المجموع ("+L.length+")","",fmn(s.t[k])]})}
+   secs.push(sec)});
+  var line=(s.open||!s.t.open?"رصيد أول الشهر "+fmn(s.open)+" + ":"")+(s.t.open?"افتتاحي "+fmn(s.t.open)+" + ":"")+"الإيراد "+fmn(s.rev)+((s.t.ret||0)+(s.t.din||0)?" + داخل آخر "+fmn((s.t.ret||0)+(s.t.din||0)):"")+" − الخارج "+fmn(s.open+(s.t.open||0)+s.rev+(s.t.ret||0)+(s.t.din||0)-s.close)+" = بالخزنة "+fmn(s.close);
+  pdfReport({title:"كشف إيراد الصيدلية — "+mName(mon),sub:"الإيراد اليومي والتسديدات والمصاريف والسلف ورصيد الخزنة",info:[s.M.length+" حركة"],
+   cards:[["إيراد الشهر",fmn(s.rev)+" د.ع",OK,"#eef8f1"],["المسدد للمذاخر",fmn(s.paid)+" د.ع"],["المصروف",fmn(s.spent)+" د.ع",BAD],["بالخزنة بنهاية الشهر",fmn(s.close)+" د.ع",TEAL,"#eef6f7"]],
+   secs:secs,lead:"🧮 "+line,leadBg:"#eef6f7",leadCol:TEAL,name:"إيراد الصيدلية - "+mName(mon)})})}
+/* ---------- عرض ---------- */
+function render(){if(g("ph").hidden)return;draw()}
+phRender=render;
+phOpen=function(){if(!ACC())return;g("home").hidden=true;g("ph").hidden=false;g("ph").scrollTop=0;render()};
+phBack=function(){return false};
+g("phHome").onclick=function(){g("ph").hidden=true;U.close();showHome()};
+g("phPrev").onclick=function(){P.mon=mShift(P.mon,-1);render()};g("phNext").onclick=function(){if(P.mon<tdy().slice(0,7)){P.mon=mShift(P.mon,1);render()}};
+g("phPdf").onclick=function(){pdfMon(P.mon)};
+})();
 /* ===== 6.7v: «جرد المخزن» (#jd، k:"jd") — الجرد الشهري للبضاعة =====
    S.jrd = {id:{mon:"YYYY-MM", d:تاريخ البداية, st:"open"|"done", cats:[الفئات], blind:true/false, by, ts, done, ap:true إذا انطبقت الفروقات}}
    S.jri = {"<id>|<المادة>":{c:العدد الفعلي, s:رقم النظام لحظة العد, t, by, x:إكسباير جديد}} — كل مادة مفتاح منفصل حتى يگدر أكثر من جهاز يجرد سوه بدون ما يمسح واحد الثاني.
@@ -4130,7 +4360,7 @@ g("rpBk").onclick=home;g("rpPdf").onclick=toPdf;g("rpXls").onclick=toXls;
    التنقل يسد كل الشاشات (#home/#xv/#sv/#dv/#rv/#rp) ويفتح المطلوب بنفس دوال المربعات. ===== */
 var sbSync,ckOpen,winGo;
 (function(){
-var SCR=[["jd","jd"],["rp","rp"],["rv","rv"],["dv","dv"],["sv","sp"],["xv","xp"]];
+var SCR=[["jd","jd"],["rp","rp"],["ph","ph"],["rv","rv"],["dv","dv"],["sv","sp"],["xv","xp"]];
 function g(i){return document.getElementById(i)}
 function bs(n){return typeof BI==="object"&&BI[n]?biSvg(n):""}
 function appIcon(a){var n=ICOBI[a.i];return n&&BI[n]?n:a.k==="link"?"link-45deg":"star"}
@@ -4143,8 +4373,8 @@ function menuClose(){g("sbMenu").hidden=true}
    WN.open = مفاتيح البرامج المفتوحة بالترتيب (wd/xp/sp/dv/rv/rp/jd)، WN.sc = مكان النزول لكل نافذة، WN.who = منو داخل (تتصفر إذا دخل غيره).
    winAct(k,fresh): fresh = يفتح البرنامج من أوله (دالة الفتح الأصلية)، وإلا يرجّع النافذة مثل ما هي ويعيد رسمها بـ xRender/spRender/… حتى تتحدث أرقامها. ===== */
 var WN={open:[],sc:{},who:""};
-var OPENER={xp:function(){xOpen()},sp:function(){spOpen()},dv:function(){dvOpen()},rv:function(){rvOpen()},rp:function(){rpOpen()},jd:function(){jdOpen()}};
-var RENDER={xp:function(){xRender();setTimeout(function(){if(typeof xcfAsk==="function")xcfAsk()},350)},sp:function(){spRender()},dv:function(){dvRender()},rv:function(){rvRender()},rp:function(){rpRender()},jd:function(){jdRender()}};
+var OPENER={xp:function(){xOpen()},sp:function(){spOpen()},dv:function(){dvOpen()},rv:function(){rvOpen()},ph:function(){phOpen()},rp:function(){rpOpen()},jd:function(){jdOpen()}};
+var RENDER={xp:function(){xRender();setTimeout(function(){if(typeof xcfAsk==="function")xcfAsk()},350)},sp:function(){spRender()},dv:function(){dvRender()},rv:function(){rvRender()},ph:function(){phRender()},rp:function(){rpRender()},jd:function(){jdRender()}};
 function vid(k){for(var i=0;i<SCR.length;i++)if(SCR[i][1]===k)return SCR[i][0];return null}
 function appOf(k){return myApps().filter(function(a){return a.k===k})[0]}
 function wOpen(k){if(WN.open.indexOf(k)<0)WN.open.push(k)}
@@ -4205,7 +4435,7 @@ g("sbPw").onclick=function(){menuClose();var u=UA();if(!u){$("apw").click();retu
 g("tbBell").onclick=function(){showAlerts()};
 /* التحديث التلقائي للعنصر الفعّال */
 var mo=new MutationObserver(function(){if(S.role&&!g("sb").hidden){var k=curKey();if(k!=="home"&&appOf(k))wOpen(k);draw()}});
-["home","xv","sv","dv","rv","rp","jd","sysm"].forEach(function(id){mo.observe(g(id),{attributes:true,attributeFilter:["hidden"]})});
+["home","xv","sv","dv","rv","ph","rp","jd","sysm"].forEach(function(id){mo.observe(g(id),{attributes:true,attributeFilter:["hidden"]})});
 new MutationObserver(sbSync).observe(g("login"),{attributes:true,attributeFilter:["hidden"]});
 
 /* ===== البحث السريع (Ctrl K) ===== */
@@ -4257,6 +4487,7 @@ function backStep(){
  if(V("sv")){if(!spBack())$("spHome").click();return true}
  if(V("dv")){if(!dvBack())$("dvHome").click();return true}
  if(V("rv")){$("rvHome").click();return true}
+ if(V("ph")){$("phHome").click();return true}
  if(V("rp")){if(!rpBack())$("rpHome").click();return true}
  if(V("jd")){if(!jdBack())$("jdHome").click();return true}
  if(V("xv")){$("xHome").click();return true}
