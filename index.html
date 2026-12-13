@@ -621,19 +621,19 @@ button.flash{animation:flash .5s ease-out}
 :is(#rv,#ph) .rv-k b{color:var(--bad)}:is(#rv,#ph) .rv-k.k-in b{color:var(--ok)}
 :is(#rv,#ph) .x-it.xr.in{background:color-mix(in srgb,var(--ok) 6%,var(--card))}
 /* 8.4v: إيراد الصيدلية */
-#ph .ph-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
-#ph .ph-d{display:flex;flex-direction:column;align-items:stretch;gap:1px;min-height:62px;padding:6px 8px;border:1px solid var(--bd);border-radius:12px;background:var(--card);text-align:start;font-size:12.5px;font-weight:600;color:var(--mut)}
-#ph .ph-d .dn{display:flex;justify-content:space-between;gap:4px}#ph .ph-d .dn b{color:var(--tx);font-size:14px}
-#ph .ph-d .da{font-size:15px;font-weight:800;color:var(--ok);overflow-wrap:anywhere}
-#ph .ph-d.miss{border-color:color-mix(in srgb,#d97706 55%,var(--bd));background:color-mix(in srgb,#d97706 8%,var(--card))}#ph .ph-d.miss .da{color:#b45309;font-size:13px}
-#ph .ph-d.off{opacity:.55}#ph .ph-d.off .da{color:var(--mut);font-size:13px}
-#ph .ph-d.fut{opacity:.35;pointer-events:none}
-#ph .ph-d.td{border-color:var(--ac);box-shadow:0 0 0 2px color-mix(in srgb,var(--ac) 15%,transparent)}
-#ph .ph-dsum{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--mut);font-size:14px}#ph .ph-dsum b{color:var(--tx)}
-#ph .ph-flt{margin-bottom:10px}
-#ph .ph-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:12px}
-#ph .ph-info div{background:var(--bg);border-radius:12px;padding:8px 12px;min-width:0}#ph .ph-info small{display:block;color:var(--mut);font-size:12px}#ph .ph-info b{font-size:16px}
-#ph .ph-info .ok b{color:var(--ok)}#ph .ph-info .bad b{color:var(--bad)}
+:is(#ph,#rv) .ph-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
+:is(#ph,#rv) .ph-d{display:flex;flex-direction:column;align-items:stretch;gap:1px;min-height:62px;padding:6px 8px;border:1px solid var(--bd);border-radius:12px;background:var(--card);text-align:start;font-size:12.5px;font-weight:600;color:var(--mut)}
+:is(#ph,#rv) .ph-d .dn{display:flex;justify-content:space-between;gap:4px}:is(#ph,#rv) .ph-d .dn b{color:var(--tx);font-size:14px}
+:is(#ph,#rv) .ph-d .da{font-size:15px;font-weight:800;color:var(--ok);overflow-wrap:anywhere}
+:is(#ph,#rv) .ph-d.miss{border-color:color-mix(in srgb,#d97706 55%,var(--bd));background:color-mix(in srgb,#d97706 8%,var(--card))}:is(#ph,#rv) .ph-d.miss .da{color:#b45309;font-size:13px}
+:is(#ph,#rv) .ph-d.off{opacity:.55}:is(#ph,#rv) .ph-d.off .da{color:var(--mut);font-size:13px}
+:is(#ph,#rv) .ph-d.fut{opacity:.35;pointer-events:none}
+:is(#ph,#rv) .ph-d.td{border-color:var(--ac);box-shadow:0 0 0 2px color-mix(in srgb,var(--ac) 15%,transparent)}
+:is(#ph,#rv) .ph-dsum{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;color:var(--mut);font-size:14px}:is(#ph,#rv) .ph-dsum b{color:var(--tx)}
+:is(#ph,#rv) .ph-flt{margin-bottom:10px}
+:is(#ph,#rv) .ph-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:12px}
+:is(#ph,#rv) .ph-info div{background:var(--bg);border-radius:12px;padding:8px 12px;min-width:0}:is(#ph,#rv) .ph-info small{display:block;color:var(--mut);font-size:12px}:is(#ph,#rv) .ph-info b{font-size:16px}
+:is(#ph,#rv) .ph-info .ok b{color:var(--ok)}:is(#ph,#rv) .ph-info .bad b{color:var(--bad)}
 #xm .ph-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}#xm .ph-seg button{min-height:46px;font-weight:700}#xm .ph-seg button.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
 #xm .ph-dsc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #xm .ph-net{background:var(--bg);border-radius:12px;padding:8px 12px;font-weight:700}#xm .ph-net b{color:var(--ok)}
@@ -1189,7 +1189,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجيب آخر نسخة من النت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 8.4v Online<small>شنو الجديد بهذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 8.5v Online<small>شنو الجديد بهذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات اللي تختارها — سوّي نسخة احتياطية قبلها</small></button>
 </div></section>
 </div></div></div>
@@ -1203,7 +1203,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع حتى تغيّر اسمه أو لونه أو أيقونته، أو تحذفه. وبعدها اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.4v Online · ℹ️ شنو الجديد؟</button>
+<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.5v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1272,10 +1272,11 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div id="rpView" hidden><section class="x-card rp-f" id="rpF"></section><div id="rpOut"></div></div>
 </div></div>
 <div id="rv" hidden><div class="xw">
-<div class="x-top"><button id="rvHome" title="رجوع لشاشة البرامج">🏠 البرامج</button><div class="x-brand"><h1>الإيراد الشهري</h1><div>حركات الإيراد والمطابقة</div></div><button id="rvPdf">📄 PDF</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button></div>
+<div class="x-top"><button id="rvHome" title="رجوع لشاشة البرامج">🏠 البرامج</button><div class="x-brand"><h1>إيراد العيادة</h1><div>الإيراد اليومي والحركات والمطابقة</div></div><button id="rvPdf">📄 PDF</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button></div>
 <div class="rv-nav"><button id="rvPrev" aria-label="الشهر السابق"><span class="ar">→</span><span class="bt">الشهر السابق</span></button><b id="rvMon"></b><button id="rvNext" aria-label="الشهر التالي"><span class="bt">الشهر التالي</span><span class="ar">←</span></button></div>
 <section id="rvSum"></section>
 <section class="x-card rv-chk" id="rvChk"></section>
+<section class="x-card"><h2>الإيراد اليومي</h2><div class="ph-days" id="rvDays"></div><div class="ph-dsum" id="rvDsum"></div></section>
 <section class="x-card"><h2>الحركات على إيراد هذا الشهر</h2><div class="rv-ks" id="rvKinds"></div><div id="rvRows"></div></section>
 </div></div>
 <div id="ph" hidden><div class="xw">
@@ -1349,7 +1350,7 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="شنو الجديد بهذه النسخة؟">8.4v Online · ℹ️ شنو الجديد؟</button>
+<button id="ver" title="شنو الجديد بهذه النسخة؟">8.5v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1374,13 +1375,13 @@ body.has-wn{--tbh:calc(var(--tb1) + 46px)}
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 8.4v Online</div><div class="vd">تاريخ التحديث: 13/12/2026</div>
+<div class="vh">ℹ️ 8.5v Online</div><div class="vd">تاريخ التحديث: 13/12/2026</div>
 <ul class="vl">
-<li><b>💊 برنامج جديد «إيراد الصيدلية» (للإدارة):</b> تسجيل إيراد كل يوم، والحركات عليه — تسديد المذاخر (ويه الخصم)، المصاريف، السلف، الرواتب، الإيجار، التسليم للإدارة، ورجوع السلف.</li>
-<li><b>💵 الخزنة:</b> يطلعلك هسه شگد بالخزنة، وإيراد الشهر، وشگد انسدد، وشگد انصرف، وصافي الشهر وباقي السلفة.</li>
-<li><b>📅 الإيراد اليومي:</b> أيام الشهر بمربعات، واليوم اللي ما مسجّل بيه إيراد يطلع برتقالي حتى ما تنساه. و«📄 كشف الشهر PDF» بكل التفاصيل.</li>
+<li><b>🏥 «الإيراد الشهري» صار اسمه «إيراد العيادة».</b></li>
+<li><b>📅 الإيراد اليومي بإيراد العيادة:</b> زر «+ إيراد اليوم» ومربع لكل يوم مثل الصيدلية — اليوم اللي ما مسجّل يطلع برتقالي.</li>
+<li><b>🧮 المطابقة:</b> بنهاية الشهر تكتب الإيراد الشهري من السستم ويطابقه ويه مجموع الإيراد اليومي (✓ يطابق أو ⚠ الفرق)، وقبلها المعادلة تنحسب من الإيراد اليومي. وتقرير المطابقة PDF بيه جدول الإيراد اليومي.</li>
 </ul>
-<div class="vold"><b>8.3v Online</b>: شاشة دخول بتبويبين — الموظفين / الإدارة.<br><b>8.2v Online</b>: تأكيد مصاريف اليوم السابق «هل هذا كلشي؟».<br><b>8.1v Online</b>: دخول الإدارة بدون باسوورد (خاص بالجهاز).<br><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.<br><b>7.9v Online</b>: دين مواد للمندوبين (للإدارة بس) — ينقص الخزين بدون سحوبات اليوم، ويبقى بالتنبيهات لحد الاستعادة.</div>
+<div class="vold"><b>8.4v Online</b>: برنامج «إيراد الصيدلية» — الإيراد اليومي وخزنة الصيدلية.<br><b>8.3v Online</b>: شاشة دخول بتبويبين — الموظفين / الإدارة.<br><b>8.2v Online</b>: تأكيد مصاريف اليوم السابق «هل هذا كلشي؟».<br><b>8.1v Online</b>: دخول الإدارة بدون باسوورد (خاص بالجهاز).<br><b>8.0v Online</b>: تقارير PDF بدون صفحة فارغة — التكملة بالصفحة التالية.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="off"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1619,7 +1620,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="8.4";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="8.5";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -2250,10 +2251,12 @@ cart:'<path d="M3 4h2.5l2.2 11h10.6l2-8H6.6"/><circle cx="9.5" cy="19" r="1.4"/>
 star:'<path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
 tooth:'<path d="M7.5 3.5c-2.5 0-4 2-4 4.5 0 2.2 1 3.4 1.6 5.4.7 2.4.8 7.1 2.6 7.1 1.6 0 1.6-4.5 4.3-4.5s2.7 4.5 4.3 4.5c1.8 0 1.9-4.7 2.6-7.1.6-2 1.6-3.2 1.6-5.4 0-2.5-1.5-4.5-4-4.5-1.9 0-2.8 1-4.5 1s-2.6-1-4.5-1z"/>',
 link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'};
-var DEF_APPS=[{id:"wd-emp",k:"wd",n:"تسجيل السحوبات",i:"box",c:0,w:"emp"},{id:"wd-acc",k:"wd",n:"السحوبات والمخزن",i:"calc",c:5,w:"acc"},{id:"exp",k:"xp",n:"مصاريف العيادة",i:"wallet",c:9,w:"acc"},{id:"sup",k:"sp",n:"الموردين والديون",i:"clip",c:3,w:"acc"},{id:"stf",k:"dv",n:"ديون الكادر",i:"users",c:7,w:"acc"},{id:"rev",k:"rv",n:"الإيراد الشهري",i:"chart",c:1,w:"acc"},{id:"rep",k:"rp",n:"التقارير",i:"rep",c:2,w:"acc"},{id:"jard",k:"jd",n:"جرد المخزن",i:"jard",c:6,w:"all"},{id:"phr",k:"ph",n:"إيراد الصيدلية",i:"phar",c:4,w:"acc"}];
+var DEF_APPS=[{id:"wd-emp",k:"wd",n:"تسجيل السحوبات",i:"box",c:0,w:"emp"},{id:"wd-acc",k:"wd",n:"السحوبات والمخزن",i:"calc",c:5,w:"acc"},{id:"exp",k:"xp",n:"مصاريف العيادة",i:"wallet",c:9,w:"acc"},{id:"sup",k:"sp",n:"الموردين والديون",i:"clip",c:3,w:"acc"},{id:"stf",k:"dv",n:"ديون الكادر",i:"users",c:7,w:"acc"},{id:"rev",k:"rv",n:"إيراد العيادة",i:"chart",c:1,w:"acc"},{id:"rep",k:"rp",n:"التقارير",i:"rep",c:2,w:"acc"},{id:"jard",k:"jd",n:"جرد المخزن",i:"jard",c:6,w:"all"},{id:"phr",k:"ph",n:"إيراد الصيدلية",i:"phar",c:4,w:"acc"}];
 function apps(){var l=(Array.isArray(S.apps)&&S.apps.length)?S.apps:DEF_APPS;
  /* 3.1v: «مصاريف العيادة» صار داخل البرنامج بدل رابط claude.ai */
  l=l.map(function(a){return a.id==="wd-acc"&&a.n==="تسجيل الحسابات"?Object.assign({},a,{n:"السحوبات والمخزن"}):a});
+ /* 8.5v: «الإيراد الشهري» صار «إيراد العيادة» */
+ l=l.map(function(a){return a.id==="rev"&&a.n==="الإيراد الشهري"?Object.assign({},a,{n:"إيراد العيادة"}):a});
  l=l.map(function(a){return a.id==="exp"&&a.k!=="xp"?{id:a.id,k:"xp",n:a.n,i:a.i,c:a.c,w:a.w}:a});
  /* 4.0v: البرامج الأساسية الجديدة تنضاف تلقائيًا يم البقية */
  DEF_APPS.forEach(function(d){if(!l.some(function(a){return a.id===d.id}))l=l.concat([d])});return l}
@@ -2270,7 +2273,7 @@ var WMK={ph:'<rect x="18" y="16" width="28" height="40" rx="6"/><path d="M22 8h2
  rv:'<path d="M8 56h50"/><rect x="12" y="38" width="8" height="14" rx="1.5"/><rect x="26" y="29" width="8" height="23" rx="1.5"/><rect x="40" y="20" width="8" height="32" rx="1.5"/><path d="M10 26l14-10 10 6 18-14"/><path d="M44 8h8v8"/>',
  link:'<circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c7 7 7 37 0 44M32 10c-7 7-7 37 0 44"/>',
  def:'<path d="M32 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16L9 25l16-2z"/>'};
-function tileDesc(a){return a.k==="wd"?(a.w==="emp"?"تسجيل سحب المواد":"السحوبات والأرصدة والكلف"):a.k==="xp"?"الخزينة والمصاريف اليومية":a.k==="sp"?"قوائم الموردين والتسديدات":a.k==="dv"?"سلف وديون الكادر":a.k==="rv"?"حركات الإيراد والمطابقة":a.k==="rp"?"المخزون والإكسباير والمصاريف والموردين":a.k==="jd"?"الجرد الشهري للمخزن":a.k==="ph"?"الإيراد اليومي وخزنة الصيدلية":a.k==="link"?(function(){try{return new URL(a.u).hostname.replace(/^www\./,"")}catch(e){return "رابط"}})():""}
+function tileDesc(a){return a.k==="wd"?(a.w==="emp"?"تسجيل سحب المواد":"السحوبات والأرصدة والكلف"):a.k==="xp"?"الخزينة والمصاريف اليومية":a.k==="sp"?"قوائم الموردين والتسديدات":a.k==="dv"?"سلف وديون الكادر":a.k==="rv"?"الإيراد اليومي والحركات والمطابقة":a.k==="rp"?"المخزون والإكسباير والمصاريف والموردين":a.k==="jd"?"الجرد الشهري للمخزن":a.k==="ph"?"الإيراد اليومي وخزنة الصيدلية":a.k==="link"?(function(){try{return new URL(a.u).hostname.replace(/^www\./,"")}catch(e){return "رابط"}})():""}
 function tileFill(t,a){var g=GR[(a.c|0)%GR.length],p=TP[(a.c|0)%TP.length];t.style.setProperty("--g1",g[0]);t.style.setProperty("--g2",g[1]);t.style.setProperty("--tcl",p[0]);t.style.setProperty("--tcd",p[1]);t.innerHTML="";
  var wk=a.k==="wd"?(a.w==="emp"?"wde":"wda"):a.k==="link"?"link":WMK[a.k]?a.k:"def",w=document.createElement("span");w.className="twm";w.setAttribute("aria-hidden","true");w.innerHTML='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">'+WMK[wk]+'</svg>';t.appendChild(w);
  t.appendChild(icoEl(a.i));var tt=document.createElement("span");tt.className="ttx";var n=document.createElement("span");n.className="tn";n.textContent=a.n||"برنامج";tt.appendChild(n);var dsc=tileDesc(a);if(dsc){var d=document.createElement("span");d.className="tds";d.textContent=dsc;tt.appendChild(d)}t.appendChild(tt)}
@@ -2535,7 +2538,7 @@ function bkFull(withImgs,auto){var at=Date.now();if(!auto){S.bk=at;save()}var st
 function cloudKB(){try{var l=clEnc(),n=0;Object.keys(l.j).forEach(function(k){n+=k.length+(l.j[k]||"").length});Object.keys(l.m).forEach(function(k){Object.keys(l.m[k]).forEach(function(x){n+=x.length+l.m[k][x].length+4})});return Math.round(n/1024)}catch(e){return null}}
 function bkOpen(){if(!ACC())return;var U=XU,el=U.el,st=JSON.parse(localStorage.getItem("wd_state")||"{}"),c=bkCounts(st),ni=bkImgIds().length,ag=bkAgo(),f=el("div",{class:"bk-box"});
  f.appendChild(el("p",{text:"تحفظ كل بيانات البرامج بملف واحد، وتگدر ترجعها بأي وقت أو على أي جهاز:"}));
- f.appendChild(el("ul",{},[el("li",{text:"📦 السحوبات: "+c.wd+" سجل (اليوم والأيام السابقة)، المواد والأرصدة والكلف ووجبات الشراء"}),el("li",{text:"🧾 مصاريف العيادة: "+c.ex+" حركة ويه الخزائن والأنواع"}),el("li",{text:"🏪 الموردين: "+c.sp+" مورد · "+c.inv+" قائمة ويه التسديدات"}),el("li",{text:"📷 صور الفواتير والوصولات: "+ni+" صورة"}),el("li",{text:"👥 ديون الكادر: "+Object.keys(st.sdb||{}).length+" حركة"}),el("li",{text:"💰 الإيراد الشهري: "+Object.keys(st.rvm||{}).length+" حركة"}),el("li",{text:"⚙️ الموظفين والباسووردات والإعدادات وترويسة الملفات"})]));
+ f.appendChild(el("ul",{},[el("li",{text:"📦 السحوبات: "+c.wd+" سجل (اليوم والأيام السابقة)، المواد والأرصدة والكلف ووجبات الشراء"}),el("li",{text:"🧾 مصاريف العيادة: "+c.ex+" حركة ويه الخزائن والأنواع"}),el("li",{text:"🏪 الموردين: "+c.sp+" مورد · "+c.inv+" قائمة ويه التسديدات"}),el("li",{text:"📷 صور الفواتير والوصولات: "+ni+" صورة"}),el("li",{text:"👥 ديون الكادر: "+Object.keys(st.sdb||{}).length+" حركة"}),el("li",{text:"💰 إيراد العيادة: "+Object.keys(st.rvm||{}).length+" حركة"}),el("li",{text:"⚙️ الموظفين والباسووردات والإعدادات وترويسة الملفات"})]));
  f.appendChild(el("div",{class:"bk-last "+(ag==null||ag>=7?"warn":"ok"),text:S.bk?"آخر نسخة: "+fd(new Date(S.bk))+" · "+ft(new Date(S.bk))+(ag?" (قبل "+ag+" يوم)":" (اليوم)"):"⚠ ما مسوي نسخة احتياطية بعد"}));
  var cb=el("input",{type:"checkbox",id:"bkImg"});cb.checked=true;
  if(ni)f.appendChild(el("label",{class:"bk-chk"},[cb,el("span",{text:"ويه الصور ("+ni+" صورة) — الملف يصير أكبر"})]));
@@ -3627,13 +3630,16 @@ g("dvExp").onclick=expAll;g("dvPdf").onclick=pdfAll;
    S.rvm = {id:{k:"wd"|"dep"|"sal"|"pay"|"oth", amount, date, mon:"YYYY-MM" (إيراد أي شهر), who, note, imgs, ts}}
    S.rvs = {"YYYY-MM":{R:الإيراد الشهري الكامل, act:الباقي الموجود فعليًا, note, ts}}
    السلف من الإيراد = ديون الكادر (S.sdb) بـ src:"rev"، وتسديد الديون للإيراد (to:"rev") يدخل للإيراد — تنحسب تلقائيًا بشهرها (rmon أو تاريخها). */
-var rvOpen,rvRender,rvBack;
+var rvOpen,rvRender,rvBack,rvDaySum;
 (function(){
 var U=XU,el=U.el,fmn=U.fmn,num=U.num,dmy=U.dmy,wd=U.wd,tdy=U.tdy;
 var MONS=["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"];
 var KD={wd:{n:"سحب",i:"💸",h:"منو سحب؟",ph:"مثلًا: الدكتور"},dep:{n:"إيداع",i:"🏦",h:"وين انودع؟",ph:"مثلًا: البنك / الخزنة / حساب الدكتور"},sal:{n:"رواتب",i:"👥",h:"راتب منو؟",ph:"اسم الموظف أو «رواتب الكل»"},pay:{n:"تسديد",i:"🧾",h:"تسديد لمنو؟",ph:"مثلًا: مورد / إيجار / كهرباء"},adv:{n:"سلفة",i:"🔻",h:"لمنو السلفة؟",ph:"مثلًا: أ. نمير / الحسابات"},exp:{n:"مصاريف",i:"🛠️",h:"شنو المصروف؟",ph:"مثلًا: منظومة إطفاء"},oth:{n:"أخرى",i:"📌",h:"تفاصيل",ph:""}};
 var KO=["wd","dep","sal","adv","pay","exp","oth"];
+KD.rev={n:"إيراد يومي",i:"💰",h:"",ph:""};
 var P={mon:tdy().slice(0,7)};
+function isFri(d){var p=d.split("-");return new Date(+p[0],p[1]-1,+p[2]).getDay()===5}
+function mLast(m){return new Date(+m.slice(0,4),+m.slice(5),0).getDate()}
 function g(i){return document.getElementById(i)}
 function mName(m){var p=m.split("-");return MONS[+p[1]-1]+" "+p[0]}
 function mShift(m,n){var p=m.split("-"),d=new Date(+p[0],+p[1]-1+n,1);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")}
@@ -3641,34 +3647,60 @@ function mOf(x){return x.mon||x.rmon||(x.date||"").slice(0,7)}
 function photoBox(imgs,label){var b=U.invBox(imgs);b.classList.add("big");b.querySelector(".x-invl").textContent=label;return b}
 /* كل حركات الشهر: حركات الإيراد + السلف من الإيراد + تسديد الديون للإيراد */
 function rows(mon){var L=[];
- Object.keys(S.rvm||{}).forEach(function(id){var x=S.rvm[id];if(mOf(x)===mon)L.push(Object.assign({id:id,src:"rv",out:true},x))});
+ Object.keys(S.rvm||{}).forEach(function(id){var x=S.rvm[id];if(mOf(x)===mon)L.push(Object.assign({id:id,src:"rv",out:x.k!=="rev"},x))});
  Object.keys(S.sdb||{}).forEach(function(id){var x=S.sdb[id];if(!S.stf[x.sid])return;var n=S.stf[x.sid].n;
   if(x.k==="debt"&&x.src==="rev"&&mOf(x)===mon)L.push({id:id,src:"dv",out:true,k:"adv",amount:x.amount,date:x.date,who:n,note:[x.type,x.note].filter(Boolean).join(" · "),imgs:x.imgs,ts:x.ts,sid:x.sid});
   if(x.k==="pay"&&x.to==="rev"&&mOf(x)===mon)L.push({id:id,src:"dv",out:false,k:"in",amount:x.amount,date:x.date,who:n,note:["تسديد دين"+(x.note?" · "+x.note:"")].join(""),imgs:x.imgs,ts:x.ts,sid:x.sid})});
  return L.sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:(a.ts||0)-(b.ts||0)})}
-function sum(mon){var L=rows(mon),t={wd:0,dep:0,sal:0,pay:0,exp:0,oth:0,adv:0,in:0,out:0},c={};L.forEach(function(x){t[x.k]=(t[x.k]||0)+(x.amount||0);c[x.k]=(c[x.k]||0)+1;if(x.out)t.out+=x.amount||0});
- var st=(S.rvs||{})[mon]||{},R=typeof st.R==="number"?st.R:null,act=typeof st.act==="number"?st.act:null,rem=R==null?null:R+t.in-t.out;
- return {L:L,t:t,c:c,R:R,act:act,rem:rem,diff:act==null||rem==null?null:act-rem,st:st}}
-var KL={wd:["💸","السحوبات"],dep:["🏦","الإيداعات"],sal:["👥","الرواتب"],adv:["🔻","السلف"],pay:["🧾","التسديدات"],exp:["🛠️","المصاريف"],oth:["📌","أخرى"],in:["↩️","تسديد ديون رجع للإيراد"]};
+function sum(mon){var L=rows(mon),t={wd:0,dep:0,sal:0,pay:0,exp:0,oth:0,adv:0,in:0,out:0,rev:0},c={},D={};L.forEach(function(x){t[x.k]=(t[x.k]||0)+(x.amount||0);c[x.k]=(c[x.k]||0)+1;if(x.out)t.out+=x.amount||0;if(x.k==="rev")D[x.date]=(D[x.date]||0)+(x.amount||0)});
+ var st=(S.rvs||{})[mon]||{},R0=typeof st.R==="number"?st.R:null,R=R0!=null?R0:(t.rev?t.rev:null),act=typeof st.act==="number"?st.act:null,rem=R==null?null:R+t.in-t.out;
+ /* 8.5v: R0 = الإيراد الشهري من المطابقة، وإذا ما مسجّل ينحسب من الإيراد اليومي (byDay). dd = الإيراد الشهري − مجموع اليومي */
+ return {L:L,t:t,c:c,R:R,R0:R0,byDay:R0==null&&!!t.rev,dd:R0!=null&&t.rev?R0-t.rev:null,D:D,act:act,rem:rem,diff:act==null||rem==null?null:act-rem,st:st}}
+rvDaySum=function(mon){var v=0;Object.keys(S.rvm||{}).forEach(function(id){var x=S.rvm[id];if(x.k==="rev"&&mOf(x)===mon)v+=x.amount||0});return v};
+function revFirst(){var f=null;Object.keys(S.rvm||{}).forEach(function(id){var x=S.rvm[id];if(x.k==="rev"&&(!f||x.date<f))f=x.date});return f}
+var KL={rev:["💰","الإيراد اليومي"],wd:["💸","السحوبات"],dep:["🏦","الإيداعات"],sal:["👥","الرواتب"],adv:["🔻","السلف"],pay:["🧾","التسديدات"],exp:["🛠️","المصاريف"],oth:["📌","أخرى"],in:["↩️","تسديد ديون رجع للإيراد"]};
 /* ---------- الشاشة ---------- */
 function draw(){var mon=P.mon,s=sum(mon);g("rvMon").textContent=mName(mon);g("rvNext").disabled=mon>=tdy().slice(0,7);
  var B=g("rvSum");B.innerHTML="";
  B.appendChild(el("div",{class:"x-tre"},[el("div",{},[el("div",{class:"x-lbl",text:s.R==null?"الخارج من الإيراد هذا الشهر":"الباقي بالإيراد (محسوب)"}),el("div",{class:"x-big num"},[fmn(s.R==null?s.t.out:s.rem),el("small",{text:"دينار"})])]),
-  el("div",{style:"min-width:0"},[el("div",{class:"x-meta"},[el("div",{},[el("span",{class:"x-lbl",text:"الإيراد الشهري"}),el("b",{class:"num",text:s.R==null?"ما مسجّل":fmn(s.R)})]),el("div",{},[el("span",{class:"x-lbl",text:"مجموع الخارج"}),el("b",{class:"num",text:fmn(s.t.out)})]),el("div",{},[el("span",{class:"x-lbl",text:"رجع للإيراد"}),el("b",{class:"num",text:fmn(s.t.in)})])])]),
-  el("div",{class:"x-tact"},[el("button",{class:"pri",text:"+ حركة",on:{click:function(){mvForm(null)}}}),el("button",{text:"👥 سلفة كدين على موظف",on:{click:advNew}}),el("button",{text:"🧮 مطابقة نهاية الشهر",on:{click:closeForm}}),el("button",{text:"📄 تقرير المطابقة PDF",on:{click:function(){pdfMon(P.mon)}}})])]));
+  el("div",{style:"min-width:0"},[el("div",{class:"x-meta"},[el("div",{},[el("span",{class:"x-lbl",text:"الإيراد اليومي"}),el("b",{class:"num",text:fmn(s.t.rev)})]),el("div",{},[el("span",{class:"x-lbl",text:"الإيراد الشهري"}),el("b",{class:"num",text:s.R0==null?"ما مسجّل":fmn(s.R0)})]),el("div",{},[el("span",{class:"x-lbl",text:"مجموع الخارج"}),el("b",{class:"num",text:fmn(s.t.out)})])])]),
+  el("div",{class:"x-tact"},[el("button",{class:"pri",text:"+ إيراد اليوم",on:{click:function(){revForm(mon===tdy().slice(0,7)?tdy():mon+"-"+String(mLast(mon)).padStart(2,"0"))}}}),el("button",{text:"+ حركة",on:{click:function(){mvForm(null)}}}),el("button",{text:"👥 سلفة كدين على موظف",on:{click:advNew}}),el("button",{text:"🧮 مطابقة نهاية الشهر",on:{click:closeForm}}),el("button",{text:"📄 تقرير المطابقة PDF",on:{click:function(){pdfMon(P.mon)}}})])]));
  /* بطاقة المطابقة */
  var C=g("rvChk");C.innerHTML="";
- if(s.R==null){C.className="x-card rv-chk none";C.appendChild(el("div",{},[el("b",{text:"🧮 مطابقة نهاية الشهر"}),el("p",{text:"بنهاية الشهر اضغط «مطابقة نهاية الشهر» واكتب الإيراد الشهري الكامل، وإذا تريد اكتب الموجود فعليًا بالإيراد، حتى يطابق كل الحركات."})]))}
- else{var ok=s.diff==null?null:Math.abs(s.diff)<1;C.className="x-card rv-chk "+(ok===null?"none":ok?"ok":"bad");
-  C.appendChild(el("b",{text:ok===null?"🧮 المعادلة":ok?"✓ مطابق":"⚠ أكو فرق "+fmn(Math.abs(s.diff))+(s.diff>0?" (زيادة بالموجود)":" (نقص بالموجود)")}));
+ if(s.R==null){C.className="x-card rv-chk none";C.appendChild(el("div",{},[el("b",{text:"🧮 مطابقة نهاية الشهر"}),el("p",{text:"سجّل إيراد كل يوم من «+ إيراد اليوم»، وبنهاية الشهر اضغط «مطابقة نهاية الشهر» واكتب الإيراد الشهري من السستم، حتى يطابقه ويه الإيراد اليومي وكل الحركات."})]))}
+ else{var ok=s.diff==null?null:Math.abs(s.diff)<1,okd=s.dd==null?null:Math.abs(s.dd)<1,bad=ok===false||okd===false;C.className="x-card rv-chk "+(bad?"bad":ok||okd?"ok":"none");
+  if(okd!==null)C.appendChild(el("b",{style:"display:block;margin-bottom:6px",text:okd?"✓ الإيراد اليومي يطابق الإيراد الشهري":"⚠ الإيراد اليومي "+(s.dd>0?"أقل":"أكثر")+" من الإيراد الشهري بـ "+fmn(Math.abs(s.dd))+(s.dd>0?" — يمكن يوم ما مسجّل":"")}));
+  C.appendChild(el("b",{text:ok===null?(s.byDay?"🧮 المعادلة (من الإيراد اليومي — الإيراد الشهري ما مسجّل بعد)":"🧮 المعادلة"):ok?"✓ الموجود مطابق":"⚠ أكو فرق بالموجود "+fmn(Math.abs(s.diff))+(s.diff>0?" (زيادة)":" (نقص)")}));
   C.appendChild(el("div",{class:"rv-eq"},eqParts(s).map(function(p){return el("span",{class:p[2]||""},[el("small",{text:p[0]}),el("b",{class:"num",text:p[1]})])})))}
+ drawDays(s,mon);
  /* أرقام حسب النوع */
  var K=g("rvKinds");K.innerHTML="";["wd","dep","sal","adv","pay","exp","oth","in"].forEach(function(k){if(!s.t[k])return;K.appendChild(el("div",{class:"rv-k k-"+k},[el("span",{text:KL[k][0]+" "+KL[k][1]+" ("+s.c[k]+")"}),el("b",{class:"num",text:(k==="in"?"+":"−")+fmn(s.t[k])})]))});
- var R=g("rvRows");R.innerHTML="";
- if(!s.L.length){R.appendChild(el("div",{class:"x-empty",text:"ما أكو حركات على إيراد "+mName(mon)+" بعد. اضغط «+ حركة»."}));return}
- var last=null;s.L.slice().reverse().forEach(function(x){if(x.date!==last){last=x.date;R.appendChild(el("div",{class:"x-dh"},[el("span",{text:wd(x.date)+" "+dmy(x.date)})]))}R.appendChild(rowOf(x))})}
-function eqParts(s){var p=[["الإيراد الشهري",fmn(s.R),"r"]];if(s.t.in)p.push(["+ رجع للإيراد",fmn(s.t.in)]);
+ var R=g("rvRows");R.innerHTML="";var LL=s.L.filter(function(x){return x.k!=="rev"});
+ if(!LL.length){R.appendChild(el("div",{class:"x-empty",text:"ما أكو حركات على إيراد "+mName(mon)+" بعد. اضغط «+ حركة»."}));return}
+ var last=null;LL.slice().reverse().forEach(function(x){if(x.date!==last){last=x.date;R.appendChild(el("div",{class:"x-dh"},[el("span",{text:wd(x.date)+" "+dmy(x.date)})]))}R.appendChild(rowOf(x))})}
+function eqParts(s){var p=[[s.byDay?"الإيراد اليومي (المسجّل)":"الإيراد الشهري",fmn(s.R),"r"]];if(s.dd!=null)p.push(["الإيراد اليومي (المسجّل)",fmn(s.t.rev)]);if(s.t.in)p.push(["+ رجع للإيراد",fmn(s.t.in)]);
  ["wd","dep","sal","adv","pay","exp","oth"].forEach(function(k){if(s.t[k])p.push(["− "+KL[k][1],fmn(s.t[k])])});p.push(["= الباقي المحسوب",fmn(s.rem),"t"]);if(s.act!=null)p.push(["الموجود فعليًا",fmn(s.act),"a"]);return p}
+/* 8.5v: الإيراد اليومي — مربع لكل يوم، واليوم الناقص برتقالي (من أول يوم انسجل بيه إيراد) */
+function drawDays(s,mon){var D=g("rvDays"),t=tdy(),fst=revFirst()||t,n=mLast(mon),cnt=0,miss=0;D.innerHTML="";
+ for(var i=1;i<=n;i++){var d=mon+"-"+String(i).padStart(2,"0");if(d>t)break;var v=s.D[d],fr=isFri(d),ms=!v&&!fr&&d<t&&d>=fst;if(v)cnt++;if(ms)miss++;
+  var b=el("button",{type:"button",class:"ph-d"+(v?"":fr?" off":ms?" miss":"")+(d===t?" td":""),title:wd(d)+" "+dmy(d)},[el("span",{class:"dn"},[el("b",{text:String(i)}),el("span",{text:wd(d).replace(/^ال/,"")})]),el("span",{class:"da num",text:v?fmn(v):ms?"ما مسجّل":"—"})]);
+  (function(d){b.addEventListener("click",function(){revForm(d)})})(d);D.appendChild(b)}
+ var S2=g("rvDsum");S2.innerHTML="";S2.appendChild(el("span",{},["المجموع ",el("b",{class:"num",text:fmn(s.t.rev)})," دينار"]));S2.appendChild(el("span",{},[el("b",{text:String(cnt)})," يوم"]));
+ if(cnt)S2.appendChild(el("span",{},["المعدل ",el("b",{class:"num",text:fmn(Math.round(s.t.rev/cnt))})," باليوم"]));
+ if(s.dd!=null)S2.appendChild(el("span",{style:Math.abs(s.dd)<1?"color:var(--ok)":"color:var(--bad)"},[Math.abs(s.dd)<1?"✓ يطابق الإيراد الشهري ":"الفرق ويه الإيراد الشهري ",el("b",{class:"num",text:Math.abs(s.dd)<1?"":fmn(Math.abs(s.dd))})]));
+ if(miss)S2.appendChild(el("span",{style:"color:#b45309"},["⚠ ",el("b",{text:String(miss)})," يوم ما مسجّل — اضغط على اليوم وسجّله"]))}
+function revForm(date,id){if(!id){var ex=Object.keys(S.rvm||{}).filter(function(i){return S.rvm[i].k==="rev"&&S.rvm[i].date===date})[0];if(ex)id=ex}
+ var m=id?S.rvm[id]:null,f=el("div",{style:"display:flex;flex-direction:column;gap:12px"}),imgs=m&&m.imgs?m.imgs.slice():[];
+ var am=U.amtField("rvRA",m?m.amount:null),d=el("input",{class:"x-fld",id:"rvRD",type:"date"}),nt=el("input",{class:"x-fld",id:"rvRN",autocomplete:"off",placeholder:"اختياري"});d.value=m?m.date:date||tdy();nt.value=m&&m.note||"";
+ var hint=el("p",{style:"margin:-4px 0 0;font-size:13px;color:var(--mut)"});function hu(){hint.textContent=d.value?wd(d.value)+" "+dmy(d.value):""}d.addEventListener("input",hu);d.addEventListener("change",hu);hu();
+ f.appendChild(el("label",{},["💰 إيراد اليوم (دينار)",am]));f.appendChild(el("label",{},["التاريخ",d]));f.appendChild(hint);f.appendChild(el("label",{},["ملاحظة",nt]));f.appendChild(photoBox(imgs,"📷 صورة ورقة الإيراد (اختياري)"));
+ var btns=[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var a=num(am.value);if(!(a>0)){toast("اكتب مبلغ الإيراد");return false}var dv=d.value||tdy();
+  var dup=Object.keys(S.rvm||{}).filter(function(i){return i!==id&&S.rvm[i].k==="rev"&&S.rvm[i].date===dv})[0];if(dup){toast("يوم "+dmy(dv)+" مسجّل بيه إيراد "+fmn(S.rvm[dup].amount)+" — افتحه وعدّله");return false}
+  var o=Object.assign({},m||{ts:Date.now()},{k:"rev",amount:a,date:dv,mon:dv.slice(0,7),note:nt.value.trim()});if(!o.note)delete o.note;
+  if(m)U.imgDrop((m.imgs||[]).filter(function(x){return imgs.indexOf(x)<0}));if(imgs.length)o.imgs=imgs.slice();else delete o.imgs;
+  S.rvm[id||"r"+rid()]=o;save();U.imgFlush();P.mon=o.mon;render();toast("✔ انسجل إيراد "+wd(dv)+" "+dmy(dv)+": "+fmn(a))}}];
+ if(m)btns.unshift({t:"حذف",cls:"del",fn:function(){setTimeout(function(){del(Object.assign({id:id,src:"rv"},m))},0)}});
+ U.modal(m?"تعديل إيراد يوم "+dmy(m.date):"💰 إيراد يوم",f,btns);setTimeout(function(){try{am.focus()}catch(e){}},80)}
 function rowOf(x){var dv=x.src==="dv",kd=KL[x.k]||["📌",""],ni=(x.imgs||[]).length;
  function edit(){if(dv){if(x.k==="adv")dvForms.debt(x.id,x.sid,{after:render});else dvForms.pay(x.id,x.sid,{after:render})}else mvForm(x.id)}
  var r=el("div",{class:"x-it xr rv-it"+(x.out?"":" in"),role:"button",tabindex:"0",on:{click:edit,keydown:function(e){if(e.target===r&&e.key==="Enter")edit()}}},[
@@ -3679,7 +3711,7 @@ function rowOf(x){var dv=x.src==="dv",kd=KL[x.k]||["📌",""],ni=(x.imgs||[]).le
  return r}
 /* ---------- النوافذ ---------- */
 function monSel(id,cur){var s=el("select",{class:"x-fld",id:id}),m=tdy().slice(0,7);for(var i=0;i<6;i++){var v=mShift(m,-i);s.appendChild(el("option",{value:v,text:"إيراد "+mName(v)}))}if(cur&&!s.querySelector('option[value="'+cur+'"]'))s.appendChild(el("option",{value:cur,text:"إيراد "+mName(cur)}));s.value=cur||P.mon;return s}
-function mvForm(id,k0){var m=id?S.rvm[id]:null,k=m?m.k:(k0||"wd"),f=el("div",{style:"display:flex;flex-direction:column;gap:12px"}),imgs=m&&m.imgs?m.imgs.slice():[];
+function mvForm(id,k0){if(id&&S.rvm[id]&&S.rvm[id].k==="rev"){revForm(S.rvm[id].date,id);return}var m=id?S.rvm[id]:null,k=m?m.k:(k0||"wd"),f=el("div",{style:"display:flex;flex-direction:column;gap:12px"}),imgs=m&&m.imgs?m.imgs.slice():[];
  var am=U.amtField("rvA",m?m.amount:null),who=el("input",{class:"x-fld",id:"rvW",autocomplete:"off",list:"rvWL"}),nt=el("input",{class:"x-fld",id:"rvN",autocomplete:"off",placeholder:"اختياري"}),by=el("input",{class:"x-fld",id:"rvBy",autocomplete:"off",placeholder:"اختياري — مثلًا: ايهاب"}),d=el("input",{class:"x-fld",id:"rvD",type:"date"}),ms=monSel("rvM",m?m.mon:P.mon);by.value=m&&m.by||"";
  who.value=m&&m.who||"";nt.value=m&&m.note||"";d.value=m?m.date:(P.mon===tdy().slice(0,7)?tdy():P.mon+"-"+String(new Date(+P.mon.slice(0,4),+P.mon.slice(5),0).getDate()).padStart(2,"0"));
  var dl=el("datalist",{id:"rvWL"});function fillDL(){dl.innerHTML="";var seen={};(k==="sal"?Object.keys(S.stf||{}).map(function(i){return S.stf[i].n}).concat(["رواتب الكل"]):[]).concat(Object.keys(S.rvm||{}).filter(function(i){return S.rvm[i].k===k&&S.rvm[i].who}).map(function(i){return S.rvm[i].who})).forEach(function(n){if(!seen[n]){seen[n]=1;dl.appendChild(el("option",{value:n}))}})}
@@ -3701,12 +3733,12 @@ function advNew(){if(typeof dvForms!=="object"||!dvForms){toast("افتح «دي
  dvForms.debt(null,null,{src:"rev",rmon:P.mon,after:render})}
 function del(x){U.modal("حذف الحركة؟",el("p",{style:"margin:0",text:(KD[x.k]||KD.oth).n+" · "+fmn(x.amount)+" دينار · "+dmy(x.date)+(x.who?" · "+x.who:"")}),[{t:"رجوع"},{t:"حذف",cls:"bad",fn:function(){U.imgDrop(x.imgs);delete S.rvm[x.id];save();render();toast("انحذفت")}}])}
 function closeForm(){var mon=P.mon,st=(S.rvs||{})[mon]||{},f=el("div",{style:"display:flex;flex-direction:column;gap:12px"});
- var R=U.amtField("rvR",typeof st.R==="number"?st.R:null),A=U.amtField("rvAct",typeof st.act==="number"?st.act:null),nt=el("input",{class:"x-fld",id:"rvCN",autocomplete:"off",placeholder:"اختياري"});nt.value=st.note||"";
+ var R=U.amtField("rvR",typeof st.R==="number"?st.R:null);R.placeholder=sum(mon).t.rev?fmn(sum(mon).t.rev):"0";R,A=U.amtField("rvAct",typeof st.act==="number"?st.act:null),nt=el("input",{class:"x-fld",id:"rvCN",autocomplete:"off",placeholder:"اختياري"});nt.value=st.note||"";
  var prev=el("div",{class:"rv-prev"});function upd(){var s=sum(mon),r=num(R.value),a=num(A.value);prev.innerHTML="";if(r==null){prev.textContent="اكتب الإيراد الشهري حتى تطلع المعادلة.";return}
-  var rem=r+s.t.in-s.t.out;prev.appendChild(el("div",{},["الإيراد ",el("b",{class:"num",text:fmn(r)})," − الخارج ",el("b",{class:"num",text:fmn(s.t.out)}),s.t.in?" + الراجع "+fmn(s.t.in):""," = الباقي ",el("b",{class:"num",text:fmn(rem)})]));
+  var rem=r+s.t.in-s.t.out;if(s.t.rev){var dd=r-s.t.rev;prev.appendChild(el("div",{class:Math.abs(dd)<1?"ok":"bad",text:Math.abs(dd)<1?"✓ يطابق الإيراد اليومي المسجّل ("+fmn(s.t.rev)+")":"⚠ الإيراد اليومي المسجّل "+fmn(s.t.rev)+" — الفرق "+fmn(Math.abs(dd))+(dd>0?" (اليومي أقل)":" (اليومي أكثر)")}))}prev.appendChild(el("div",{},["الإيراد ",el("b",{class:"num",text:fmn(r)})," − الخارج ",el("b",{class:"num",text:fmn(s.t.out)}),s.t.in?" + الراجع "+fmn(s.t.in):""," = الباقي ",el("b",{class:"num",text:fmn(rem)})]));
   if(a!=null){var df=a-rem;prev.appendChild(el("div",{class:Math.abs(df)<1?"ok":"bad",text:Math.abs(df)<1?"✓ مطابق — الموجود فعليًا يساوي الباقي":"⚠ فرق "+fmn(Math.abs(df))+(df>0?" زيادة":" نقص")}))}}
  R.addEventListener("input",upd);A.addEventListener("input",upd);
- f.appendChild(el("p",{style:"margin:0;color:var(--mut)",text:"إيراد "+mName(mon)+": اكتب الإيراد الشهري الكامل، وإذا تريد اكتب الموجود فعليًا بالإيراد هسه حتى يتأكد البرنامج إن كلشي مطابق."}));
+ f.appendChild(el("p",{style:"margin:0;color:var(--mut)",text:"إيراد "+mName(mon)+": اكتب الإيراد الشهري الكامل من السستم"+(sum(mon).t.rev?" (الإيراد اليومي المسجّل "+fmn(sum(mon).t.rev)+")":"")+"، وإذا تريد اكتب الموجود فعليًا بالإيراد هسه حتى يتأكد البرنامج إن كلشي مطابق."}));
  f.appendChild(el("label",{},["💰 الإيراد الشهري الكامل (دينار)",R]));f.appendChild(el("label",{},["💵 الموجود فعليًا بالإيراد (اختياري)",A]));f.appendChild(prev);f.appendChild(el("label",{},["ملاحظة",nt]));
  U.modal("🧮 مطابقة إيراد "+mName(mon),f,[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var r=num(R.value),a=num(A.value);if(r==null){toast("اكتب الإيراد الشهري");return false}
   var o={R:r,ts:Date.now()};if(a!=null)o.act=a;if(nt.value.trim())o.note=nt.value.trim();S.rvs[mon]=o;save();render();toast("✔ انحفظ إيراد "+mName(mon))}},{t:"حفظ وتصدير PDF",cls:"ok",fn:function(){var r=num(R.value),a=num(A.value);if(r==null){toast("اكتب الإيراد الشهري");return false}
@@ -3716,24 +3748,30 @@ function pdfMon(mon){var s=sum(mon);if(s.R==null&&!s.L.length){toast("ما أك�
  ensureOrg(function(){var OK="#1b8a4b",BAD="#c0392b",TEAL="#0F172A",MUT="#5f6f7c";
   var ok=s.diff==null?null:Math.abs(s.diff)<1;
   var e={h:"🧮 المعادلة",cols:[{h:"البند"},{h:"العدد",w:70,a:"c",n:1},{h:"المبلغ",w:150,a:"l",n:1}],rows:[]};
-  e.rows.push({bg:"#eef6f7",c:[{t:"💰 الإيراد الشهري الكامل",b:1,col:TEAL},"",s.R==null?{t:"ما مسجّل",col:BAD,b:1}:{t:fmn(s.R),b:1,col:TEAL}]});
+  e.rows.push({bg:"#eef6f7",c:[{t:"💰 الإيراد الشهري الكامل",b:1,col:TEAL},"",s.R0==null?{t:"ما مسجّل",col:BAD,b:1}:{t:fmn(s.R0),b:1,col:TEAL}]});
+  if(s.t.rev)e.rows.push({c:[{t:"📅 الإيراد اليومي (المسجّل)",b:1,s:s.byDay?"المعادلة محسوبة منه لأن الإيراد الشهري ما مسجّل":""},String(s.c.rev||0),{t:fmn(s.t.rev),b:1}]});
+  if(s.dd!=null)e.rows.push({bg:Math.abs(s.dd)<1?"#eef8f1":"#fdf1ef",c:[{t:Math.abs(s.dd)<1?"✓ الإيراد اليومي يطابق الإيراد الشهري":"⚠ فرق الإيراد اليومي عن الشهري ("+(s.dd>0?"اليومي أقل":"اليومي أكثر")+")",b:1,col:Math.abs(s.dd)<1?OK:BAD},"",{t:Math.abs(s.dd)<1?"0":fmn(Math.abs(s.dd)),b:1,col:Math.abs(s.dd)<1?OK:BAD}]});
   if(s.t.in)e.rows.push({c:[{t:"+ "+KL.in[0]+" "+KL.in[1]},String(s.c.in||0),{t:"+"+fmn(s.t.in),col:OK,b:1}]});
   ["wd","dep","sal","adv","pay","exp","oth"].forEach(function(k){if(s.t[k])e.rows.push({c:["− "+KL[k][0]+" "+KL[k][1],String(s.c[k]||0),{t:"−"+fmn(s.t[k]),b:1}]})});
   e.rows.push({k:"tot",c:["مجموع الخارج من الإيراد",String(s.L.filter(function(x){return x.out}).length),fmn(s.t.out)]});
   if(s.R!=null)e.rows.push({k:"tot",c:["= الباقي بالإيراد (محسوب)","",{t:fmn(s.rem),col:s.rem<0?BAD:TEAL}]});
   if(s.act!=null){e.rows.push({c:[{t:"💵 الموجود فعليًا بالإيراد",b:1},"",{t:fmn(s.act),b:1}]});e.rows.push({bg:ok?"#eef8f1":"#fdf1ef",c:[{t:ok?"✓ مطابق":"⚠ الفرق ("+(s.diff>0?"زيادة بالموجود":"نقص بالموجود")+")",b:1,col:ok?OK:BAD},"",{t:ok?"0":fmn(Math.abs(s.diff)),b:1,col:ok?OK:BAD}]})}
   var secs=[e];
+  if(s.t.rev){var dv={h:"📅 الإيراد اليومي",cols:[{h:"التاريخ",w:90,n:1},{h:"اليوم",w:90},{h:"ملاحظة"},{h:"المبلغ",w:130,a:"l",n:1}],rows:[]},t0=tdy(),fst=revFirst()||t0;
+   for(var i=1;i<=mLast(mon);i++){var d=mon+"-"+String(i).padStart(2,"0");if(d>t0)break;var v=s.D[d],rn=s.L.filter(function(x){return x.k==="rev"&&x.date===d}).map(function(x){return x.note}).filter(Boolean).join(" · ");
+    if(v)dv.rows.push({c:[dmy(d),wd(d),rn,{t:fmn(v),b:1}]});else if(!isFri(d)&&d>=fst&&d<t0)dv.rows.push({bg:"#fff7ed",c:[dmy(d),wd(d),{t:"⚠ ما مسجّل",col:"#b45309",b:1},{t:"—",col:"#b45309"}]})}
+   dv.rows.push({k:"tot",c:["","",{t:"المجموع ("+Object.keys(s.D).length+" يوم)"},fmn(s.t.rev)]});secs.push(dv)}
   ["wd","dep","sal","adv","pay","exp","oth","in"].forEach(function(k){var L=s.L.filter(function(x){return x.k===k});if(!L.length)return;
    var sec={h:KL[k][0]+" "+KL[k][1],cols:[{h:"التاريخ",w:84,n:1},{h:k==="dep"?"وين انودع":k==="sal"||k==="adv"||k==="in"?"الاسم":"التفاصيل"},{h:"صورة",w:96,a:"c"},{h:"المبلغ",w:120,a:"l",n:1}],rows:[]};
    L.forEach(function(x){sec.rows.push({im:x.imgs,imc:2,cap:(x.nd?"بدون تاريخ":dmy(x.date))+" · "+(x.who||x.note||"—")+" · "+fmn(x.amount),c:[x.nd?{t:"—",col:"#9aa7b1"}:dmy(x.date),{t:x.who||(x.note||"—"),b:1,s:[x.who?x.note:"",x.by?"المُسلِّم: "+x.by:""].filter(Boolean).join(" · ")},(x.imgs||[]).length?{t:"📷",col:"#1d4ed8"}:"",{t:fmn(x.amount),b:1,col:x.out?"":OK}]})});
    sec.rows.push({k:"tot",c:["","المجموع ("+L.length+")","",fmn(s.t[k])]});secs.push(sec)});
   var parts=["wd","dep","sal","adv","pay","exp","oth"].filter(function(k){return s.t[k]}).map(function(k){return KL[k][1]+" "+fmn(s.t[k])});
-  var line=s.R==null?"":parts.join(" + ")+(s.t.in?" − الراجع "+fmn(s.t.in):"")+" + الباقي "+fmn(s.act!=null?s.act:s.rem)+" = "+fmn((s.act!=null?s.act:s.rem)+s.t.out-s.t.in)+(ok===false?"  ≠ الإيراد الشهري "+fmn(s.R):"  = الإيراد الشهري");
-  var cards=[["الإيراد الشهري",s.R==null?"—":fmn(s.R)+" د.ع",TEAL,"#eef6f7"],["مجموع الخارج",fmn(s.t.out)+" د.ع",BAD],["الباقي المحسوب",s.rem==null?"—":fmn(s.rem)+" د.ع"]];
+  var line=s.R==null?"":parts.join(" + ")+(s.t.in?" − الراجع "+fmn(s.t.in):"")+" + الباقي "+fmn(s.act!=null?s.act:s.rem)+" = "+fmn((s.act!=null?s.act:s.rem)+s.t.out-s.t.in)+(ok===false?"  ≠ "+(s.byDay?"الإيراد اليومي ":"الإيراد الشهري ")+fmn(s.R):(s.byDay?"  = الإيراد اليومي":"  = الإيراد الشهري"));
+  var cards=[[s.byDay?"الإيراد اليومي":"الإيراد الشهري",s.R==null?"—":fmn(s.R)+" د.ع",TEAL,"#eef6f7"],["مجموع الخارج",fmn(s.t.out)+" د.ع",BAD],["الباقي المحسوب",s.rem==null?"—":fmn(s.rem)+" د.ع"]];
   cards.push(s.act==null?["الموجود فعليًا","ما مسجّل",MUT]:[ok?"✓ مطابق":"⚠ فرق",ok?"مطابق":fmn(Math.abs(s.diff))+" د.ع",ok?OK:BAD,ok?"#eef8f1":"#fdf1ef"]);
-  pdfReport({title:"مطابقة إيراد شهر "+mName(mon),sub:"السحوبات والإيداعات والرواتب والسلف والتسديدات مقابل الإيراد الشهري",info:[s.L.length+" حركة"+(s.st.note?" · "+s.st.note:"")],cards:cards,secs:secs,
+  pdfReport({title:"إيراد العيادة — مطابقة "+mName(mon),sub:"السحوبات والإيداعات والرواتب والسلف والتسديدات مقابل الإيراد الشهري",info:[s.L.length+" حركة"+(s.st.note?" · "+s.st.note:"")],cards:cards,secs:secs,
    lead:line?(ok===false?"⚠ ":"✓ ")+line:"",leadBg:ok===false?"#fdf1ef":"#eef8f1",leadCol:ok===false?BAD:OK,
-   foot:s.R==null?"⚠ الإيراد الشهري ما مسجّل — سجّله من «🧮 مطابقة نهاية الشهر» حتى تكتمل المعادلة.":"",name:"مطابقة الإيراد - "+mName(mon)})})}
+   foot:s.R0==null?"⚠ الإيراد الشهري ما مسجّل"+(s.byDay?" — المعادلة محسوبة من الإيراد اليومي المسجّل":"")+". سجّله من «🧮 مطابقة نهاية الشهر» حتى يتطابق.":"",name:"إيراد العيادة - "+mName(mon)})})}
 /* 5.5v: بيانات الشيت (الأشهر 7–10) انحذفت بطلب الحسابات — يبدون من الشهر العاشر باليد.
    الحذف يشتغل كل مرة (مو مرة وحدة) حتى لو جهاز بنسخة قديمة رجع ضافها، تنحذف من جديد. */
 function seed(){if(!ACC())return;if(CL.cfg&&!CL.ready)return;var n=0,ch=false;
@@ -4280,7 +4318,7 @@ var R=[
    rows:L.map(function(a){var b=a.d-a.p;return {c:[a.n,N(a.d),N(a.p,{col:OK}),N(b,{col:b>0?BAD:OK,b:1}),D(a.last)]}}).concat(L.length?[{k:"tot",c:["المجموع",N(T.d),N(T.p),N(T.d-T.p),""]}]:[])}],foot:L.length?"":"ماكو ديون باقية على الكادر."}}},
 {id:"fin",g:"fin",i:"📈",n:"الملخص المالي الشهري",d:"الإيراد والمصاريف وقوائم الموردين وكلفة المواد شهر بشهر",opts:["months"],run:function(o){
  var Ms=mBack(+o.months||6),A={},T={R:0,x:0,i:0,p:0,c:0,d:0};Ms.forEach(function(m){A[m]={R:null,x:0,i:0,p:0,c:0,d:0}});
- Ms.forEach(function(m){var v=S.rvs&&S.rvs[m];if(v&&typeof v.R==="number")A[m].R=v.R});
+ Ms.forEach(function(m){var v=S.rvs&&S.rvs[m];if(v&&typeof v.R==="number")A[m].R=v.R;else if(typeof rvDaySum==="function"&&rvDaySum(m))A[m].R=rvDaySum(m)});
  exps(Ms[0]+"-01",mEnd(Ms[Ms.length-1])).forEach(function(e){var a=A[e.date.slice(0,7)];if(a&&e.kind!=="in")a.x+=e.amount||0});
  invs().forEach(function(m){var a=A[(m.date||"").slice(0,7)];if(a)a.i+=m.amount||0;var b=m.paid&&A[(m.pdate||m.date||"").slice(0,7)];if(b)b.p+=m.amount||0});
  if(!noCost())allRecs().forEach(function(x){var a=A[(x.d||"").slice(0,7)];if(!a)return;var c=rc(x);if(c!=null)a.c+=c});
@@ -4289,7 +4327,7 @@ var R=[
  return {title:"الملخص المالي الشهري",sub:"آخر "+Ms.length+" أشهر",cards:[["الإيراد",fmn(T.R)+" د.ع",OK],["مصاريف العيادة",fmn(T.x)+" د.ع",BAD],["تسديد الموردين",fmn(T.p)+" د.ع"],["كلفة المواد",noCost()?"🔒":fmn(T.c)+" د.ع"]],
   secs:[{h:"شهر بشهر",cols:[{h:"الشهر"},{h:"الإيراد",w:110,n:1,m:1},{h:"مصاريف العيادة",w:110,n:1,m:1},{h:"قوائم الموردين",w:110,n:1,m:1},{h:"المسدد للموردين",w:110,n:1,m:1},{h:"كلفة المواد المسحوبة",w:110,n:1,m:1},{h:"ديون الكادر",w:95,n:1,m:1}],
    rows:Ms.map(function(m){var a=A[m];return {c:[mName(m),a.R==null?{t:"—",col:G}:N(a.R,{col:OK,b:1}),N(a.x,{col:a.x?BAD:""}),N(a.i),N(a.p),noCost()?M(null):N(a.c),N(a.d)]}}).concat([{k:"tot",c:["المجموع",N(T.R),N(T.x),N(T.i),N(T.p),noCost()?"":N(T.c),N(T.d)]}])}],
-  foot:["الإيراد من «مطابقة نهاية الشهر» ببرنامج الإيراد الشهري (— = ما مسجل).","المسدد للموردين محسوب بتاريخ التسديد، والقوائم بتاريخ القائمة.",costFoot()].filter(Boolean).join("\n")}}}
+  foot:["الإيراد من «مطابقة نهاية الشهر» ببرنامج إيراد العيادة، وإذا ما مسجّلة فمجموع الإيراد اليومي (— = ما مسجل).","المسدد للموردين محسوب بتاريخ التسديد، والقوائم بتاريخ القائمة.",costFoot()].filter(Boolean).join("\n")}}}
 ];
 function cur(){return R.filter(function(r){return r.id===P.cur})[0]||null}
 
