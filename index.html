@@ -638,6 +638,18 @@ button.flash{animation:flash .5s ease-out}
 #xm .ph-dsc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 #xm .ph-net{background:var(--bg);border-radius:12px;padding:8px 12px;font-weight:700}#xm .ph-net b{color:var(--ok)}
 #xm .ph-hint{font-size:13px;color:var(--mut);margin:-4px 0 0}
+/* 8.8v: بحث بكل المصاريف بتقرير الخزينة */
+#xv .x-srch{display:flex;flex-direction:column;gap:10px;padding:12px;margin:-4px 0 16px;border-radius:14px;background:var(--bg);border:1px solid var(--bd)}
+#xv .x-srch h3{margin:0;font-size:16px}
+#xv .x-sf{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}#xv .x-sf .x-fld{min-width:0;margin:0}
+@media (max-width:640px){#xv .x-sf{grid-template-columns:1fr 1fr}#xv .x-sf #xSQ{grid-column:1/-1}}
+#xv .x-shint{font-size:13px;color:var(--mut)}
+#xv #xSS{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}#xv #xSS[hidden]{display:none}#xv #xSS .x-chip{margin-inline-start:auto}
+#xv #xSL{display:flex;flex-direction:column;max-height:calc((70vh / var(--zm,1)));overflow:auto;border-radius:12px}
+#xv #xSL:empty{display:none}
+#xv .x-sm{font-size:12.5px;color:var(--mut);font-weight:600;padding:0 4px 4px}
+#xv .x-rh{margin:4px 0 10px;font-size:16px}
+#xm .sp-ps .dv-svc{grid-column:1/-1;border-style:dashed}
 #xm .rv-kb .adv{border-style:dashed;color:var(--ac)}
 #xm .rv-prev{background:var(--bg);border-radius:12px;padding:10px 12px;line-height:1.8}#xm .rv-prev .ok{color:var(--ok);font-weight:800}#xm .rv-prev .bad{color:var(--bad);font-weight:800}
 /* زر الوضع الليلي/النهاري بكل الشاشات (3.2v) */
@@ -1247,7 +1259,7 @@ html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation-d
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجيب آخر نسخة من النت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 8.7v Online<small>شنو الجديد بهذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 8.8v Online<small>شنو الجديد بهذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات اللي تختارها — سوّي نسخة احتياطية قبلها</small></button>
 </div></section>
 </div></div></div>
@@ -1261,7 +1273,7 @@ html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation-d
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع حتى تغيّر اسمه أو لونه أو أيقونته، أو تحذفه. وبعدها اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.7v Online · ℹ️ شنو الجديد؟</button>
+<button class="hmv" id="verh" title="شنو الجديد بهذه النسخة؟">8.8v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1313,8 +1325,16 @@ html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation-d
 </div>
 <section class="x-card" id="xRep" hidden aria-labelledby="xhRep">
 <h2 id="xhRep">تقرير الخزينة</h2>
+<div class="x-srch" id="xS" role="search" aria-label="بحث بالمصاريف">
+<h3>🔍 بحث عن مصروف أو مبلغ</h3>
+<div class="x-sf"><input class="x-fld" id="xSQ" type="search" autocomplete="off" placeholder="اكتب شنو المصروف، اسم، أو مبلغ (مثلًا: مولدة · 25000 · 25)" aria-label="كلمة أو مبلغ">
+<select class="x-fld" id="xSW" aria-label="الخزينة"></select><select class="x-fld" id="xSM" aria-label="الشهر"></select></div>
+<div class="x-shint" id="xSH">اكتب كلمة أو مبلغ، أو اختار خزينة أو شهر. المبلغ يطابق الرقم نفسه، و«25» يطابق كمان 25,000. وتگدر تكتب مدى مثل 20000-50000.</div>
+<div class="x-daysum" id="xSS" hidden><span id="xSC"></span><b class="num" id="xST"></b><button id="xSP" class="x-chip">📄 PDF النتائج</button></div>
+<div id="xSL"></div>
+</div>
 <div class="x-rf"><label class="x-rtl">نوع التقرير <select class="x-fld" id="xRType" aria-label="نوع التقرير"></select></label><label>من <input class="x-fld" type="date" id="xFrom" data-ph="من البداية"></label><label>إلى <input class="x-fld" type="date" id="xTo" data-ph="لحد الآن"></label><button id="xAll">كل الخزينة</button><button id="xMon">هذا الشهر</button><button class="pri" id="xExp">تصدير Excel</button><button class="pri" id="xPdf">📄 تصدير PDF</button></div>
-<div class="x-rnote" id="xRNote" hidden></div><div class="x-tot" id="xTot"></div>
+<h3 class="x-rh">📊 تقرير الخزينة الحالية</h3><div class="x-rnote" id="xRNote" hidden></div><div class="x-tot" id="xTot"></div>
 <div class="x-rgrid"><div><h3 style="margin-top:0">حسب نوع المصروف</h3><div class="x-tb" id="xRTypes"></div><h3>حسب المُشتري</h3><div class="x-tw"><table><thead><tr><th>الاسم</th><th class="r">العدد</th><th class="r">المبلغ</th><th class="r">منها مؤقت</th></tr></thead><tbody id="xRBuy"></tbody></table></div></div>
 <div><h3 style="margin-top:0">حسب اليوم</h3><div class="x-tw"><table><thead><tr><th>اليوم</th><th class="r">العدد</th><th class="r">المصروف</th></tr></thead><tbody id="xRDays"></tbody><tfoot id="xRDaysF"></tfoot></table></div></div></div>
 </section>
@@ -1408,7 +1428,7 @@ html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation-d
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="شنو الجديد بهذه النسخة؟">8.7v Online · ℹ️ شنو الجديد؟</button>
+<button id="ver" title="شنو الجديد بهذه النسخة؟">8.8v Online · ℹ️ شنو الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1433,14 +1453,12 @@ html[data-calm] *,html[data-calm] *::before,html[data-calm] *::after{animation-d
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 8.7v Online</div><div class="vd">تاريخ التحديث: 15/12/2026</div>
+<div class="vh">ℹ️ 8.8v Online</div><div class="vd">تاريخ التحديث: 21/12/2026</div>
 <ul class="vl">
-<li><b>🎨 واجهة النظام صارت أغنى:</b> معاينة حية فوق النافذة تتغير ويه كل اختيار، و5 أنماط جاهزة بضغطة وحدة (كلاسيكي العيادة، هادئ للعين، عصري فحمي، لافندر ناعم، شاشة المحاسب).</li>
-<li><b>🌈 3 ثيمات جديدة:</b> فيروزي، لافندر، فحمي وبرتقالي — ويه الوضع الليلي لكل واحد.</li>
-<li><b>🕖 الوضع التلقائي:</b> ليلي/نهاري حسب الجهاز، أو حسب الوقت (ليلي من 7 المساء لـ 6 الصبح).</li>
-<li><b>📐 الترتيب:</b> خلفية (سادة / نقاط / تدرج)، مسافات مضغوطة تبيّن أرقام أكثر، شريط جانبي مصغّر بالأيقونات للحاسبة، ووضع «حركة هادئة».</li>
+<li><b>💆 ديون الكادر — خدمة غير مدفوعة:</b> بنافذة الدين الجديد، تحت «منين انطى الفلوس؟» صار أكو «مو فلوس — خدمة غير مدفوعة»: تكتب شنو الخدمة وقيمتها، وتنسجل دين على الموظف بدون ما تأثر على الخزينة أو الإيراد. («جلسة على الحساب» صار اسمها «خدمة غير مدفوعة».)</li>
+<li><b>🔍 المصاريف — بحث بتقرير الخزينة:</b> ابحث عن مصروف أو اسم أو مبلغ بكل الأشهر والخزائن، أو بخزينة معيّنة، أو بشهر معيّن، ويطلعلك العدد والمجموع، ويه «📄 PDF النتائج».</li>
 </ul>
-<div class="vold"><b>8.6v Online</b>: الإيراد اليومي لكانون الأول من تقرير خدمات الأطباء.<br><b>8.5v Online</b>: «الإيراد الشهري» صار «إيراد العيادة»، ويه الإيراد اليومي والمطابقة.<br><b>8.4v Online</b>: برنامج «إيراد الصيدلية» — الإيراد اليومي وخزنة الصيدلية.<br><b>8.3v Online</b>: شاشة دخول بتبويبين — الموظفين / الإدارة.<br><b>8.2v Online</b>: تأكيد مصاريف اليوم السابق «هل هذا كلشي؟».</div>
+<div class="vold"><b>8.7v Online</b>: واجهة النظام — معاينة حية، أنماط جاهزة، ثيمات جديدة ووضع تلقائي.<br><b>8.6v Online</b>: الإيراد اليومي لكانون الأول من تقرير خدمات الأطباء.<br><b>8.5v Online</b>: «الإيراد الشهري» صار «إيراد العيادة»، ويه الإيراد اليومي والمطابقة.<br><b>8.4v Online</b>: برنامج «إيراد الصيدلية» — الإيراد اليومي وخزنة الصيدلية.<br><b>8.3v Online</b>: شاشة دخول بتبويبين — الموظفين / الإدارة.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="off"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1679,7 +1697,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="8.7";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="8.8";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -3054,6 +3072,37 @@ g("xAT").onchange=function(){XA.t=g("xAT").value;XA.lim=120;drawAll()};g("xAB").
 g("xAP").onclick=function(){XA.p=!XA.p;drawAll()};g("xAI").onclick=function(){XA.i=!XA.i;drawAll()};g("xAW").onclick=function(){XA.w=!XA.w;drawAll()};
 g("xLdate").onchange=function(){if(g("xLdate").value)setDay(g("xLdate").value)};
 g("xPrev").onclick=function(){setDay(shift(X.ldate,-1))};g("xNext").onclick=function(){setDay(shift(X.ldate,1))};g("xToday").onclick=function(){setDay(tdy())};
+/* ---------- 8.8v: بحث بكل المصاريف (كل الخزائن والأشهر، أو خزينة/شهر معيّن) ---------- */
+var XS={q:"",w:"",m:"",lim:80},XSM=["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"];
+function sNorm(t){return String(t||"").toLowerCase().replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c)}).replace(/[ً-ْـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي")}
+function sMon(m){return XSM[+m.slice(5,7)-1]+" "+m.slice(0,4)}
+function sToks(q){return sNorm(q).replace(/[,،]/g,"").split(/\s+/).filter(Boolean).map(function(t){var r=t.match(/^(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)$/);if(r)return {lo:+r[1],hi:+r[2]};if(/^\d+(\.\d+)?$/.test(t))return {n:+t};return {t:t}})}
+function sHit(e,T){var tn=S.ext[e.tid]?S.ext[e.tid].name:"",h=sNorm([e.type,e.note,e.giver,e.buyer,tn,dmy(e.date)].join(" ")),a=e.amount||0;
+ return T.every(function(k){if(k.t!=null)return h.indexOf(k.t)>-1;if(k.lo!=null)return a>=Math.min(k.lo,k.hi)&&a<=Math.max(k.lo,k.hi);return a===k.n||a===k.n*1000||dmy(e.date).replace(/\D/g,"").indexOf(String(k.n))===0})}
+function sRows(){var T=sToks(XS.q);return allE().filter(function(e){if(e.kind==="in"||!S.ext[e.tid])return false;if(XS.w&&e.tid!==XS.w)return false;if(XS.m&&(e.date||"").slice(0,7)!==XS.m)return false;return T.length?sHit(e,T):true})
+ .sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:(b.ts||0)-(a.ts||0)})}
+function drawSrch(){if(!g("xS"))return;var E=allE().filter(function(e){return S.ext[e.tid]}),ms={};E.forEach(function(e){if(e.date)ms[e.date.slice(0,7)]=1});
+ var tw=Object.keys(S.ext||{}).sort(function(a,b){return (S.ext[b].ts||0)-(S.ext[a].ts||0)}),W=g("xSW"),key=tw.map(function(i){return i+":"+S.ext[i].name}).join("|");
+ if(W.dataset.k!==key){W.innerHTML="";W.appendChild(el("option",{value:"",text:"🏦 كل الخزائن"}));tw.forEach(function(i){W.appendChild(el("option",{value:i,text:S.ext[i].name}))});W.dataset.k=key}if(XS.w&&!S.ext[XS.w])XS.w="";W.value=XS.w;
+ var mk=Object.keys(ms).sort().reverse(),M=g("xSM");if(M.dataset.k!==mk.join("|")){M.innerHTML="";M.appendChild(el("option",{value:"",text:"📅 كل الأشهر"}));mk.forEach(function(m){M.appendChild(el("option",{value:m,text:sMon(m)}))});M.dataset.k=mk.join("|")}if(XS.m&&!ms[XS.m])XS.m="";M.value=XS.m;
+ var L=g("xSL");L.innerHTML="";var on=XS.q.trim()||XS.w||XS.m;g("xSH").hidden=!!on;g("xSS").hidden=!on;if(!on)return;
+ var R=sRows(),tot=R.reduce(function(s,e){return s+(e.amount||0)},0);
+ g("xSC").textContent=R.length+(R.length===1?" مصروف":" مصاريف")+(XS.w?" · "+S.ext[XS.w].name:" · كل الخزائن")+(XS.m?" · "+sMon(XS.m):" · كل الأشهر");g("xST").textContent=fmn(tot)+" دينار";g("xSP").hidden=!R.length;
+ if(!R.length){L.appendChild(el("div",{class:"x-empty",text:"ما لگيت مصروف يطابق البحث."}));return}
+ var lastM=null,last=null,mt={};R.forEach(function(e){var m=e.date.slice(0,7);mt[m]=(mt[m]||0)+(e.amount||0)});
+ R.slice(0,XS.lim).forEach(function(e){var m=e.date.slice(0,7);if(!XS.m&&m!==lastM){lastM=m;last=null;L.appendChild(el("div",{class:"x-dh"},[el("span",{text:"📅 "+sMon(m)}),el("b",{class:"num",text:fmn(mt[m])})]))}
+  if(e.date!==last){last=e.date;L.appendChild(el("div",{class:"x-sm",text:wd(e.date)+" "+dmy(e.date)}))}L.appendChild(rowOf(e,!XS.w))});
+ if(R.length>XS.lim)L.appendChild(el("button",{class:"x-more",text:"عرض أكثر ("+(R.length-XS.lim)+" باقي)",on:{click:function(){XS.lim+=200;drawSrch()}}}))}
+var sqT=null;g("xSQ").addEventListener("input",function(){XS.q=g("xSQ").value;clearTimeout(sqT);sqT=setTimeout(function(){XS.lim=80;drawSrch()},180)});
+g("xSW").onchange=function(){XS.w=g("xSW").value;XS.lim=80;drawSrch()};g("xSM").onchange=function(){XS.m=g("xSM").value;XS.lim=80;drawSrch()};
+g("xSP").onclick=function(){var R=sRows();if(!R.length)return;var by={},tot=0;R.forEach(function(e){var m=e.date.slice(0,7);(by[m]=by[m]||[]).push(e);tot+=e.amount||0});
+ var sec={h:"🔍 المصاريف المطابقة",cols:[{h:"التاريخ",w:80,n:1},{h:"الخزينة",w:110},{h:"النوع",w:110},{h:"البيان"},{h:"صورة",w:64,a:"c"},{h:"المبلغ",w:110,a:"l",n:1}],rows:[]};
+ Object.keys(by).sort().reverse().forEach(function(m){var L=by[m].slice().reverse(),st=L.reduce(function(s,e){return s+(e.amount||0)},0);
+  sec.rows.push({k:"grp",c:[{t:"📅 "+sMon(m)+" — "+L.length+" مصروف",b:1},"","","","",{t:fmn(st),b:1}]});
+  L.forEach(function(e){sec.rows.push({im:e.imgs,imc:4,cap:dmy(e.date)+" · "+(e.type||"")+" · "+fmn(e.amount),c:[dmy(e.date),S.ext[e.tid]?S.ext[e.tid].name:"",e.type===NOTYPE?"⏳ مؤقت":(e.type||"أخرى"),{t:e.note||"—",s:[e.buyer?"المُشتري: "+e.buyer:"",e.giver?"انطى: "+e.giver:""].filter(Boolean).join(" · ")},(e.imgs||[]).length?{t:"📷",col:"#1d4ed8"}:"",{t:fmn(e.amount),b:1}]})})});
+ sec.rows.push({k:"tot",c:["","","","المجموع ("+R.length+" مصروف)","",fmn(tot)]});
+ ensureOrg(function(){pdfReport({title:"نتائج البحث بالمصاريف",sub:(XS.q.trim()?"البحث: «"+XS.q.trim()+"» · ":"")+(XS.w?"الخزينة: "+S.ext[XS.w].name:"كل الخزائن")+" · "+(XS.m?sMon(XS.m):"كل الأشهر"),info:[R.length+" مصروف"],
+  cards:[["عدد المصاريف",String(R.length)],["المجموع",fmn(tot)+" د.ع","#c0392b","#fdf1ef"]],secs:[sec],name:"بحث المصاريف"+(XS.q.trim()?" - "+XS.q.trim():"")})})};
 
 /* ---------- التقرير ---------- */
 function inD(e){return (!X.rFrom||e.date>=X.rFrom)&&(!X.rTo||e.date<=X.rTo)}
@@ -3072,7 +3121,7 @@ function rep(){var rows=ents().filter(inR),out=rows.filter(function(e){return e.
  r.bb={};out.forEach(function(e){var k=e.buyer||"—";var o=r.bb[k]=r.bb[k]||{v:0,c:0,p:0};o.v+=e.amount;o.c++;if(e.pending)o.p+=e.amount});
  r.bk=Object.keys(r.bb).sort(function(a,b){return (a==="—")-(b==="—")||r.bb[b].v-r.bb[a].v});
  r.keys=Object.keys(r.by).sort(function(a,b){return r.by[b].v-r.by[a].v});r.days=Object.keys(r.dd).sort().reverse();return r}
-function drawRep(){if(!curT())return;drawRType();var r=rep(),T=g("xTot");T.innerHTML="";
+function drawRep(){if(!curT())return;drawRType();try{drawSrch()}catch(x){}var r=rep(),T=g("xTot");T.innerHTML="";
  var rn=g("xRNote");rn.hidden=!X.rType;if(X.rType)rn.textContent="التقرير لـ «"+rtName(X.rType)+"» بس"+(X.rFrom||X.rTo?"، من "+(X.rFrom?dmy(X.rFrom):"البداية")+" لحد "+(X.rTo?dmy(X.rTo):"الآن"):"، لكل الخزينة");
  (X.rType?[["مجموع «"+rtName(X.rType)+"»",fmn(r.to)],["عدد المصاريف",String(r.out.length)],["نسبته من كل المصروف",Math.round(r.to/(rep0().to||1)*100)+"%"],["الباقي الآن",fmn(sums().rem)]]:[["مجموع المصروف",fmn(r.to)],["عدد المصاريف",String(r.out.length)],["الإيداعات",fmn(r.ti)],["الباقي الآن",fmn(sums().rem)]]).forEach(function(p){T.appendChild(el("div",{},[el("span",{text:p[0]}),el("b",{class:"num",text:p[1]})]))});
  var G=g("xRTypes"),mx=r.keys.length?r.by[r.keys[0]].v:1;G.innerHTML="";
@@ -3515,9 +3564,9 @@ var U=XU,el=U.el,fmn=U.fmn,num=U.num,dmy=U.dmy,wd=U.wd,tdy=U.tdy;
 var P={view:"list",sid:null,q:"",all:false};
 var STF0=["د. صابرين ادريس","د. زبيدة مهند","د. طيبة","د. بيداء","د. نور محمد","د. منار خالد","رهام عبد الحميد","ايهاب سليمان","امنة بسام","منار محمود","ضحى رغيد","درة محسن","مروة نجيب","امنة غانم","تمارة منذر","زينب محمد","مريم محسن","ريام رائد"];
 var DTYPES=["سلفة نقدية","سلفة على الراتب","مشتريات","خدمة / علاج بالعيادة","أخرى"];
-var SRC={tr:"🏦 من الخزينة",rev:"💰 من الإيراد",ses:"💆 جلسة على الحساب",old:"📁 دين قديم (سابق)",xs:"🗄 من خزنة الأموال الإضافية"},DST={tr:"🏦 رجع للخزينة",rev:"💰 رجع للإيراد",xs:"🗄 رجع لخزنة الأموال الإضافية",sal:"✂️ خصم من الراتب",sys:"🖥 انسدد بسستم العيادة"};
+var SRC={tr:"🏦 من الخزينة",rev:"💰 من الإيراد",ses:"💆 خدمة غير مدفوعة",old:"📁 دين قديم (سابق)",xs:"🗄 من خزنة الأموال الإضافية"},DST={tr:"🏦 رجع للخزينة",rev:"💰 رجع للإيراد",xs:"🗄 رجع لخزنة الأموال الإضافية",sal:"✂️ خصم من الراتب",sys:"🖥 انسدد بسستم العيادة"};
 function sk(m){return m.src==="tr"||m.src==="ses"||m.src==="old"||m.src==="xs"?m.src:"rev"}
-function mvT(m){return m.k!=="debt"?"تسديد":m.src==="ses"?"جلسة · "+(m.type||"—")+(m.cnt>1?" ×"+m.cnt:""):"دين · "+(m.type||"—")}
+function mvT(m){return m.k!=="debt"?"تسديد":m.src==="ses"?"خدمة · "+(m.type||"—")+(m.cnt>1?" ×"+m.cnt:""):"دين · "+(m.type||"—")}
 function sesNames(){var seen={},L=[];Object.keys(S.sdb||{}).map(function(i){return S.sdb[i]}).filter(function(m){return m.src==="ses"&&m.type}).sort(function(a,b){return (b.ts||0)-(a.ts||0)}).forEach(function(m){if(!seen[m.type]){seen[m.type]=1;L.push(m.type)}});return L}
 function g(i){return document.getElementById(i)}
 function stf(){return Object.keys(S.stf||{}).map(function(id){return Object.assign({id:id},S.stf[id])})}
@@ -3549,7 +3598,7 @@ function drawList(){var tot=0,deb=0,mon=tdy().slice(0,7),pm=0,trO=0;var L=stf().
  var B=g("dvSum");B.innerHTML="";
  B.appendChild(el("div",{class:"x-tre"},[el("div",{},[el("div",{class:"x-lbl",text:"مجموع ديون الكادر (الباقي)"}),el("div",{class:"x-big num"},[fmn(tot),el("small",{text:"دينار"})])]),
   el("div",{style:"min-width:0"},[el("div",{class:"x-meta"},[el("div",{},[el("span",{class:"x-lbl",text:"عليهم دين"}),el("b",{class:"num",text:String(deb)})]),el("div",{},[el("span",{class:"x-lbl",text:"تسدد هذا الشهر"}),el("b",{class:"num",text:fmn(pm)})]),el("div",{},[el("span",{class:"x-lbl",text:"انطى من الخزينة (الكل)"}),el("b",{class:"num",text:fmn(trO)})])])]),
-  el("div",{class:"x-tact"},[el("button",{class:"pri",text:"+ دين جديد",on:{click:function(){debtForm(null,null)}}}),el("button",{text:"💆 جلسة على الحساب",on:{click:function(){debtForm(null,null,{src:"ses"})}}}),el("button",{text:"💵 تسديد",on:{click:function(){payForm(null,null)}}}),el("button",{text:"+ موظف",on:{click:function(){staffForm(null)}}})])]));
+  el("div",{class:"x-tact"},[el("button",{class:"pri",text:"+ دين جديد",on:{click:function(){debtForm(null,null)}}}),el("button",{text:"💆 خدمة غير مدفوعة",on:{click:function(){debtForm(null,null,{src:"ses"})}}}),el("button",{text:"💵 تسديد",on:{click:function(){payForm(null,null)}}}),el("button",{text:"+ موظف",on:{click:function(){staffForm(null)}}})])]));
  var q=P.q.trim().toLowerCase();
  var rows=L.filter(function(r){if(!P.all&&r.a.bal<=0)return false;if(q&&(r.s.n+" "+(r.s.ph||"")).toLowerCase().indexOf(q)<0)return false;return true})
   .sort(function(a,b){return (b.a.bal>0)-(a.a.bal>0)||b.a.bal-a.a.bal||a.s.n.localeCompare(b.s.n,"ar")});
@@ -3557,7 +3606,7 @@ function drawList(){var tot=0,deb=0,mon=tdy().slice(0,7),pm=0,trO=0;var L=stf().
  var R=g("dvRows");R.innerHTML="";
  if(!rows.length){R.appendChild(el("div",{class:"x-empty",text:P.all?"ما أكو اسم يطابق البحث.":"ما أكو أحد عليه دين هسه. اضغط «👥 الكل» حتى تشوف كل الكادر وتسجل دين."}));return}
  rows.forEach(function(r){var a=r.a;R.appendChild(el("div",{class:"x-it sp-r",role:"button",tabindex:"0",on:{click:function(){openP(r.s.id)},keydown:function(e){if(e.key==="Enter")openP(r.s.id)}}},[
-  el("span",{class:"e",text:"👤"}),el("div",{style:"min-width:0"},[el("div",{class:"t"},[nameTag(r.s.n)]),el("div",{class:"s",text:a.M.length?[a.M.filter(function(m){return m.k==="debt"&&m.src!=="ses"}).length+" دين",a.ns?a.ns+" جلسة":"",a.tp?"تسدد "+fmn(a.tp):"","آخر حركة "+dmy(a.last)].filter(Boolean).join(" · "):"بدون ديون"})]),
+  el("span",{class:"e",text:"👤"}),el("div",{style:"min-width:0"},[el("div",{class:"t"},[nameTag(r.s.n)]),el("div",{class:"s",text:a.M.length?[a.M.filter(function(m){return m.k==="debt"&&m.src!=="ses"}).length+" دين",a.ns?a.ns+" خدمة":"",a.tp?"تسدد "+fmn(a.tp):"","آخر حركة "+dmy(a.last)].filter(Boolean).join(" · "):"بدون ديون"})]),
   el("span",{class:"a num"+(a.bal>0?"":" ok"),text:a.bal>0?fmn(a.bal):a.bal<0?"إله "+fmn(-a.bal):"✓ ما عليه"})]))})}
 function nameTag(n){return typeof nmChip==="function"?nmChip(n,true):el("span",{text:n})}
 /* ---------- صفحة موظف ---------- */
@@ -3566,8 +3615,8 @@ function drawP(){var s=S.stf[P.sid];if(!s){P.view="list";return drawList()}var a
  g("dvName").textContent=s.n;g("dvInfo").textContent=[s.ph?"📞 "+s.ph:"",s.note].filter(Boolean).join(" · ");
  var B=g("dvPSum");B.innerHTML="";
  B.appendChild(el("div",{class:"x-tre"},[el("div",{},[el("div",{class:"x-lbl",text:a.bal>=0?"الباقي عليه":"إله (سدد زيادة)"}),el("div",{class:"x-big num"},[fmn(Math.abs(a.bal)),el("small",{text:"دينار"})])]),
-  el("div",{style:"min-width:0"},[el("div",{class:"x-meta"},[el("div",{},[el("span",{class:"x-lbl",text:"مجموع الديون"}),el("b",{class:"num",text:fmn(a.td)})]),el("div",{},[el("span",{class:"x-lbl",text:"المسدد"}),el("b",{class:"num",text:fmn(a.tp)})]),el("div",{},[el("span",{class:"x-lbl",text:"منين انطى"}),el("b",{class:"num two"},(a.tr||a.rv||a.ss||a.ol||a.xs?[a.tr?["🏦 خزينة",a.tr]:null,a.xs?["🗄 الخزنة الإضافية",a.xs]:null,a.rv?["💰 إيراد",a.rv]:null,a.ss?["💆 جلسات",a.ss]:null,a.ol?["📁 قديم",a.ol]:null]:[["🏦 خزينة",0]]).filter(Boolean).map(function(x){return el("span",{text:x[0]+" "+fmn(x[1])})}))])])]),
-  el("div",{class:"x-tact"},[el("button",{class:"pri",text:"+ دين",on:{click:function(){debtForm(null,P.sid)}}}),el("button",{text:"💆 جلسة",on:{click:function(){debtForm(null,P.sid,{src:"ses"})}}}),el("button",{text:"💵 تسديد",on:{click:function(){payForm(null,P.sid)}}}),el("button",{text:"📄 كشف PDF",on:{click:function(){pdfOne(P.sid)}}}),el("button",{text:"📊 Excel",on:{click:function(){expOne(P.sid)}}})])]));
+  el("div",{style:"min-width:0"},[el("div",{class:"x-meta"},[el("div",{},[el("span",{class:"x-lbl",text:"مجموع الديون"}),el("b",{class:"num",text:fmn(a.td)})]),el("div",{},[el("span",{class:"x-lbl",text:"المسدد"}),el("b",{class:"num",text:fmn(a.tp)})]),el("div",{},[el("span",{class:"x-lbl",text:"منين انطى"}),el("b",{class:"num two"},(a.tr||a.rv||a.ss||a.ol||a.xs?[a.tr?["🏦 خزينة",a.tr]:null,a.xs?["🗄 الخزنة الإضافية",a.xs]:null,a.rv?["💰 إيراد",a.rv]:null,a.ss?["💆 خدمات",a.ss]:null,a.ol?["📁 قديم",a.ol]:null]:[["🏦 خزينة",0]]).filter(Boolean).map(function(x){return el("span",{text:x[0]+" "+fmn(x[1])})}))])])]),
+  el("div",{class:"x-tact"},[el("button",{class:"pri",text:"+ دين",on:{click:function(){debtForm(null,P.sid)}}}),el("button",{text:"💆 خدمة غير مدفوعة",on:{click:function(){debtForm(null,P.sid,{src:"ses"})}}}),el("button",{text:"💵 تسديد",on:{click:function(){payForm(null,P.sid)}}}),el("button",{text:"📄 كشف PDF",on:{click:function(){pdfOne(P.sid)}}}),el("button",{text:"📊 Excel",on:{click:function(){expOne(P.sid)}}})])]));
  var R=g("dvMv");R.innerHTML="";
  if(!a.M.length){R.appendChild(el("div",{class:"x-empty",text:"ما أكو ديون لهذا الموظف. اضغط «+ دين»."}));return}
  var bal=0,run={};a.M.forEach(function(m){bal+=m.k==="debt"?(m.amount||0):-(m.amount||0);run[m.id]=bal});
@@ -3594,9 +3643,12 @@ function debtForm(mid,sid,opt){opt=opt||{};var m0=mid?S.sdb[mid]:null;if((m0&&m0
  f.appendChild(photoBox(imgs,"📷 صوّر وصل السلفة / الدين"));f.appendChild(el("label",{},["مبلغ الدين (دينار)",am]));
  var ow=el("label",{},["نوع آخر",ot]);ow.hidden=ty!=="أخرى";
  f.appendChild(el("div",{class:"sp-pw"},[el("span",{class:"sp-pl",text:"نوع الدين"}),chips(DTYPES.map(function(t){return [t,t]}),ty,function(v){ty=v;ow.hidden=v!=="أخرى";if(v==="أخرى")setTimeout(function(){ot.focus()},30)})]));f.appendChild(ow);
- var sw=el("div",{class:"sp-ps"}),b1=el("button",{type:"button",text:SRC.tr}),b2=el("button",{type:"button",text:SRC.rev}),b4=el("button",{type:"button",text:SRC.xs}),b3=el("button",{type:"button",text:SRC.old});sw.appendChild(b1);sw.appendChild(b2);sw.appendChild(b4);sw.appendChild(b3);
+ var sw=el("div",{class:"sp-ps"}),b1=el("button",{type:"button",text:SRC.tr}),b2=el("button",{type:"button",text:SRC.rev}),b4=el("button",{type:"button",text:SRC.xs}),b3=el("button",{type:"button",text:SRC.old}),b5=el("button",{type:"button",class:"dv-svc",text:"💆 مو فلوس — خدمة غير مدفوعة"});sw.appendChild(b1);sw.appendChild(b2);sw.appendChild(b4);sw.appendChild(b3);sw.appendChild(b5);
  var hint=el("div",{class:"dv-hint"});function ps(){b1.classList.toggle("on",src==="tr");b2.classList.toggle("on",src==="rev");b3.classList.toggle("on",src==="old");b4.classList.toggle("on",src==="xs");hint.textContent=src==="xs"?"سلفة من خزنة الأموال الإضافية وسلف الكادر: ما تأثر على خزينة المصاريف ولا على الإيراد.":src==="tr"?"ينزل تلقائيًا كمصروف «ديون الكادر» بالخزينة الحالية بمصاريف العيادة.":src==="old"?"دين قديم من إيراد أو سلفة سابقة: ينسجل على الموظف بس — ما ينحسب سلفة من إيراد هذا الشهر وما ينزل من الخزينة.":"ينحسب سلفة من إيراد الشهر وما يأثر على الخزينة."}
  b1.onclick=function(){src="tr";ps()};b2.onclick=function(){src="rev";ps()};b3.onclick=function(){src="old";ps()};b4.onclick=function(){src="xs";ps()};ps();
+ /* 8.8v: الدين مو فلوس — خدمة غير مدفوعة: ينقل للنافذة الخاصة ويه المبلغ والتاريخ والملاحظة (وتعديل دين موجود يتحول لخدمة) */
+ b5.onclick=function(){var s2=m?sel.value||m.sid:(sid||sel.value),pre={amount:num(am.value)||0,date:d.value,note:nt.value.trim(),imgs:imgs};U.close();setTimeout(function(){
+  if(m){var o=Object.assign({},m,{src:"ses"});delete o.rmon;link(mid,o);S.sdb[mid]=o;commit();sesForm(mid,o.sid,opt)}else sesForm(null,s2||null,Object.assign({},opt,{pre:pre}))},30)};
  f.appendChild(el("div",{class:"sp-pw"},[el("span",{class:"sp-pl",text:"منين انطى الفلوس؟"}),sw,hint]));
  f.appendChild(el("label",{},["التاريخ",d]));f.appendChild(el("label",{},["ملاحظة",nt]));
  var btns=[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var a=num(am.value);if(!(a>0)){toast("اكتب مبلغ الدين");return false}var s2=m?sel.value||m.sid:(sid||sel.value);if(!s2){toast("اختر الموظف");return false}
@@ -3643,21 +3695,21 @@ function sesForm(mid,sid,opt){opt=opt||{};var m=mid?S.sdb[mid]:null,f=el("div",{
  var sel=stfSel("dvfS",m?m.sid:sid),am=U.amtField("dvfA",m?m.amount:null),d=el("input",{class:"x-fld",id:"dvfD",type:"date"}),nt=el("input",{class:"x-fld",id:"dvfN",autocomplete:"off",placeholder:"مثلًا: اسم المراجع / رقم الفاتورة بالسستم"}),
   ty=el("input",{class:"x-fld",id:"dvfT",autocomplete:"off",placeholder:"مثلًا: ليزر إزالة شعر / هيدرافيشل / بوتوكس",list:"dvSesL"}),cn=el("input",{class:"x-fld num",id:"dvfC",type:"number",inputmode:"numeric",min:"1",step:"1"});
  var dl=el("datalist",{id:"dvSesL"}),NM=sesNames();NM.forEach(function(n){dl.appendChild(el("option",{value:n}))});
- d.value=m?m.date:tdy();nt.value=m&&m.note||"";ty.value=m&&m.type||"";cn.value=m&&m.cnt||1;
+ var pre=opt.pre||{};d.value=m?m.date:(pre.date||tdy());nt.value=m?m.note||"":pre.note||"";ty.value=m&&m.type||"";cn.value=m&&m.cnt||1;if(!m&&pre.amount)am.value=fmn(pre.amount);if(!m&&pre.imgs)imgs=pre.imgs.slice();
  if(!m&&sid)f.appendChild(el("div",{class:"dv-who"},["👤 ",S.stf[sid].n]));else f.appendChild(el("label",{},["الموظف",sel]));
- f.appendChild(el("div",{class:"dv-hint",text:"جلسة سواها الموظف بالعيادة وما دفع كاش. تنسجل دين عليه وما تأثر على الخزينة ولا الإيراد، ولما يدفعها بسستم العيادة سجّلها «💵 تسديد ← انسدد بسستم العيادة»."}));
- f.appendChild(el("label",{},["اسم الجلسة",ty]));f.appendChild(dl);
+ f.appendChild(el("div",{class:"dv-hint",text:"خدمة أو جلسة سواها الموظف بالعيادة وما دفعها — مو فلوس انطيناها. تنسجل دين عليه بقيمة الخدمة، وما تأثر على الخزينة ولا الإيراد. ولما يدفعها بسستم العيادة سجّلها «💵 تسديد ← انسدد بسستم العيادة»."}));
+ f.appendChild(el("label",{},["شنو الخدمة؟ (اسم الجلسة / العلاج)",ty]));f.appendChild(dl);
  if(NM.length)f.appendChild(chips(NM.slice(0,8).map(function(n){return [n,n]}),m&&m.type,function(v){ty.value=v}));
- f.appendChild(el("div",{style:"display:grid;grid-template-columns:1fr 2fr;gap:10px"},[el("label",{},["عدد الجلسات",cn]),el("label",{},["المبلغ الكلي (دينار)",am])]));
+ f.appendChild(el("div",{style:"display:grid;grid-template-columns:1fr 2fr;gap:10px"},[el("label",{},["العدد",cn]),el("label",{},["قيمة الخدمة الكلية (دينار)",am])]));
  f.appendChild(el("label",{},["التاريخ",d]));f.appendChild(el("label",{},["ملاحظة",nt]));
- f.appendChild(photoBox(imgs,"📷 صوّر فاتورة الجلسة (اختياري)"));
- var btns=[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var a=num(am.value);if(!(a>0)){toast("اكتب مبلغ الجلسة");return false}var s2=m?sel.value||m.sid:(sid||sel.value);if(!s2){toast("اختر الموظف");return false}
-  var t2=ty.value.trim();if(!t2){toast("اكتب اسم الجلسة");return false}var c=Math.max(1,Math.round(+cn.value||1)),id=mid||"d"+rid();
+ f.appendChild(photoBox(imgs,"📷 صوّر فاتورة الخدمة (اختياري)"));
+ var btns=[{t:"إلغاء"},{t:"حفظ",cls:"ok",fn:function(){var a=num(am.value);if(!(a>0)){toast("اكتب قيمة الخدمة");return false}var s2=m?sel.value||m.sid:(sid||sel.value);if(!s2){toast("اختر الموظف");return false}
+  var t2=ty.value.trim();if(!t2){toast("اكتب شنو الخدمة");return false}var c=Math.max(1,Math.round(+cn.value||1)),id=mid||"d"+rid();
   var o=Object.assign({},m||{ts:Date.now()},{sid:s2,k:"debt",amount:a,date:d.value||tdy(),type:t2,src:"ses",note:nt.value.trim()});if(c>1)o.cnt=c;else delete o.cnt;if(!o.note)delete o.note;delete o.rmon;
   if(m)U.imgDrop((m.imgs||[]).filter(function(x){return imgs.indexOf(x)<0}));if(imgs.length)o.imgs=imgs.slice();else delete o.imgs;
-  link(id,o);S.sdb[id]=o;commit();U.imgFlush();if(opt.after)opt.after();else if(!m&&P.view!=="p")openP(s2);toast(m?"✔ انحفظت الجلسة":"✔ انسجلت جلسة «"+t2+"» "+fmn(a)+" على "+S.stf[s2].n)}}];
+  link(id,o);S.sdb[id]=o;commit();U.imgFlush();if(opt.after)opt.after();else if(!m&&P.view!=="p")openP(s2);toast(m?"✔ انحفظت الخدمة":"✔ انسجلت خدمة غير مدفوعة «"+t2+"» "+fmn(a)+" على "+S.stf[s2].n)}}];
  if(m)btns.unshift({t:"حذف",cls:"del",fn:function(){setTimeout(function(){delMv(Object.assign({id:mid},m))},0)}});
- U.modal(m?"تعديل الجلسة":"💆 جلسة على الحساب",f,btns);if(!m&&!NM.length)setTimeout(function(){ty.focus()},60)}
+ U.modal(m?"تعديل الخدمة غير المدفوعة":"💆 خدمة غير مدفوعة (مو فلوس)",f,btns);if(!m&&!NM.length)setTimeout(function(){ty.focus()},60)}
 /* ---------- PDF و Excel ---------- */
 /* 7.7v: الكشف مرتب حسب الدين — كل دين وتحته تسديداته (الجزء اللي راح إله) والباقي منه بعد كل تسديد */
 var MCOLS=[{h:"التاريخ",w:78,n:1},{h:"البيان"},{h:"المصدر / الوجهة",w:124},{h:"المبلغ",w:96,a:"l",n:1},{h:"الباقي من الدين",w:104,a:"l",n:1}];
@@ -3680,7 +3732,7 @@ function srcCard(a){var L=[a.tr?"🏦 خزينة "+fmn(a.tr):"",a.rv?"💰 إي�
 function pdfOne(sid){var s=S.stf[sid],a=acct(sid);if(!a.M.length){toast("ما أكو حركات");return}
  ensureOrg(function(){var OK="#1b8a4b",BAD="#c0392b",MUT="#5f6f7c",nd=a.M.filter(function(m){return m.k==="debt"}).length,np=a.M.length-nd;
   pdfReport({title:"كشف دين موظف — "+s.n,sub:"لغاية "+wd(tdy())+" "+dmy(tdy()),info:[nd+" دين · "+np+" تسديد"+(s.ph?" · 📞 "+s.ph:"")],
-   cards:[["مجموع الديون",fmn(a.td)+" د.ع",BAD],["المسدد",fmn(a.tp)+" د.ع",OK,"#eef8f1"],[a.bal>=0?"الباقي عليه":"إله (سدد زيادة)",fmn(Math.abs(a.bal))+" د.ع",a.bal>0?BAD:OK,a.bal>0?"#fdf1ef":"#eef8f1"],srcCard(a),a.ss?["💆 الجلسات",fmn(a.ss)+" د.ع","#7b3f8c","#f8f0fa"]:null].filter(Boolean),
+   cards:[["مجموع الديون",fmn(a.td)+" د.ع",BAD],["المسدد",fmn(a.tp)+" د.ع",OK,"#eef8f1"],[a.bal>=0?"الباقي عليه":"إله (سدد زيادة)",fmn(Math.abs(a.bal))+" د.ع",a.bal>0?BAD:OK,a.bal>0?"#fdf1ef":"#eef8f1"],srcCard(a),a.ss?["💆 خدمات غير مدفوعة",fmn(a.ss)+" د.ع","#7b3f8c","#f8f0fa"]:null].filter(Boolean),
    secs:[sumSec(a,OK,BAD)].concat(debtSecs(a,OK,BAD,MUT)),name:"كشف دين - "+s.n+" - "+tdy()})})}
 function pdfAll(){var L=stf().map(function(s){return {s:s,a:acct(s.id)}}).filter(function(x){return x.a.M.length});if(!L.length){toast("ما أكو ديون مسجلة");return}
  ensureOrg(function(){var OK="#1b8a4b",BAD="#c0392b",T={td:0,tp:0,b:0,tr:0,rv:0,ss:0,ol:0,xs:0},deb=0;L.sort(function(x,y){return y.a.bal-x.a.bal||x.s.n.localeCompare(y.s.n,"ar")});
@@ -3691,14 +3743,14 @@ function pdfAll(){var L=stf().map(function(s){return {s:s,a:acct(s.id)}}).filter
   var s2={h:"📒 الديون وتسديداتها حسب الموظف",cols:MCOLS,rows:[]};
   L.forEach(function(x){s2.rows.push({k:"grp",c:["👤 "+x.s.n,x.a.bal>0?"الباقي: "+fmn(x.a.bal):"✓ ما عليه"]});x.a.M.filter(function(m){return m.k==="debt"}).forEach(function(d){s2.rows=s2.rows.concat(debtRows(x.a,d,OK,BAD,"#5f6f7c"))});(x.a.dst._extra||[]).forEach(function(q){s2.rows.push({bg:"#f3faf5",c:[dmy(q.m.date),{t:"تسديد زيادة",b:1,col:OK},{t:DST[q.m.to]||DST.rev,col:"#5f6f7c"},{t:fmn(q.left),col:OK,b:1},""]})})});
   pdfReport({title:"تقرير ديون الكادر",sub:"لغاية "+wd(tdy())+" "+dmy(tdy()),info:[L.length+" موظف عندهم حركات · "+deb+" عليهم دين"],
-   cards:[["الباقي على الكادر",fmn(T.b)+" د.ع",BAD,"#fdf1ef"],["مجموع الديون",fmn(T.td)+" د.ع"],["المسدد",fmn(T.tp)+" د.ع",OK,"#eef8f1"],T.tr||T.rv||T.ol||T.xs||!T.ss?["منين انطى",["🏦 خزينة "+fmn(T.tr),"💰 إيراد "+fmn(T.rv)].concat(T.xs?["🗄 الخزنة الإضافية "+fmn(T.xs)]:[]).concat(T.ol?["📁 قديم "+fmn(T.ol)]:[])]:null,T.ss?["💆 الجلسات",fmn(T.ss)+" د.ع","#7b3f8c","#f8f0fa"]:null].filter(Boolean),
+   cards:[["الباقي على الكادر",fmn(T.b)+" د.ع",BAD,"#fdf1ef"],["مجموع الديون",fmn(T.td)+" د.ع"],["المسدد",fmn(T.tp)+" د.ع",OK,"#eef8f1"],T.tr||T.rv||T.ol||T.xs||!T.ss?["منين انطى",["🏦 خزينة "+fmn(T.tr),"💰 إيراد "+fmn(T.rv)].concat(T.xs?["🗄 الخزنة الإضافية "+fmn(T.xs)]:[]).concat(T.ol?["📁 قديم "+fmn(T.ol)]:[])]:null,T.ss?["💆 خدمات غير مدفوعة",fmn(T.ss)+" د.ع","#7b3f8c","#f8f0fa"]:null].filter(Boolean),
    secs:[s1,s2],name:"ديون الكادر - "+tdy()})})}
 var XH=["التاريخ","اليوم","الموظف","الحركة","نوع الدين","المصدر / الوجهة","دين","تسديد","الرصيد بعدها","ملاحظة"];
-function xRows(s,a){var r=[],bal=0;a.M.forEach(function(m){var d=m.k==="debt";bal+=d?m.amount:-m.amount;r.push([dmy(m.date),wd(m.date),s.n,d?(m.src==="ses"?"جلسة":"دين"):"تسديد",d?(m.type||"")+(m.cnt>1?" ×"+m.cnt:""):"",d?SRC[sk(m)]:(DST[m.to]||DST.rev),d?m.amount:"",d?"":m.amount,bal,m.note||""])});return r}
+function xRows(s,a){var r=[],bal=0;a.M.forEach(function(m){var d=m.k==="debt";bal+=d?m.amount:-m.amount;r.push([dmy(m.date),wd(m.date),s.n,d?(m.src==="ses"?"خدمة غير مدفوعة":"دين"):"تسديد",d?(m.type||"")+(m.cnt>1?" ×"+m.cnt:""):"",d?SRC[sk(m)]:(DST[m.to]||DST.rev),d?m.amount:"",d?"":m.amount,bal,m.note||""])});return r}
 function expOne(sid){var s=S.stf[sid],a=acct(sid);if(!a.M.length){toast("ما أكو حركات");return}var r=[XH.slice()].concat(xRows(s,a));r.push(["المجموع","","","","","",a.td,a.tp,a.bal,""]);
  pickExport([{name:"كشف دين",rows:r,w:[13,11,22,9,20,18,14,14,16,30],total:true,mc:[6,7,8]}],"staff-debt-"+tdy()+".xlsx")}
 function expAll(){var L=stf().map(function(s){return {s:s,a:acct(s.id)}}).filter(function(x){return x.a.M.length});if(!L.length){toast("ما أكو ديون مسجلة");return}
- var s1=[["الموظف","مجموع الديون","من الخزينة","من الإيراد","جلسات على الحساب","المسدد","الباقي عليه","آخر حركة"]],T=[0,0,0,0,0,0],s2=[XH.slice()];
+ var s1=[["الموظف","مجموع الديون","من الخزينة","من الإيراد","خدمات غير مدفوعة","المسدد","الباقي عليه","آخر حركة"]],T=[0,0,0,0,0,0],s2=[XH.slice()];
  L.sort(function(x,y){return x.s.n.localeCompare(y.s.n,"ar")}).forEach(function(x){var a=x.a;s1.push([x.s.n,a.td,a.tr,a.rv,a.ss,a.tp,a.bal,a.last?dmy(a.last):""]);T[0]+=a.td;T[1]+=a.tr;T[2]+=a.rv;T[3]+=a.ss;T[4]+=a.tp;T[5]+=a.bal;s2=s2.concat(xRows(x.s,a))});
  s1.push(["المجموع",T[0],T[1],T[2],T[3],T[4],T[5],""]);
  pickExport([{name:"ملخص الكادر",rows:s1,w:[24,16,16,16,18,16,16,14],total:true,mc:[1,2,3,4,5,6]},{name:"كل الحركات",rows:s2,w:[13,11,22,9,20,18,14,14,16,30],mc:[6,7,8]}],"staff-debts-"+tdy()+".xlsx")}
