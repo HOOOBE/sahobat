@@ -1304,6 +1304,51 @@ html[data-sb="mini"] .sb-sub{display:none}
 .rp-rep input{width:20px;height:20px;margin-top:2px;flex:none}.rp-rep span{display:flex;flex-direction:column;gap:2px}.rp-rep small{font-weight:400;color:var(--mut)}
 .rp-pv:not(.rp-on) .rp-day.chg{opacity:.55}
 
+
+/* 9.2v: قائمة حركات الإيراد */
+:is(#rv,#dr) .rvl-f{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 4px}
+:is(#rv,#dr) .rvl-c{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--bd);border-radius:99px;background:var(--card);font-size:13.5px;font-weight:700;color:var(--tx)}
+:is(#rv,#dr) .rvl-c .bic svg{width:14px;height:14px;display:block;color:var(--kc,var(--ac))}
+:is(#rv,#dr) .rvl-c small{color:var(--mut);font-weight:700;font-size:12px}
+:is(#rv,#dr) .rvl-c b{font-size:12.5px;font-weight:700;color:var(--mut)}
+:is(#rv,#dr) .rvl-c.on{background:var(--kc,var(--ac));border-color:var(--kc,var(--ac));color:#fff}
+:is(#rv,#dr) .rvl-c.on :is(small,b,.bic svg){color:#fff}
+:is(#rv,#dr) .rvl-dh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:16px 4px 6px;font-size:13.5px;font-weight:800;color:var(--mut)}
+:is(#rv,#dr) .rvl-dh b{color:var(--tx)}
+:is(#rv,#dr) .rvl-day{border:1px solid var(--bd);border-radius:14px;background:var(--card);overflow:hidden}
+:is(#rv,#dr) .rvl-it{display:grid;grid-template-columns:36px minmax(0,1fr) auto auto;align-items:center;gap:12px;padding:10px 12px;border-top:1px solid var(--bd);cursor:pointer;transition:background .15s}
+:is(#rv,#dr) .rvl-it:first-child{border-top:0}
+:is(#rv,#dr) .rvl-it:hover{background:color-mix(in srgb,var(--kc) 6%,var(--card))}
+:is(#rv,#dr) .rvl-it.ro{cursor:default}
+:is(#rv,#dr) .rvl-it:focus-visible{outline:2px solid var(--kc);outline-offset:-2px}
+:is(#rv,#dr) .rvl-ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--kc) 14%,transparent);color:var(--kc)}
+:is(#rv,#dr) .rvl-ic svg{width:17px;height:17px;display:block}
+:is(#rv,#dr) .rvl-m{min-width:0}
+:is(#rv,#dr) .rvl-t{font-size:18px;font-weight:800;line-height:1.4;color:var(--tx);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:is(#rv,#dr) .rvl-s{display:flex;flex-wrap:wrap;align-items:center;gap:3px 10px;margin-top:3px;font-size:13.5px;color:var(--mut)}
+:is(#rv,#dr) .rvl-s .nm{font-size:12px;padding:1px 8px}
+:is(#rv,#dr) .rvl-k{color:var(--kc);font-weight:800}
+:is(#rv,#dr) .rvl-tg{padding:0 7px;border-radius:99px;background:var(--bg);font-weight:700}
+:is(#rv,#dr) .rvl-im{display:inline-flex;align-items:center;gap:3px;min-height:24px;padding:0 6px;border:1px solid var(--bd);border-radius:7px;background:var(--card);color:var(--mut);font-size:12px}
+:is(#rv,#dr) .rvl-im svg{width:13px;height:13px;display:block}
+:is(#rv,#dr) .rvl-a{font-size:19px;font-weight:800;color:var(--bad);white-space:nowrap}
+:is(#rv,#dr) .rvl-it.in .rvl-a{color:var(--ok)}
+:is(#rv,#dr) .rvl-b{display:flex;gap:2px}
+:is(#rv,#dr) .rvl-b button{width:34px;height:34px;min-height:34px;padding:0;border:0;background:transparent;border-radius:9px;color:var(--mut);display:grid;place-items:center}
+:is(#rv,#dr) .rvl-b button svg{width:16px;height:16px;display:block}
+:is(#rv,#dr) .rvl-b button:hover{background:var(--bg);color:var(--tx)}
+:is(#rv,#dr) .rvl-b button.dl:hover{color:var(--bad)}
+@media (max-width:560px){:is(#rv,#dr) .rvl-f{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding:2px 18px 6px;-webkit-overflow-scrolling:touch}:is(#rv,#dr) .rvl-f::-webkit-scrollbar{display:none}:is(#rv,#dr) .rvl-c{flex:none}:is(#rv,#dr) .rvl-it{grid-template-columns:32px minmax(0,1fr) auto;gap:10px;padding:10px}:is(#rv,#dr) .rvl-ic{width:32px;height:32px}:is(#rv,#dr) .rvl-b{display:none}:is(#rv,#dr) .rvl-t{white-space:normal;font-size:15px}:is(#rv,#dr) .rvl-a{font-size:15.5px;align-self:start}}
+
+/* شكل البطاقات (9.2v، اختيار «b») */
+:is(#rv,#dr) [data-lv="b"] .rvl-day{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;border:0;background:none;overflow:visible}
+:is(#rv,#dr) [data-lv="b"] .rvl-it{grid-template-columns:40px minmax(0,1fr) auto;grid-template-areas:"ic m bt" "am am am";align-items:start;gap:8px 12px;padding:14px 16px;border:1px solid var(--bd);border-top:4px solid var(--kc);border-radius:16px;background:var(--card);box-shadow:var(--xsh)}
+:is(#rv,#dr) [data-lv="b"] .rvl-ic{grid-area:ic;width:40px;height:40px}
+:is(#rv,#dr) [data-lv="b"] .rvl-m{grid-area:m}
+:is(#rv,#dr) [data-lv="b"] .rvl-t{white-space:normal;font-size:18px}
+:is(#rv,#dr) [data-lv="b"] .rvl-b{grid-area:bt;margin:-6px -8px 0 0}
+:is(#rv,#dr) [data-lv="b"] .rvl-a{grid-area:am;font-size:24px;padding-top:8px;border-top:1px dashed var(--bd);text-align:end}
+@media (max-width:560px){:is(#rv,#dr) [data-lv="b"] .rvl-day{grid-template-columns:minmax(0,1fr)}:is(#rv,#dr) [data-lv="b"] .rvl-it{grid-template-columns:36px minmax(0,1fr);grid-template-areas:"ic m" "am am"}:is(#rv,#dr) [data-lv="b"] .rvl-a{font-size:21px}}
 </style>
 </head>
 <body>
@@ -1392,7 +1437,7 @@ html[data-sb="mini"] .sb-sub{display:none}
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجلب آخر نسخة من الإنترنت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 9.1v Online<small>ما الجديد في هذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 9.2v Online<small>ما الجديد في هذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات التي تختارها — اعمل نسخة احتياطية قبل ذلك</small></button>
 </div></section>
 </div></div></div>
@@ -1406,7 +1451,7 @@ html[data-sb="mini"] .sb-sub{display:none}
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع لتغيير اسمه أو لونه أو أيقونته، أو لحذفه. ثم اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.1v Online · ℹ️ ما الجديد؟</button>
+<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.2v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1578,7 +1623,7 @@ html[data-sb="mini"] .sb-sub{display:none}
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="ما الجديد في هذه النسخة؟">9.1v Online · ℹ️ ما الجديد؟</button>
+<button id="ver" title="ما الجديد في هذه النسخة؟">9.2v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1603,14 +1648,14 @@ html[data-sb="mini"] .sb-sub{display:none}
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 9.1v Online</div><div class="vd">تاريخ التحديث: 29/12/2026</div>
+<div class="vh">ℹ️ 9.2v Online</div><div class="vd">تاريخ التحديث: 29/12/2026</div>
 <ul class="vl">
-<li><b>🩺 لوحة الطبيبة:</b> تظهر في حساب «د.منار غانم» فقط، ولم تعد ضمن برامج حساب الإدارة.</li>
-<li><b>📊 النظرة العامة:</b> أُزيلت بطاقتا الصيدلية وديون الكادر.</li>
-<li><b>📄 رفع تقرير الأطباء:</b> يملأ الأيام غير المسجّلة ويضيف التوزيع للأيام المسجّلة بنفس المبلغ، والأيام المسجّلة بمبلغ مختلف تبقى كما هي إلا إذا اخترت «استبدل».</li>
-<li><b>🎯 التوزيع:</b> التحويل من طبيبة استشارية لطبيبة جلسات (مثل «صابرين / منار» و«زبيدة / رغد») يُحسب للجلسات، وخدمات قسم الليزر تُحسب لليزر دائمًا. ولكل طبيبة استشارية: الاستشارة والفلر والبوتوكس — باليوم وبملخص الشهر.</li>
+<li><b>🗂 حركات الإيراد بشكل جديد:</b> كل حركة في بطاقة بلون نوعها، بعنوان أكبر وأوضح، والمبلغ بخط كبير أسفلها.</li>
+<li><b>🔎 أزرار تصفية:</b> الكل، الرواتب، التسديدات، المصاريف، الإيداعات… مع عدد الحركات ومجموعها لكل نوع.</li>
+<li><b>📅 مجموع كل يوم:</b> فوق حركات اليوم عددها ومجموعها.</li>
+<li><b>🩺 لوحة الطبيبة:</b> «حركات الإيراد» فيها بنفس الشكل الجديد (للعرض فقط).</li>
 </ul>
-<div class="vold"><b>9.0v Online</b>: لوحة الطبيبة، ورفع تقرير خدمات الأطباء في إيراد العيادة.<br><b>8.9v Online</b>: الحاسبة، خلفيات جديدة، «+500»، لوحة مفاتيح عادية، مسح بحث الصادر، والنصوص بالفصحى.<br><b>8.8v Online</b>: خدمة غير مدفوعة في ديون الكادر، وبحث المصاريف في تقرير الخزينة.<br><b>8.7v Online</b>: واجهة النظام — معاينة حية، أنماط جاهزة، ثيمات جديدة ووضع تلقائي.<br><b>8.6v Online</b>: الإيراد اليومي لكانون الأول من تقرير خدمات الأطباء.</div>
+<div class="vold"><b>9.1v Online</b>: لوحة الطبيبة بحساب د.منار غانم فقط، وتوزيع الإيراد على الطبيبات والأقسام من تقرير الأطباء.<br><b>9.0v Online</b>: لوحة الطبيبة، ورفع تقرير خدمات الأطباء في إيراد العيادة.<br><b>8.9v Online</b>: الحاسبة، خلفيات جديدة، «+500»، لوحة مفاتيح عادية، مسح بحث الصادر، والنصوص بالفصحى.<br><b>8.8v Online</b>: خدمة غير مدفوعة في ديون الكادر، وبحث المصاريف في تقرير الخزينة.<br><b>8.7v Online</b>: واجهة النظام — معاينة حية، أنماط جاهزة، ثيمات جديدة ووضع تلقائي.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="nope"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1849,7 +1894,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="9.1";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="9.2";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -4016,10 +4061,22 @@ function draw(){var mon=P.mon,s=sum(mon);g("rvMon").textContent=mName(mon);g("rv
   C.appendChild(el("div",{class:"rv-eq"},eqParts(s).map(function(p){return el("span",{class:p[2]||""},[el("small",{text:p[0]}),el("b",{class:"num",text:p[1]})])})))}
  drawDays(s,mon);
  /* أرقام حسب النوع */
- var K=g("rvKinds");K.innerHTML="";["wd","dep","sal","adv","pay","exp","oth","in"].forEach(function(k){if(!s.t[k])return;K.appendChild(el("div",{class:"rv-k k-"+k},[el("span",{text:KL[k][0]+" "+KL[k][1]+" ("+s.c[k]+")"}),el("b",{class:"num",text:(k==="in"?"+":"−")+fmn(s.t[k])})]))});
- var R=g("rvRows");R.innerHTML="";var LL=s.L.filter(function(x){return x.k!=="rev"});
- if(!LL.length){R.appendChild(el("div",{class:"x-empty",text:"لا توجد حركات على إيراد "+mName(mon)+" بعد. اضغط «+ حركة»."}));return}
- var last=null;LL.slice().reverse().forEach(function(x){if(x.date!==last){last=x.date;R.appendChild(el("div",{class:"x-dh"},[el("span",{text:wd(x.date)+" "+dmy(x.date)})]))}R.appendChild(rowOf(x))})}
+ listInto(g("rvKinds"),g("rvRows"),s,mon,false,P)}
+/* 9.2v: قائمة الحركات — أزرار تصفية حسب النوع (بالعدد والمجموع)، وكل يوم بطاقة وحدة ويه مجموعه، وكل حركة بسطر واحد */
+var KIC={wd:["cash-coin","#B45309"],dep:["bank","#0369A1"],sal:["people","#7C3AED"],adv:["arrow-down-circle","#DB2777"],pay:["receipt","#0F766E"],exp:["tools","#C2410C"],oth:["pin","#475569"],in:["arrow-counterclockwise","#15803D"]};
+function ico(n){var sp=el("span",{class:"bic"});sp.innerHTML=typeof biSvg==="function"?biSvg(n):"";return sp}
+function knm(x){return x.k==="adv"?"سلفة":x.k==="in"?"أُعيد إلى الإيراد":(KD[x.k]||KD.oth).n}
+function listInto(K,R,s,mon,ro,st){var LL=s.L.filter(function(x){return x.k!=="rev"});if(st.kf&&!s.t[st.kf])st.kf="";
+ K.innerHTML="";K.className="rvl-f";
+ if(LL.length>1){var chip=function(k,lbl,n,amt,sg){var b=el("button",{type:"button",class:"rvl-c"+((st.kf||"")===k?" on":""),style:k?"--kc:"+KIC[k][1]:""},[k?ico(KIC[k][0]):null,el("span",{text:lbl}),el("small",{class:"num",text:String(n)}),el("b",{class:"num",text:sg+fmn(amt)})]);
+   b.addEventListener("click",function(){st.kf=k;listInto(K,R,s,mon,ro,st)});K.appendChild(b)};
+  chip("","الكل",LL.length,s.t.out,"−");["sal","pay","exp","dep","wd","adv","oth","in"].forEach(function(k){if(s.t[k])chip(k,k==="in"?"أُعيد إلى الإيراد":KL[k][1],s.c[k],s.t[k],k==="in"?"+":"−")})}
+ R.innerHTML="";R.dataset.lv="b";var L=st.kf?LL.filter(function(x){return x.k===st.kf}):LL;
+ if(!L.length){R.appendChild(el("div",{class:"x-empty",text:"لا توجد حركات على إيراد "+mName(mon)+(ro?".":" بعد. اضغط «+ حركة».")}));return}
+ var D={},ord=[];L.slice().reverse().forEach(function(x){if(!D[x.date]){D[x.date]=[];ord.push(x.date)}D[x.date].push(x)});
+ ord.forEach(function(d){var t=0;D[d].forEach(function(x){t+=x.out?-(x.amount||0):(x.amount||0)});
+  R.appendChild(el("div",{class:"rvl-dh"},[el("span",{text:wd(d)+" "+dmy(d)}),el("span",{},[D[d].length+" حركة · ",el("b",{class:"num",text:(t<0?"−":"+")+fmn(Math.abs(t))})])]));
+  var box=el("div",{class:"rvl-day"});D[d].forEach(function(x){box.appendChild(rowOf(x,ro))});R.appendChild(box)})}
 function eqParts(s){var p=[[s.byDay?"الإيراد اليومي (المسجّل)":"الإيراد الشهري",fmn(s.R),"r"]];if(s.dd!=null)p.push(["الإيراد اليومي (المسجّل)",fmn(s.t.rev)]);if(s.t.in)p.push(["+ أُعيد إلى الإيراد",fmn(s.t.in)]);
  ["wd","dep","sal","adv","pay","exp","oth"].forEach(function(k){if(s.t[k])p.push(["− "+KL[k][1],fmn(s.t[k])])});p.push(["= الباقي المحسوب",fmn(s.rem),"t"]);if(s.act!=null)p.push(["الموجود فعليًا",fmn(s.act),"a"]);return p}
 /* 8.5v: الإيراد اليومي — مربع لكل يوم، واليوم الناقص برتقالي (من أول يوم انسجل بيه إيراد) */
@@ -4046,13 +4103,16 @@ function revForm(date,id){if(!id){var ex=Object.keys(S.rvm||{}).filter(function(
   S.rvm[id||"r"+rid()]=o;save();U.imgFlush();P.mon=o.mon;render();toast("✔ سُجّل إيراد "+wd(dv)+" "+dmy(dv)+": "+fmn(a))}}];
  if(m)btns.unshift({t:"حذف",cls:"del",fn:function(){setTimeout(function(){del(Object.assign({id:id,src:"rv"},m))},0)}});
  U.modal(m?"تعديل إيراد يوم "+dmy(m.date):"💰 إيراد يوم",f,btns);setTimeout(function(){try{am.focus()}catch(e){}},80)}
-function rowOf(x,ro){var dv=x.src==="dv",kd=KL[x.k]||["📌",""],ni=(x.imgs||[]).length;
+function rowOf(x,ro){var dv=x.src==="dv",ni=(x.imgs||[]).length,ic=KIC[x.k]||KIC.oth,kn=knm(x);
  function edit(){if(dv){if(x.k==="adv")dvForms.debt(x.id,x.sid,{after:render});else dvForms.pay(x.id,x.sid,{after:render})}else mvForm(x.id)}
- var r=el("div",ro?{class:"x-it xr rv-it ro"+(x.out?"":" in")}:{class:"x-it xr rv-it"+(x.out?"":" in"),role:"button",tabindex:"0",on:{click:edit,keydown:function(e){if(e.target===r&&e.key==="Enter")edit()}}},[
-  el("div",{class:"xr-h"},[el("span",{class:"e",text:x.k==="adv"?"🔻":x.k==="in"?"↩️":(KD[x.k]||KD.oth).i}),el("b",{class:"xr-t",text:(x.k==="adv"?"سلفة":x.k==="in"?"أُعيد إلى الإيراد":(KD[x.k]||KD.oth).n)}),x.who?nmChip(x.who):null,dv?el("span",{class:"bdg lk",text:"👥 ديون الكادر"}):null,x.mon&&x.mon!==(x.date||"").slice(0,7)||x.rmon?el("span",{class:"bdg",text:"من إيراد "+mName(mOf(x))}):null,el("span",{class:"xr-sp"}),
-   el("div",{class:"xr-b"},[ni?el("button",{class:"iv",text:"🖼️"+(ni>1?" "+ni:""),on:{click:function(e){e.stopPropagation();U.viewer(x.imgs,0)}}}):null,ro?null:el("button",{text:"✎ تعديل",on:{click:function(e){e.stopPropagation();edit()}}}),dv||ro?null:el("button",{class:"dl",text:"🗑 حذف",on:{click:function(e){e.stopPropagation();del(x)}}})])]),
-  x.note?el("div",{class:"xr-n",text:x.note}):null,
-  el("div",{class:"xr-f"},[el("span",{class:"xr-m",text:[x.by?"مُسلِّم المبلغ: "+x.by:"",x.nd?"بدون تاريخ بالشيت":"",dv&&!ro?"تُعدَّل من «ديون الكادر»":dv?"من ديون الكادر":""].filter(Boolean).join(" · ")}),el("b",{class:"xr-a num",text:(x.out?"−":"+")+fmn(x.amount)})])]);
+ var sub=[el("span",{class:"rvl-k",text:kn})];if(x.note&&x.who)sub.push(nmChip(x.who));if(x.by)sub.push(el("span",{text:"مُسلِّم المبلغ: "+x.by}));
+ if(dv)sub.push(el("span",{class:"rvl-tg",text:"ديون الكادر"}));if(x.mon&&x.mon!==(x.date||"").slice(0,7)||x.rmon)sub.push(el("span",{class:"rvl-tg",text:"من إيراد "+mName(mOf(x))}));if(x.nd)sub.push(el("span",{text:"بدون تاريخ"}));
+ if(ni){var iv=el("button",{type:"button",class:"rvl-im",title:"الصور"},[ico("image"),ni>1?el("span",{text:String(ni)}):null]);iv.addEventListener("click",function(e){e.stopPropagation();U.viewer(x.imgs,0)});sub.push(iv)}
+ var r=el("div",ro?{class:"rvl-it ro"+(x.out?"":" in"),style:"--kc:"+ic[1]}:{class:"rvl-it"+(x.out?"":" in"),style:"--kc:"+ic[1],role:"button",tabindex:"0",title:dv?"تُعدَّل من «ديون الكادر»":"اضغط للتعديل",on:{click:edit,keydown:function(e){if(e.target===r&&e.key==="Enter")edit()}}},[
+  el("span",{class:"rvl-ic"},[ico(ic[0])]),
+  el("div",{class:"rvl-m"},[el("div",{class:"rvl-t",text:x.note||x.who||kn}),el("div",{class:"rvl-s"},sub)]),
+  el("b",{class:"rvl-a num",text:(x.out?"−":"+")+fmn(x.amount)}),
+  ro?null:el("div",{class:"rvl-b"},[(function(){var b=el("button",{type:"button",title:"تعديل","aria-label":"تعديل"},[ico("pencil")]);b.addEventListener("click",function(e){e.stopPropagation();edit()});return b})(),dv?null:(function(){var b=el("button",{type:"button",class:"dl",title:"حذف","aria-label":"حذف"},[ico("trash3")]);b.addEventListener("click",function(e){e.stopPropagation();del(x)});return b})()])]);
  return r}
 /* ---------- النوافذ ---------- */
 function monSel(id,cur){var s=el("select",{class:"x-fld",id:id}),m=tdy().slice(0,7);for(var i=0;i<6;i++){var v=mShift(m,-i);s.appendChild(el("option",{value:v,text:"إيراد "+mName(v)}))}if(cur&&!s.querySelector('option[value="'+cur+'"]'))s.appendChild(el("option",{value:cur,text:"إيراد "+mName(cur)}));s.value=cur||P.mon;return s}
@@ -4159,7 +4219,7 @@ function rpPreview(RS){var bad=[],D={},n=0,sum=0;
 /* ---------- عرض ---------- */
 function render(){if(g("rv").hidden)return;seed();draw()}
 rvRender=render;
-window.rvApi={sum:sum,mName:mName,KL:KL,rowOf:function(x){return rowOf(x,true)},pdf:function(m){pdfMon(m)}};
+window.rvApi={list:function(K,R,mon,st){listInto(K,R,sum(mon),mon,true,st)},sum:sum,mName:mName,KL:KL,rowOf:function(x){return rowOf(x,true)},pdf:function(m){pdfMon(m)}};
 rvOpen=function(){if(!ACC())return;g("home").hidden=true;g("rv").hidden=false;g("rv").scrollTop=0;render()};
 rvBack=function(){return false};
 g("rvHome").onclick=function(){g("rv").hidden=true;U.close();showHome()};
@@ -4786,7 +4846,7 @@ var drOpen,drRender,drGo,drSec,DRSEC=[["o","نظرة عامة","heart-pulse"],["
 var U=XU,el=U.el,fmn=U.fmn,dmy=U.dmy,wd=U.wd,tdy=U.tdy,shift=U.shift;
 var DRC=[["f","الفلرات",/فلر|filler/i],["b","البوتوكس",/بوتوكس|botox/i],["m","الميزو",/ميزو|meso/i]];
 var MONS=["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"];
-var P={t:"o",c:"f",q:"",mon:tdy().slice(0,7),doc:""};
+var P={t:"o",c:"f",q:"",mon:tdy().slice(0,7),doc:""},PR={};
 function g(i){return document.getElementById(i)}
 function mName(m){var p=m.split("-");return MONS[+p[1]-1]+" "+p[0]}
 function mShift(m,n){var p=m.split("-"),d=new Date(+p[0],+p[1]-1+n,1);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")}
@@ -4883,10 +4943,7 @@ function dayInfo(d){var x=revRecs(d.slice(0,7))[d],f=el("div",{class:"dr-day"}),
 /* ---------- حركات الإيراد ---------- */
 function drawR(){var A=window.rvApi;if(!A)return;var mon=P.mon,s=A.sum(mon),t=tdy();g("drMon").textContent=A.mName(mon);g("drNext").disabled=mon>=t.slice(0,7);
  var B=g("drRSum");B.innerHTML="";B.appendChild(hero("مجموع الخارج من إيراد "+A.mName(mon),fmn(s.t.out),[["إيراد الشهر",fmn(s.R==null?s.t.rev:s.R)],["أُعيد إلى الإيراد",fmn(s.t.in||0)],["الباقي بالإيراد",s.rem==null?"—":fmn(s.rem)]]));
- var K=g("drKinds");K.innerHTML="";["wd","dep","sal","adv","pay","exp","oth","in"].forEach(function(k){if(!s.t[k])return;K.appendChild(el("div",{class:"rv-k k-"+k},[el("span",{text:A.KL[k][0]+" "+A.KL[k][1]+" ("+s.c[k]+")"}),el("b",{class:"num",text:(k==="in"?"+":"−")+fmn(s.t[k])})]))});
- var Rw=g("drRows");Rw.innerHTML="";var LL=s.L.filter(function(x){return x.k!=="rev"});
- if(!LL.length){Rw.appendChild(el("div",{class:"x-empty",text:"لا توجد حركات على إيراد "+A.mName(mon)+"."}));return}
- var last=null;LL.slice().reverse().forEach(function(x){if(x.date!==last){last=x.date;Rw.appendChild(el("div",{class:"x-dh"},[el("span",{text:wd(x.date)+" "+dmy(x.date)})]))}Rw.appendChild(A.rowOf(x))})}
+ A.list(g("drKinds"),g("drRows"),mon,PR)}
 /* ---------- الموردين (عرض فقط عبر spApi) ---------- */
 function drawS(){var A=window.spApi,B=g("drSB");B.innerHTML="";g("drSMon").textContent=mName(P.mon);if(!A){B.appendChild(el("div",{class:"x-empty",text:"برنامج الموردين غير متوفر."}));return}
  var t=A.planOf(P.mon),od=A.overdue(),un=0,unN=0,per={};Object.keys(S.smv||{}).forEach(function(k){var m=S.smv[k];if(!m||m.k!=="inv"||!S.sup[m.sid]||m.paid)return;un+=m.amount||0;unN++;var p=per[m.sid]=per[m.sid]||{n:0,a:0,last:""};p.n++;p.a+=m.amount||0;if((m.date||"")>p.last)p.last=m.date||""});
