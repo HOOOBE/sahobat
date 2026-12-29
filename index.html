@@ -1349,6 +1349,40 @@ html[data-sb="mini"] .sb-sub{display:none}
 :is(#rv,#dr) [data-lv="b"] .rvl-b{grid-area:bt;margin:-6px -8px 0 0}
 :is(#rv,#dr) [data-lv="b"] .rvl-a{grid-area:am;font-size:24px;padding-top:8px;border-top:1px dashed var(--bd);text-align:end}
 @media (max-width:560px){:is(#rv,#dr) [data-lv="b"] .rvl-day{grid-template-columns:minmax(0,1fr)}:is(#rv,#dr) [data-lv="b"] .rvl-it{grid-template-columns:36px minmax(0,1fr);grid-template-areas:"ic m" "am am"}:is(#rv,#dr) [data-lv="b"] .rvl-a{font-size:21px}}
+/* 9.4v: خلفيات جديدة */
+html[data-bgp="diag"] :is(body,#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr),html[data-bgp="diag"] #xm .lv-main,#xm .bgsw[data-p="diag"]{background-image:repeating-linear-gradient(45deg,color-mix(in srgb,var(--tx) 8%,transparent) 0 1px,transparent 1px 14px);background-size:auto}
+html[data-bgp="diamond"] :is(body,#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr),html[data-bgp="diamond"] #xm .lv-main,#xm .bgsw[data-p="diamond"]{background-image:repeating-linear-gradient(45deg,color-mix(in srgb,var(--tx) 8%,transparent) 0 1px,transparent 1px 22px),repeating-linear-gradient(-45deg,color-mix(in srgb,var(--tx) 8%,transparent) 0 1px,transparent 1px 22px);background-size:auto}
+html[data-bgp="bubbles"] :is(body,#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr),html[data-bgp="bubbles"] #xm .lv-main,#xm .bgsw[data-p="bubbles"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='none' stroke='%2364748b' stroke-opacity='.16'%3E%3Ccircle cx='20' cy='22' r='11'/%3E%3Ccircle cx='66' cy='58' r='17'/%3E%3Ccircle cx='70' cy='14' r='5'/%3E%3Ccircle cx='24' cy='72' r='6'/%3E%3C/g%3E%3C/svg%3E");background-size:90px 90px}
+html[data-bgp="drops"] :is(body,#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr),html[data-bgp="drops"] #xm .lv-main,#xm .bgsw[data-p="drops"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70'%3E%3Cg fill='%2364748b' fill-opacity='.13'%3E%3Cpath d='M18 8c0 0-7 9-7 14a7 7 0 0 0 14 0c0-5-7-14-7-14z'/%3E%3Cpath d='M52 40c0 0-5 6.5-5 10a5 5 0 0 0 10 0c0-3.5-5-10-5-10z'/%3E%3C/g%3E%3C/svg%3E");background-size:70px 70px}
+html[data-bgp="spark"] :is(body,#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr),html[data-bgp="spark"] #xm .lv-main,#xm .bgsw[data-p="spark"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='%2364748b' fill-opacity='.17'%3E%3Cpath d='M20 10l2.2 7.8L30 20l-7.8 2.2L20 30l-2.2-7.8L10 20l7.8-2.2z'/%3E%3Cpath d='M60 50l1.4 4.6L66 56l-4.6 1.4L60 62l-1.4-4.6L54 56l4.6-1.4z'/%3E%3Ccircle cx='62' cy='18' r='1.6'/%3E%3Ccircle cx='18' cy='62' r='1.2'/%3E%3C/g%3E%3C/svg%3E");background-size:80px 80px}
+/* 9.4v: طبقة الشعار (::before ثابتة خلف المحتوى فوق الخلفية) */
+html[data-lg] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before{content:"";position:fixed;inset:inherit;z-index:-1;pointer-events:none;background-repeat:repeat}
+html[data-lg] #xm .lv-main{position:relative;isolation:isolate}html[data-lg] #xm .lv-main::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit}
+#xm .lgsw{display:block;height:46px;border-radius:8px;border:1px solid var(--bd);background-color:var(--bg);background-repeat:repeat}
+html[data-lg="cs"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-lg="cs"] #xm .lv-main::before{background-image:url("bg/c-s-l.webp");background-size:340px 240px;background-repeat:repeat;background-position:0 0}
+html #xm .lgsw[data-l="cs"]{background-image:url("bg/c-s-l.webp");background-size:170px 120px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"][data-lg="cs"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-theme="dark"][data-lg="cs"] #xm .lv-main::before{background-image:url("bg/c-s-d.webp");background-size:340px 240px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"] #xm .lgsw[data-l="cs"]{background-image:url("bg/c-s-d.webp");background-size:170px 120px;background-repeat:repeat;background-position:0 0}
+html[data-lg="ct"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-lg="ct"] #xm .lv-main::before{background-image:url("bg/c-t-l.webp");background-size:300px 210px;background-repeat:repeat;background-position:0 0}
+html #xm .lgsw[data-l="ct"]{background-image:url("bg/c-t-l.webp");background-size:150px 105px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"][data-lg="ct"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-theme="dark"][data-lg="ct"] #xm .lv-main::before{background-image:url("bg/c-t-d.webp");background-size:300px 210px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"] #xm .lgsw[data-l="ct"]{background-image:url("bg/c-t-d.webp");background-size:150px 105px;background-repeat:repeat;background-position:0 0}
+html[data-lg="cb"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-lg="cb"] #xm .lv-main::before{background-image:url("bg/c-b-l.webp");background-size:min(70%,680px) auto;background-repeat:no-repeat;background-position:center 55%}
+html #xm .lgsw[data-l="cb"]{background-image:url("bg/c-b-l.webp");background-size:82% auto;background-repeat:no-repeat;background-position:center 50%}
+html[data-theme="dark"][data-lg="cb"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-theme="dark"][data-lg="cb"] #xm .lv-main::before{background-image:url("bg/c-b-d.webp");background-size:min(70%,680px) auto;background-repeat:no-repeat;background-position:center 55%}
+html[data-theme="dark"] #xm .lgsw[data-l="cb"]{background-image:url("bg/c-b-d.webp");background-size:82% auto;background-repeat:no-repeat;background-position:center 50%}
+html[data-lg="as"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-lg="as"] #xm .lv-main::before{background-image:url("bg/a-s-l.webp");background-size:180px 180px;background-repeat:repeat;background-position:0 0}
+html #xm .lgsw[data-l="as"]{background-image:url("bg/a-s-l.webp");background-size:90px 90px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"][data-lg="as"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-theme="dark"][data-lg="as"] #xm .lv-main::before{background-image:url("bg/a-s-d.webp");background-size:180px 180px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"] #xm .lgsw[data-l="as"]{background-image:url("bg/a-s-d.webp");background-size:90px 90px;background-repeat:repeat;background-position:0 0}
+html[data-lg="at"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-lg="at"] #xm .lv-main::before{background-image:url("bg/a-t-l.webp");background-size:220px 200px;background-repeat:repeat;background-position:0 0}
+html #xm .lgsw[data-l="at"]{background-image:url("bg/a-t-l.webp");background-size:110px 100px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"][data-lg="at"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-theme="dark"][data-lg="at"] #xm .lv-main::before{background-image:url("bg/a-t-d.webp");background-size:220px 200px;background-repeat:repeat;background-position:0 0}
+html[data-theme="dark"] #xm .lgsw[data-l="at"]{background-image:url("bg/a-t-d.webp");background-size:110px 100px;background-repeat:repeat;background-position:0 0}
+html[data-lg="ab"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-lg="ab"] #xm .lv-main::before{background-image:url("bg/a-b-l.webp");background-size:min(34%,300px) auto;background-repeat:no-repeat;background-position:center 55%}
+html #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-l.webp");background-size:40% auto;background-repeat:no-repeat;background-position:center 50%}
+html[data-theme="dark"][data-lg="ab"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-theme="dark"][data-lg="ab"] #xm .lv-main::before{background-image:url("bg/a-b-d.webp");background-size:min(34%,300px) auto;background-repeat:no-repeat;background-position:center 55%}
+html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.webp");background-size:40% auto;background-repeat:no-repeat;background-position:center 50%}
 </style>
 </head>
 <body>
@@ -1437,7 +1471,7 @@ html[data-sb="mini"] .sb-sub{display:none}
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجلب آخر نسخة من الإنترنت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 9.3v Online<small>ما الجديد في هذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 9.4v Online<small>ما الجديد في هذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات التي تختارها — اعمل نسخة احتياطية قبل ذلك</small></button>
 </div></section>
 </div></div></div>
@@ -1451,7 +1485,7 @@ html[data-sb="mini"] .sb-sub{display:none}
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع لتغيير اسمه أو لونه أو أيقونته، أو لحذفه. ثم اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.3v Online · ℹ️ ما الجديد؟</button>
+<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.4v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1623,7 +1657,7 @@ html[data-sb="mini"] .sb-sub{display:none}
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="ما الجديد في هذه النسخة؟">9.3v Online · ℹ️ ما الجديد؟</button>
+<button id="ver" title="ما الجديد في هذه النسخة؟">9.4v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1648,11 +1682,12 @@ html[data-sb="mini"] .sb-sub{display:none}
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 9.3v Online</div><div class="vd">تاريخ التحديث: 29/12/2026</div>
+<div class="vh">ℹ️ 9.4v Online</div><div class="vd">تاريخ التحديث: 30/12/2026</div>
 <ul class="vl">
-<li><b>💳 Master Card:</b> نوع جديد للحركات على إيراد العيادة، يظهر بلونه في القائمة وفي أزرار التصفية، ويُحسب ضمن الخارج في المعادلة وتقرير المطابقة.</li>
+<li><b>🎨 خلفيات جديدة:</b> خطوط مائلة، معيّن، دوائر، قطرات، لمعات — من «واجهة النظام».</li>
+<li><b>✨ الشعار على الخلفية:</b> شعار العيادة أو شعار البرنامج فوق أي خلفية — موزّع أو مائل أو كبير، ويصبح فاتحًا في الوضع الليلي.</li>
 </ul>
-<div class="vold"><b>9.2v Online</b>: حركات الإيراد بشكل بطاقات مع أزرار تصفية ومجموع كل يوم.<br><b>9.1v Online</b>: لوحة الطبيبة بحساب د.منار غانم فقط، وتوزيع الإيراد على الطبيبات والأقسام من تقرير الأطباء.<br><b>9.0v Online</b>: لوحة الطبيبة، ورفع تقرير خدمات الأطباء في إيراد العيادة.<br><b>8.9v Online</b>: الحاسبة، خلفيات جديدة، «+500»، لوحة مفاتيح عادية، مسح بحث الصادر، والنصوص بالفصحى.<br><b>8.8v Online</b>: خدمة غير مدفوعة في ديون الكادر، وبحث المصاريف في تقرير الخزينة.</div>
+<div class="vold"><b>9.3v Online</b>: نوع حركة Master Card في إيراد العيادة.<br><b>9.2v Online</b>: حركات الإيراد بشكل بطاقات مع أزرار تصفية ومجموع كل يوم.<br><b>9.1v Online</b>: لوحة الطبيبة بحساب د.منار غانم فقط، وتوزيع الإيراد على الطبيبات والأقسام من تقرير الأطباء.<br><b>9.0v Online</b>: لوحة الطبيبة، ورفع تقرير خدمات الأطباء في إيراد العيادة.<br><b>8.9v Online</b>: الحاسبة، خلفيات جديدة، «+500»، لوحة مفاتيح عادية، مسح بحث الصادر، والنصوص بالفصحى.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="nope"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1891,7 +1926,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="9.3";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="9.4";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -2042,14 +2077,14 @@ function isDark(){var t=document.documentElement.getAttribute("data-theme");retu
 function setTheme(t,keep){if(keep&&window.UI&&UI.st.mode)UI.set("mode","");document.documentElement.setAttribute("data-theme",t);document.querySelectorAll(".thb").forEach(function(b){b.textContent=t==="dark"?"☀️":"🌙"});if(keep)try{localStorage.setItem("wd_theme",t)}catch(e){}}
 (function(){var t=null;try{t=localStorage.getItem("wd_theme")}catch(e){}setTheme(t||(isDark()?"dark":"light"),false)})();
 /* ===== 7.2v: واجهة النظام (wd_ui = {skin,acc,font,zoom}، خاصة بالجهاز) ===== */
-var UI=(function(){var D=document.documentElement,st={skin:"",acc:"",font:"",zoom:1,mode:"",dense:0,sb:"",bgp:"",calm:0};
+var UI=(function(){var D=document.documentElement,st={skin:"",acc:"",font:"",zoom:1,mode:"",dense:0,sb:"",bgp:"",calm:0,lg:""};
  try{var o=JSON.parse(localStorage.getItem("wd_ui")||"{}");if(o&&typeof o==="object")for(var k in st)if(o[k]!=null)st[k]=o[k]}catch(e){}
  function zMax(){return Math.max(1,Math.min(1.5,Math.floor((window.innerWidth||360)/320*10)/10))}
  function zClamp(z){z=Math.round((+z||1)*10)/10;return Math.max(.8,Math.min(zMax(),z))}
  function apply(){if(st.skin)D.setAttribute("data-skin",st.skin);else D.removeAttribute("data-skin");
   if(st.font)D.setAttribute("data-font",st.font);else D.removeAttribute("data-font");
   if(st.acc)D.style.setProperty("--lime",st.acc);else D.style.removeProperty("--lime");
-  /* 8.7v */D.toggleAttribute("data-dense",!!st.dense);D.toggleAttribute("data-calm",!!st.calm);if(st.sb)D.setAttribute("data-sb",st.sb);else D.removeAttribute("data-sb");if(st.bgp)D.setAttribute("data-bgp",st.bgp);else D.removeAttribute("data-bgp");autoT();
+  /* 8.7v */D.toggleAttribute("data-dense",!!st.dense);D.toggleAttribute("data-calm",!!st.calm);if(st.sb)D.setAttribute("data-sb",st.sb);else D.removeAttribute("data-sb");if(st.bgp)D.setAttribute("data-bgp",st.bgp);else D.removeAttribute("data-bgp");if(st.lg)D.setAttribute("data-lg",st.lg);else D.removeAttribute("data-lg");autoT();
   var z=zClamp(st.zoom);D.toggleAttribute("data-nar",(window.innerWidth||400)/z<=380);D.style.zoom=z===1?"":String(z);if(z===1)D.style.removeProperty("--zm");else D.style.setProperty("--zm",String(z))}
  /* 8.7v: الوضع التلقائي — "sys" حسب الجهاز، "time" ليلي من 7 المساء لـ 6 الصبح */
  function autoDark(){if(st.mode==="sys")return window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches;var h=new Date().getHours();return h>=19||h<6}
@@ -2059,7 +2094,7 @@ var UI=(function(){var D=document.documentElement,st={skin:"",acc:"",font:"",zoo
  function many(o){for(var k in o)if(k in st)st[k]=k==="zoom"?zClamp(o[k]):o[k];save();apply()}
  setInterval(autoT,60e3);try{window.matchMedia("(prefers-color-scheme:dark)").addEventListener("change",autoT)}catch(e){}
  apply();window.addEventListener("resize",function(){if(zClamp(st.zoom)!==(+D.style.zoom||1))apply()});
- return {st:st,set:set,many:many,apply:apply,zMax:zMax,autoDark:autoDark,zoom:function(){return zClamp(st.zoom)},reset:function(){st.skin=st.acc=st.font=st.mode=st.sb=st.bgp="";st.dense=st.calm=0;st.zoom=1;try{localStorage.removeItem("wd_ui")}catch(e){}apply()}}})();
+ return {st:st,set:set,many:many,apply:apply,zMax:zMax,autoDark:autoDark,zoom:function(){return zClamp(st.zoom)},reset:function(){st.skin=st.acc=st.font=st.mode=st.sb=st.bgp=st.lg="";st.dense=st.calm=0;st.zoom=1;try{localStorage.removeItem("wd_ui")}catch(e){}apply()}}})();
 /* الـ PDF ينبني بحجم 100% دائمًا (html2canvas يتأثر بالتكبير) وبعدها يرجع الحجم */
 function uiNoZoom(run){var D=document.documentElement,z=D.style.zoom,m=D.style.getPropertyValue("--zm");D.style.zoom="";D.style.removeProperty("--zm");
  function back(){D.style.zoom=z;if(m)D.style.setProperty("--zm",m)}var r;try{r=run()}catch(e){back();throw e}
@@ -2883,7 +2918,9 @@ function lockChk(){var m=lockMin();if(!m||!S.role||!ACC()||$("login")&&!$("login
 setInterval(lockChk,15e3);document.addEventListener("visibilitychange",function(){if(!document.hidden)lockChk()});window.addEventListener("pageshow",lockChk);window.addEventListener("focus",lockChk);
 var UISK=[["","الأساسي","#F5F5F5","#0F172A","#D4FF3C"],["manar","منار الذهبي","#F6F4EF","#1C1917","#E0BD6A"],["rose","وردي هادئ","#FAF4F5","#4A2437","#F7B5C8"],["sage","أخضر طبي","#F2F6F4","#0F3D35","#8FE3C0"],["ocean","أزرق ملكي","#F2F5FA","#14284B","#9CCBFF"],["teal","فيروزي","#F0F7F8","#0B4A52","#5EEAD4"],["lavender","لافندر","#F6F4FB","#2E2150","#C9B8FF"],["graphite","فحمي وبرتقالي","#F3F3F2","#27272A","#FB923C"]];
 /* 8.9v: الخلفيات */
-var UIBG=[["","سادة","بدون زخرفة"],["grid","ورق حسابات","شبكة مربعات خفيفة مثل دفتر المحاسب"],["lines","خطوط دفتر","سطور وهامش أحمر"],["dots","نقاط","نقاط صغيرة"],["plus","علامات طبية","علامة + خفيفة تناسب العيادة"],["geo","زخرفة هندسية","نجمة ثمانية هادئة"],["waves","أمواج","خطوط متموجة ناعمة"],["grad","تدرج ناعم","بلون الثيم"],["mesh","ألوان ناعمة","تدرج بثلاث ألوان هادئة"]];
+var UIBG=[["","سادة","بدون زخرفة"],["grid","ورق حسابات","شبكة مربعات خفيفة مثل دفتر المحاسب"],["lines","خطوط دفتر","سطور وهامش أحمر"],["dots","نقاط","نقاط صغيرة"],["plus","علامات طبية","علامة + خفيفة تناسب العيادة"],["geo","زخرفة هندسية","نجمة ثمانية هادئة"],["waves","أمواج","خطوط متموجة ناعمة"],["grad","تدرج ناعم","بلون الثيم"],["mesh","ألوان ناعمة","تدرج بثلاث ألوان هادئة"],["diag","خطوط مائلة","خطوط رفيعة مائلة"],["diamond","معيّن","شبكة معيّنات خفيفة"],["bubbles","دوائر","دوائر بأحجام مختلفة"],["drops","قطرات","قطرات صغيرة تناسب العناية بالبشرة"],["spark","لمعات","نجوم صغيرة لامعة"]];
+/* 9.4v: شعار فوق أي خلفية — UI.st.lg: c=العيادة / a=البرنامج + s=موزّع / t=مائل / b=كبير */
+var UILG=[["","بدون"],["cs","العيادة · موزّع"],["ct","العيادة · مائل"],["cb","العيادة · كبير"],["as","البرنامج · موزّع"],["at","البرنامج · مائل"],["ab","البرنامج · كبير"]];
 /* 8.7v: أنماط جاهزة */
 var UIPR=[["كلاسيكي العيادة","ذهبي مع خط رسمي للأرقام",{skin:"manar",font:"plex",acc:"",bgp:"",dense:0,sb:""}],["هادئ للعين","أخضر طبي، خط ناعم، تدرج خفيف",{skin:"sage",font:"tajawal",acc:"",bgp:"grad",dense:0,sb:""}],["عصري فحمي","رمادي وبرتقالي مع نقاط",{skin:"graphite",font:"",acc:"",bgp:"dots",dense:0,sb:""}],["لافندر ناعم","بنفسجي هادئ وخط بسيط",{skin:"lavender",font:"almarai",acc:"",bgp:"grad",dense:0,sb:""}],["شاشة المحاسب","مضغوط وشريط مصغّر — أرقام أكثر في الشاشة",{skin:"ocean",font:"plex",acc:"",bgp:"",dense:1,sb:"mini"}]];
 var UIAC=[["","تلقائي"],["#D4FF3C","ليموني"],["#E0BD6A","ذهبي"],["#F7B5C8","وردي"],["#8FE3C0","نعناعي"],["#9CCBFF","سماوي"],["#FFC27A","مشمشي"],["#C9B8FF","بنفسجي"]];
@@ -2910,6 +2947,7 @@ function uiOpen(){var el=XU.el,f=el("div",{class:"ui-f"});
   var sk=el("div",{class:"ui-sk"});UISK.forEach(function(s){sk.appendChild(el("button",{type:"button",class:UI.st.skin===s[0]?"on":"",on:{click:function(){UI.set("skin",s[0]);draw()}}},[el("span",{class:"ui-pv",style:"--b:"+s[2]+";--h:"+s[3]+";--a:"+s[4]}),el("span",{text:s[1]})]))});sec("الثيم",sk);
   var ac=el("div",{class:"ui-ac"});UIAC.forEach(function(a){var b=el("button",{type:"button",class:UI.st.acc===a[0]?"on":"",title:a[1],"aria-label":a[1],text:a[0]?"":"A",on:{click:function(){UI.set("acc",a[0]);draw()}}});b.style.setProperty("--c",a[0]||"var(--card)");ac.appendChild(b)});sec("لون التمييز (الأزرار المهمة والعلامات) — A = لون الثيم نفسه",ac);
   var bgs=el("div",{class:"ui-bgs"});UIBG.forEach(function(x){var b=el("button",{type:"button",class:(UI.st.bgp||"")===x[0]?"on":"",title:x[2],on:{click:function(){UI.set("bgp",x[0]);draw()}}},[el("span",{class:"bgsw"}),document.createTextNode(x[1])]);b.firstChild.dataset.p=x[0];bgs.appendChild(b)});sec("الخلفية",bgs);
+  var lgs=el("div",{class:"ui-bgs ui-lgs"});UILG.forEach(function(x){var b=el("button",{type:"button",class:(UI.st.lg||"")===x[0]?"on":"",on:{click:function(){UI.set("lg",x[0]);draw()}}},[el("span",{class:"lgsw"}),document.createTextNode(x[1])]);b.firstChild.dataset.l=x[0];lgs.appendChild(b)});sec("الشعار على الخلفية",lgs);
   grp("🔤 الخط والحجم");
   var ft=el("div",{class:"ui-ft"});UIFT.forEach(function(x){var b=el("button",{type:"button",class:UI.st.font===x[0]?"on":"",on:{click:function(){UI.set("font",x[0]);draw()}}},[el("b",{text:"مصاريف العيادة 1,250,000"}),el("small",{text:x[1]+" — "+x[2]})]);b.firstChild.style.fontFamily='"'+x[1]+'","Cairo",sans-serif';ft.appendChild(b)});sec("الخط",ft);
   var z=UI.zoom(),zm=el("div",{class:"ui-zm"},[el("button",{type:"button",text:"−","aria-label":"تصغير",on:{click:function(){UI.set("zoom",UI.zoom()-.1);draw();zmSync()}}}),el("b",{text:Math.round(z*100)+"%"}),el("button",{type:"button",text:"+","aria-label":"تكبير",on:{click:function(){UI.set("zoom",UI.zoom()+.1);draw();zmSync()}}})]);
