@@ -1383,6 +1383,9 @@ html[data-lg="ab"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[d
 html #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-l.webp");background-size:40% auto;background-repeat:no-repeat;background-position:center 50%}
 html[data-theme="dark"][data-lg="ab"] :is(#home,#xv,#sv,#dv,#rv,#rp,#jd,#ph,#cl,#dr)::before,html[data-theme="dark"][data-lg="ab"] #xm .lv-main::before{background-image:url("bg/a-b-d.webp");background-size:min(34%,300px) auto;background-repeat:no-repeat;background-position:center 55%}
 html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.webp");background-size:40% auto;background-repeat:no-repeat;background-position:center 50%}
+/* 9.5v: زر التحديث بدل إعادة التحميل المفاجئة */
+#updb{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:9990;border:0;border-radius:999px;padding:10px 18px;font:600 14px var(--ff,inherit);background:var(--ac,#0F172A);color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer;display:flex;align-items:center;gap:8px;white-space:nowrap;max-width:calc(100vw - 24px)}
+#updb[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -1443,6 +1446,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 </div></div>
 </div>
 <div class="toast" id="toast"></div>
+<button id="updb" hidden onclick="window.__rl=true;location.reload()">🔄 نسخة جديدة جاهزة — اضغط للتحديث</button>
 <div class="md" id="hs" hidden><div class="mb hb"><div class="hnav"><button id="hprev" class="mini" title="الشهر السابق">▶</button><b id="hmon"></b><button id="hnext" class="mini" title="الشهر التالي">◀</button></div><div id="hcal"></div><div id="hday"></div>
 <div id="rng" hidden><b>🧮 تصدير فترة (الإدارة)</b>
 <div class="rr"><span style="width:34px">من</span><input type="date" id="rf"></div><div class="rr"><span style="width:34px">إلى</span><input type="date" id="rt"></div>
@@ -1471,7 +1475,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجلب آخر نسخة من الإنترنت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 9.4v Online<small>ما الجديد في هذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 9.5v Online<small>ما الجديد في هذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات التي تختارها — اعمل نسخة احتياطية قبل ذلك</small></button>
 </div></section>
 </div></div></div>
@@ -1485,7 +1489,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع لتغيير اسمه أو لونه أو أيقونته، أو لحذفه. ثم اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.4v Online · ℹ️ ما الجديد؟</button>
+<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.5v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1657,7 +1661,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="ما الجديد في هذه النسخة؟">9.4v Online · ℹ️ ما الجديد؟</button>
+<button id="ver" title="ما الجديد في هذه النسخة؟">9.5v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1682,12 +1686,13 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 9.4v Online</div><div class="vd">تاريخ التحديث: 30/12/2026</div>
+<div class="vh">ℹ️ 9.5v Online</div><div class="vd">تاريخ التحديث: 30/12/2026</div>
 <ul class="vl">
-<li><b>🎨 خلفيات جديدة:</b> خطوط مائلة، معيّن، دوائر، قطرات، لمعات — من «واجهة النظام».</li>
-<li><b>✨ الشعار على الخلفية:</b> شعار العيادة أو شعار البرنامج فوق أي خلفية — موزّع أو مائل أو كبير، ويصبح فاتحًا في الوضع الليلي.</li>
+<li><b>🔐 لا خروج مفاجئ:</b> عند وصول نسخة جديدة لا يُعاد تحميل البرنامج وأنت داخل؛ يظهر زر «نسخة جديدة جاهزة — اضغط للتحديث»، ويتحدّث تلقائيًا عند العودة إلى شاشة الدخول.</li>
+<li><b>🔄 المزامنة:</b> الشاشات المفتوحة تتحدّث فورًا عند وصول تغييرات من جهاز آخر (توقّف ذلك منذ 8.9v بسبب الحاسبة).</li>
+<li><b>🛠 تصحيحات:</b> مطابقة نهاية الشهر في إيراد العيادة، وفحص كامل لكل الشاشات دون أخطاء.</li>
 </ul>
-<div class="vold"><b>9.3v Online</b>: نوع حركة Master Card في إيراد العيادة.<br><b>9.2v Online</b>: حركات الإيراد بشكل بطاقات مع أزرار تصفية ومجموع كل يوم.<br><b>9.1v Online</b>: لوحة الطبيبة بحساب د.منار غانم فقط، وتوزيع الإيراد على الطبيبات والأقسام من تقرير الأطباء.<br><b>9.0v Online</b>: لوحة الطبيبة، ورفع تقرير خدمات الأطباء في إيراد العيادة.<br><b>8.9v Online</b>: الحاسبة، خلفيات جديدة، «+500»، لوحة مفاتيح عادية، مسح بحث الصادر، والنصوص بالفصحى.</div>
+<div class="vold"><b>9.4v Online</b>: خلفيات جديدة وخيار الشعار على الخلفية.<br><b>9.3v Online</b>: نوع حركة Master Card في إيراد العيادة.<br><b>9.2v Online</b>: حركات الإيراد بشكل بطاقات مع أزرار تصفية ومجموع كل يوم.<br><b>9.1v Online</b>: لوحة الطبيبة بحساب د.منار غانم فقط، وتوزيع الإيراد على الطبيبات والأقسام من تقرير الأطباء.<br><b>9.0v Online</b>: لوحة الطبيبة، ورفع تقرير خدمات الأطباء في إيراد العيادة.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="nope"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1926,7 +1931,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="9.4";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="9.5";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -2270,7 +2275,9 @@ function renCost(a,b){if(CK()){if(a in S.cost){S.cost[b]=S.cost[a];delete S.cost
 function applyRen(){if(!S.ren||!S.ren.length)return;S.ren.forEach(function(r){if(r[0] in S.cost){S.cost[r[1]]=S.cost[r[0]];delete S.cost[r[0]]}svRen(r[0],r[1])});S.ren=[];saveCost()}
 function pwDlg(msg,cb){var i=$("mi");PWF=true;dlg(msg,"",true,function(v){i.type="text";i.setAttribute("autocomplete","nope");cb(v)})}
 function enter(role){S.role=role;S.edit=false;$("login").hidden=true;renderAll();upd();drawLog();xpSync();sysNotify(false);if("Notification" in window&&Notification.permission==="granted")xpRegPeriodic();var l=xpList();if(l.length)setTimeout(function(){toast("⏳ "+l.length+" مادة قريبة الانتهاء أو منتهية — اضغط 🔔")},600);showHome()}
-function showLogin(){$("home").hidden=true;$("sv").hidden=true;$("dv").hidden=true;$("rv").hidden=true;$("ph").hidden=true;$("cl").hidden=true;$("dr").hidden=true;$("lotm").hidden=true;$("xv").hidden=true;$("xm").hidden=true;$("xiv").hidden=true;$("apm").hidden=true;S.hmEd=false;S.role=null;S.cost={};S.key=null;S.edit=false;$("hs").hidden=true;$("cm").hidden=true;$("rp").hidden=true;$("jd").hidden=true;S.uid=null;LGS="";lgUpd();var ap=$("lgAP");if(ap){ap.value="";ap.parentNode.classList.remove("bad")}lgTab(lgTabGet());$("login").hidden=false}
+function updIdle(){var lg=$("login");if(!lg||lg.hidden)return false;var ap=$("lgAP");if(ap&&ap.value)return false;var md=$("md");if(md&&!md.hidden)return false;var xm=$("xm");if(xm&&!xm.hidden)return false;return true}
+function updMaybe(){if(!window.__upd||window.__rl)return;if(updIdle()){window.__rl=true;location.reload();return}var b=$("updb");if(b)b.hidden=false}
+function showLogin(){$("home").hidden=true;$("sv").hidden=true;$("dv").hidden=true;$("rv").hidden=true;$("ph").hidden=true;$("cl").hidden=true;$("dr").hidden=true;$("lotm").hidden=true;$("xv").hidden=true;$("xm").hidden=true;$("xiv").hidden=true;$("apm").hidden=true;S.hmEd=false;S.role=null;S.cost={};S.key=null;S.edit=false;$("hs").hidden=true;$("cm").hidden=true;$("rp").hidden=true;$("jd").hidden=true;S.uid=null;LGS="";lgUpd();var ap=$("lgAP");if(ap){ap.value="";ap.parentNode.classList.remove("bad")}lgTab(lgTabGet());$("login").hidden=false;var ub=$("updb");if(ub)ub.hidden=true;setTimeout(updMaybe,50)}
 $("lgE").onclick=function(){enter("emp")};
 /* 8.1v: دخول الإدارة بدون باسوورد — خاص بالجهاز: الباسوورد ينحفظ بهذا الجهاز بس (wd_apw) وزر «الإدارة» يدخل بيه مباشرة.
    ما ينحذف شي: الكلف تبقى مشفرة بنفس الباسوورد، والأجهزة الثانية تبقى تطلبه. يتطفى من الإعدادات. */
@@ -2424,7 +2431,8 @@ document.addEventListener("visibilitychange",function(){if(!document.hidden){tic
 if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){
  /* عند وصول نسخة جديدة يعيد تحميل الصفحة مرة واحدة تلقائيًا */
  var hadCtl=!!navigator.serviceWorker.controller,rl=false;
- navigator.serviceWorker.addEventListener("controllerchange",function(){if(hadCtl&&!rl){rl=true;location.reload()}});
+ /* 9.5v: قبل جان يعيد التحميل فورًا حتى لو المستخدم داخل، فيرجع لشاشة الدخول. هسه: إذا بشاشة الدخول وما مكتوب شي يحدّث فورًا، وإلا يطلع زر «تحديث» ويتحدث تلقائيًا أول ما يرجع لشاشة الدخول (خروج/قفل) */
+ navigator.serviceWorker.addEventListener("controllerchange",function(){if(!hadCtl||rl)return;window.__upd=true;updMaybe()});
  window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(function(r){try{r.update()}catch(e){}}).catch(function(){})})}
 /* ===== المزامنة الأونلاين (Firebase Firestore) =====
    كل عيادة = مستند واحد clinics/{رمز} + مستندات أشهر للأيام السابقة clinics/{رمز}/months/{YYYY-MM}.
@@ -2574,7 +2582,7 @@ function apps(){var l=(Array.isArray(S.apps)&&S.apps.length)?S.apps:DEF_APPS;
  l=l.map(function(a){return a.id==="exp"&&a.k!=="xp"?{id:a.id,k:"xp",n:a.n,i:a.i,c:a.c,w:a.w}:a});
  /* 4.0v: البرامج الأساسية الجديدة تنضاف تلقائيًا يم البقية */
  DEF_APPS.forEach(function(d){if(!l.some(function(a){return a.id===d.id}))l=l.concat([d])});return l}
-var ICOBI={"calc": "calculator", "phar": "capsule", "jard": "clipboard2-check", "rep": "bar-chart", "box": "box-seam", "calc": "calculator", "wallet": "wallet2", "chart": "graph-up-arrow", "users": "people", "cal": "calendar-event", "clip": "truck", "med": "heart-pulse", "cart": "cart3", "star": "star", "link": "link-45deg"};
+var ICOBI={"calc": "calculator", "phar": "capsule", "jard": "clipboard2-check", "rep": "bar-chart", "box": "box-seam", "wallet": "wallet2", "chart": "graph-up-arrow", "users": "people", "cal": "calendar-event", "clip": "truck", "med": "heart-pulse", "cart": "cart3", "star": "star", "link": "link-45deg"};
 function icoEl(k){var s=document.createElement("span");if(ICOBI[k]&&typeof BI==="object"&&BI[ICOBI[k]]){s.className="ti";s.innerHTML=biSvg(ICOBI[k]);return s}if(ICO[k]){s.className="ti";s.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICO[k]+'</svg>'}else{s.className="te";s.textContent=k||"⭐"}return s}
 /* 5.6v: مربعات البرامج بألوان هادئة + رسمة شفافة تدل على شغل كل برنامج */
 var TP=[["#7C3AED","#A78BFA"],["#047857","#34D399"],["#BE185D","#F472B6"],["#C2410C","#FB923C"],["#0E7490","#22D3EE"],["#1D4ED8","#60A5FA"],["#B45309","#FBBF24"],["#B91C1C","#F87171"],["#92400E","#D6A36A"],["#0F766E","#2DD4BF"],["#475569","#94A3B8"],["#0369A1","#38BDF8"]];
@@ -4173,7 +4181,7 @@ function advNew(){if(typeof dvForms!=="object"||!dvForms){toast("افتح «دي
  dvForms.debt(null,null,{src:"rev",rmon:P.mon,after:render})}
 function del(x){U.modal("حذف الحركة؟",el("p",{style:"margin:0",text:(KD[x.k]||KD.oth).n+" · "+fmn(x.amount)+" دينار · "+dmy(x.date)+(x.who?" · "+x.who:"")}),[{t:"رجوع"},{t:"حذف",cls:"bad",fn:function(){U.imgDrop(x.imgs);delete S.rvm[x.id];save();render();toast("حُذفت")}}])}
 function closeForm(){var mon=P.mon,st=(S.rvs||{})[mon]||{},f=el("div",{style:"display:flex;flex-direction:column;gap:12px"});
- var R=U.amtField("rvR",typeof st.R==="number"?st.R:null);R.placeholder=sum(mon).t.rev?fmn(sum(mon).t.rev):"0";R,A=U.amtField("rvAct",typeof st.act==="number"?st.act:null),nt=el("input",{class:"x-fld",id:"rvCN",autocomplete:"nope",placeholder:"اختياري"});nt.value=st.note||"";
+ var R=U.amtField("rvR",typeof st.R==="number"?st.R:null);R.placeholder=sum(mon).t.rev?fmn(sum(mon).t.rev):"0";var A=U.amtField("rvAct",typeof st.act==="number"?st.act:null),nt=el("input",{class:"x-fld",id:"rvCN",autocomplete:"nope",placeholder:"اختياري"});nt.value=st.note||"";
  var prev=el("div",{class:"rv-prev"});function upd(){var s=sum(mon),r=num(R.value),a=num(A.value);prev.innerHTML="";if(r==null){prev.textContent="اكتب الإيراد الشهري لتظهر المعادلة.";return}
   var rem=r+s.t.in-s.t.out;if(s.t.rev){var dd=r-s.t.rev;prev.appendChild(el("div",{class:Math.abs(dd)<1?"ok":"bad",text:Math.abs(dd)<1?"✓ يطابق الإيراد اليومي المسجّل ("+fmn(s.t.rev)+")":"⚠ الإيراد اليومي المسجّل "+fmn(s.t.rev)+" — الفرق "+fmn(Math.abs(dd))+(dd>0?" (اليومي أقل)":" (اليومي أكثر)")}))}prev.appendChild(el("div",{},["الإيراد ",el("b",{class:"num",text:fmn(r)})," − الخارج ",el("b",{class:"num",text:fmn(s.t.out)}),s.t.in?" + الراجع "+fmn(s.t.in):""," = الباقي ",el("b",{class:"num",text:fmn(rem)})]));
   if(a!=null){var df=a-rem;prev.appendChild(el("div",{class:Math.abs(df)<1?"ok":"bad",text:Math.abs(df)<1?"✓ مطابق — الموجود فعليًا يساوي الباقي":"⚠ فرق "+fmn(Math.abs(df))+(df>0?" زيادة":" نقص")}))}}
@@ -5027,7 +5035,7 @@ function drSeed(){if(S.drseed==="d1"||!canSys()||UA())return;if(typeof CL!=="und
 /* ===== 8.9v: «الحاسبة» (#cl، k:"cl") — تنفتح من زر 🧮 بالشريط العلوي كنافذة بشريط النوافذ (مو برنامج بـ apps()).
    الحساب بدون eval: tokens + أولوية (× ÷ قبل + −). النسبة: «أ + ب%» = أ + أ×ب/100، و«أ × ب%» = أ×ب/100.
    السجل خاص بالجهاز (wd_calc، آخر 30). الكيبورد يشتغل لما الحاسبة مفتوحة. ===== */
-var clOpen,clRender;
+var clOpen,calcRender;
 (function(){
 function g(i){return document.getElementById(i)}
 var E="",LAST=null,H=[];try{H=JSON.parse(localStorage.getItem("wd_calc")||"[]")||[]}catch(e){H=[]}
@@ -5072,8 +5080,8 @@ function build(){var K=g("clKeys");if(K.childNodes.length)return;
 document.addEventListener("keydown",function(e){var c=g("cl");if(!c||c.hidden||e.ctrlKey||e.metaKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.isContentEditable))return;if(!g("xm").hidden||!g("md").hidden)return;
  var M={"*":"×","x":"×","/":"÷","-":"−","+":"+","Enter":"=","=":"=","Backspace":"⌫","Escape":"C","Delete":"C","%":"%",".":".",",":"."},k=/^\d$/.test(e.key)?e.key:"٠١٢٣٤٥٦٧٨٩".indexOf(e.key)>-1?String("٠١٢٣٤٥٦٧٨٩".indexOf(e.key)):M[e.key];
  if(!k)return;e.preventDefault();press(k);var b=Array.prototype.filter.call(g("clKeys").children,function(x){return x.textContent===k})[0];if(b){b.classList.add("hit");setTimeout(function(){b.classList.remove("hit")},120)}});
-clRender=function(){build();draw()};
-clOpen=function(){g("home").hidden=true;g("cl").hidden=false;clRender()};
+calcRender=function(){build();draw()};
+clOpen=function(){g("home").hidden=true;g("cl").hidden=false;calcRender()};
 })();
 var sbSync,ckOpen,winGo;
 (function(){
@@ -5091,7 +5099,7 @@ function menuClose(){g("sbMenu").hidden=true}
    winAct(k,fresh): fresh = يفتح البرنامج من أوله (دالة الفتح الأصلية)، وإلا يرجّع النافذة مثل ما هي ويعيد رسمها بـ xRender/spRender/… حتى تتحدث أرقامها. ===== */
 var WN={open:[],sc:{},who:""};
 var OPENER={xp:function(){xOpen()},sp:function(){spOpen()},dv:function(){dvOpen()},rv:function(){rvOpen()},ph:function(){phOpen()},rp:function(){rpOpen()},jd:function(){jdOpen()},cl:function(){clOpen()},dr:function(){drOpen()}};
-var RENDER={xp:function(){xRender();setTimeout(function(){if(typeof xcfAsk==="function")xcfAsk()},350)},sp:function(){spRender()},dv:function(){dvRender()},rv:function(){rvRender()},ph:function(){phRender()},cl:function(){clRender()},rp:function(){rpRender()},jd:function(){jdRender()},dr:function(){drRender()}};
+var RENDER={xp:function(){xRender();setTimeout(function(){if(typeof xcfAsk==="function")xcfAsk()},350)},sp:function(){spRender()},dv:function(){dvRender()},rv:function(){rvRender()},ph:function(){phRender()},cl:function(){calcRender()},rp:function(){rpRender()},jd:function(){jdRender()},dr:function(){drRender()}};
 function vid(k){for(var i=0;i<SCR.length;i++)if(SCR[i][1]===k)return SCR[i][0];return null}
 function appOf(k){if(k==="cl")return {k:"cl",n:"الحاسبة",i:"calc"};return myApps().filter(function(a){return a.k===k})[0]}
 function wOpen(k){if(WN.open.indexOf(k)<0)WN.open.push(k)}
