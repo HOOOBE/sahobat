@@ -1386,6 +1386,16 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 /* 9.5v: زر التحديث بدل إعادة التحميل المفاجئة */
 #updb{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:9990;border:0;border-radius:999px;padding:10px 18px;font:600 14px var(--ff,inherit);background:var(--ac,#0F172A);color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer;display:flex;align-items:center;gap:8px;white-space:nowrap;max-width:calc(100vw - 24px)}
 #updb[hidden]{display:none}
+/* 9.6v: الباركود */
+.bc-f{display:flex;flex-direction:column;gap:12px}.bc-h{margin:0;font-size:14px;color:var(--mut)}
+.bc-l{display:flex;flex-direction:column;gap:6px}.bc-e{margin:0;font-size:14px;color:var(--mut)}
+.bc-r{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card,transparent)}
+.bc-r b{font-variant-numeric:tabular-nums;letter-spacing:.5px;direction:ltr;unicode-bidi:isolate}
+.bc-x{min-width:40px;min-height:40px;border-radius:10px}
+.bc-a{display:flex;gap:8px}.bc-a .x-fld{flex:1;min-width:0}.bc-a .pri{min-height:46px;padding:0 18px}
+.bc-s{display:block;margin-top:4px;font-size:13px;font-weight:600;color:var(--mut)}.bc-s.ok{color:var(--ok,#16a34a)}.bc-s.bad{color:var(--bad,#dc2626)}
+@keyframes bcHit{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}.bc-hit{animation:bcHit .35s ease}
+@media (prefers-reduced-motion:reduce){.bc-hit{animation:none}}
 </style>
 </head>
 <body>
@@ -1475,7 +1485,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <section class="sys-s" style="--sc:#d97706"><h3>البرنامج</h3><div class="sysl">
 <button id="sysUi">🎨 واجهة النظام<small id="sysUiS">الثيم، الألوان، الخط، وحجم العرض</small></button>
 <button id="sysUp">↩ تحديث البرنامج<small>يجلب آخر نسخة من الإنترنت ويعيد الفتح</small></button>
-<button id="verb">ℹ️ الإصدار 9.5v Online<small>ما الجديد في هذه النسخة</small></button>
+<button id="verb">ℹ️ الإصدار 9.6v Online<small>ما الجديد في هذه النسخة</small></button>
 <button id="wipe" hidden class="sysd">🧹 تصفير البيانات<small>يمسح البيانات التي تختارها — اعمل نسخة احتياطية قبل ذلك</small></button>
 </div></section>
 </div></div></div>
@@ -1489,7 +1499,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <div class="hmt"><h1><img src="icon-192.png" alt="" class="hm-ic" width="44" height="44"><span class="hm-tt">Manar Derma OS<small id="hmWho"></small></span></h1><button id="hmAdd" hidden>＋ برنامج</button><button id="hmEd" hidden>✎ تعديل</button><button class="thb" title="الوضع الليلي / النهاري" aria-label="تغيير الوضع الليلي / النهاري">🌙</button><button id="hmOut">🚪 خروج</button></div>
 <div class="hmn" id="hmN" hidden>اضغط على أي مربع لتغيير اسمه أو لونه أو أيقونته، أو لحذفه. ثم اضغط «✔ تم».</div>
 <div class="tiles" id="tiles"></div>
-<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.5v Online · ℹ️ ما الجديد؟</button>
+<button class="hmv" id="verh" title="ما الجديد في هذه النسخة؟">9.6v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="apm" hidden><div class="mb">
 <div id="apT" style="font-weight:800;font-size:19px;margin-bottom:12px"></div>
@@ -1638,6 +1648,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <label class="apl">سعر القطعة (دينار)<input id="lotC" type="text" inputmode="decimal" autocomplete="nope" placeholder="مثلًا 1,200"></label>
 <label class="apl" id="lotOw" hidden><span id="lotOl"></span><input id="lotO" type="text" inputmode="decimal" autocomplete="nope"></label>
 <label class="apl">تاريخ الشراء<input id="lotD" type="date"></label>
+<label class="apl">🏷 باركود العلبة (اختياري)<input id="lotB" type="text" autocomplete="nope" placeholder="امسح الباركود هنا"><small id="lotBs" class="bc-s"></small></label>
 <div id="lotS" class="lotsum"></div>
 <div class="row" style="margin-top:6px"><button id="lotOk" class="emp on k" style="--h:170">🛒 حفظ الشراء</button><button id="lotX">إلغاء</button></div>
 </div></div>
@@ -1661,7 +1672,7 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <div class="hab lg-ab"><img src="logo.webp" alt="Manar Derma Clinic" class="hab-logo" width="900" height="287">
 <div class="hab-t">تم تصميم هذا البرنامج من قبل <b>Manar Derma Clinic</b></div>
 <div class="hab-s">إعداد وإشراف: <b dir="ltr">Ihab S. Ahmed</b></div></div>
-<button id="ver" title="ما الجديد في هذه النسخة؟">9.5v Online · ℹ️ ما الجديد؟</button>
+<button id="ver" title="ما الجديد في هذه النسخة؟">9.6v Online · ℹ️ ما الجديد؟</button>
 </div></div>
 <div class="md" id="wm" hidden><div class="mb"><div style="font-weight:800;font-size:19px;margin-bottom:4px">🧹 تصفير البيانات</div>
 <div style="color:var(--mut);font-size:15px;margin-bottom:10px">اختر شنو تريد تصفّر:</div>
@@ -1686,13 +1697,13 @@ html[data-theme="dark"] #xm .lgsw[data-l="ab"]{background-image:url("bg/a-b-d.we
 <button id="cmUn" style="width:100%;margin-bottom:8px;color:var(--bad)">فصل هذا الجهاز عن الربط</button></div>
 <button id="cmX" style="width:100%">إغلاق</button></div></div>
 <div class="md" id="vm" hidden><div class="mb">
-<div class="vh">ℹ️ 9.5v Online</div><div class="vd">تاريخ التحديث: 30/12/2026</div>
+<div class="vh">ℹ️ 9.6v Online</div><div class="vd">تاريخ التحديث: 30/12/2026</div>
 <ul class="vl">
-<li><b>🔐 لا خروج مفاجئ:</b> عند وصول نسخة جديدة لا يُعاد تحميل البرنامج وأنت داخل؛ يظهر زر «نسخة جديدة جاهزة — اضغط للتحديث»، ويتحدّث تلقائيًا عند العودة إلى شاشة الدخول.</li>
-<li><b>🔄 المزامنة:</b> الشاشات المفتوحة تتحدّث فورًا عند وصول تغييرات من جهاز آخر (توقّف ذلك منذ 8.9v بسبب الحاسبة).</li>
-<li><b>🛠 تصحيحات:</b> مطابقة نهاية الشهر في إيراد العيادة، وفحص كامل لكل الشاشات دون أخطاء.</li>
+<li><b>🏷 الباركود:</b> صِل قارئ باركود بالتاب أو الكمبيوتر، وامسح علبة المادة في شاشة السحوبات: تُختار المادة تلقائيًا وكل مسحة تزيد العدد واحدًا، ثم اضغط «تسجيل».</li>
+<li><b>🔗 ربط الباركود:</b> من وضع التعديل زر «باركود» على كل مادة (يمكن أكثر من باركود للمادة)، وفي نافذة «شراء» خانة لباركود العلبة الجديدة.</li>
+<li><b>⚠ باركود غير مربوط:</b> يظهر تنبيه، والإدارة تستطيع ربطه بالمادة المختارة مباشرة.</li>
 </ul>
-<div class="vold"><b>9.4v Online</b>: خلفيات جديدة وخيار الشعار على الخلفية.<br><b>9.3v Online</b>: نوع حركة Master Card في إيراد العيادة.<br><b>9.2v Online</b>: حركات الإيراد بشكل بطاقات مع أزرار تصفية ومجموع كل يوم.<br><b>9.1v Online</b>: لوحة الطبيبة بحساب د.منار غانم فقط، وتوزيع الإيراد على الطبيبات والأقسام من تقرير الأطباء.<br><b>9.0v Online</b>: لوحة الطبيبة، ورفع تقرير خدمات الأطباء في إيراد العيادة.</div>
+<div class="vold"><b>9.5v Online</b>: لا خروج مفاجئ عند وصول نسخة جديدة، وإصلاح تحديث الشاشات بالمزامنة.<br><b>9.4v Online</b>: خلفيات جديدة وخيار الشعار على الخلفية.<br><b>9.3v Online</b>: نوع حركة Master Card في إيراد العيادة.<br><b>9.2v Online</b>: حركات الإيراد بشكل بطاقات مع أزرار تصفية ومجموع كل يوم.<br><b>9.1v Online</b>: لوحة الطبيبة بحساب د.منار غانم فقط، وتوزيع الإيراد على الطبيبات والأقسام من تقرير الأطباء.</div>
 <div class="row" style="margin-top:12px"><button id="vmx" class="pri">تمام</button></div>
 </div></div>
 <div class="md" id="md" hidden><div class="mb"><div id="mt"></div><input id="mi" type="text" autocomplete="nope"><div class="row"><button id="mok" class="pri">موافق</button><button id="mno">إلغاء</button></div></div></div>
@@ -1719,12 +1730,12 @@ function today(){var d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)
 function tick(){var d=new Date();$("clock").textContent=fd(d)+" · "+ft(d)}
 S.day=today();S.exp=false;S.freq={};S.prev=null;S.hist=[];
 function load(){try{var v=JSON.parse(localStorage.getItem("wd_state")||"null");if(v){S.emps=v.emps||S.emps;S.emp=v.emp||null;S.log=v.log||[];S.pin=v.pin||"";S.stock=v.stock||{};S.thr=(typeof v.thr==="number")?v.thr:5;if(v.cats&&v.cats.length)S.cats=v.cats;
- S.exp=!!v.exp;S.bk=v.bk||0;S.xp=v.xp||{};S.xpd=(typeof v.xpd==="number")?v.xpd:30;S.xpw=(v.xpw&&typeof v.xpw==="object")?v.xpw:{};S.ce=v.ce||null;S.cpub=v.cpub||null;S.ren=v.ren||[];S.prev=v.prev||null;S.hist=v.hist||[];S.apps=Array.isArray(v.apps)?v.apps:null;S.ext=(v.ext&&typeof v.ext==="object")?v.ext:{};S.exe=(v.exe&&typeof v.exe==="object")?v.exe:{};S.exs=v.exs||null;S.lots=(v.lots&&typeof v.lots==="object")?v.lots:{};S.sup=(v.sup&&typeof v.sup==="object")?v.sup:{};S.spimp=v.spimp||null;S.spreset=v.spreset||null;S.spmig=v.spmig||null;S.org=(v.org&&typeof v.org==="object")?v.org:null;S.usr=(v.usr&&typeof v.usr==="object")?v.usr:null;S.cpend=v.cpend||0;S.smv=(v.smv&&typeof v.smv==="object")?v.smv:{};S.stf=(v.stf&&typeof v.stf==="object")?v.stf:{};S.sdb=(v.sdb&&typeof v.sdb==="object")?v.sdb:{};S.rvm=(v.rvm&&typeof v.rvm==="object")?v.rvm:{};S.rvs=(v.rvs&&typeof v.rvs==="object")?v.rvs:{};S.minf=(v.minf&&typeof v.minf==="object")?v.minf:{};S.jrd=(v.jrd&&typeof v.jrd==="object")?v.jrd:{};S.jri=(v.jri&&typeof v.jri==="object")?v.jri:{};S.lnd=(v.lnd&&typeof v.lnd==="object")?v.lnd:{};S.xcf=(v.xcf&&typeof v.xcf==="object")?v.xcf:{};S.phm=(v.phm&&typeof v.phm==="object")?v.phm:{};S.rvimp=v.rvimp||null;S.stfseed=v.stfseed||null;S.drseed=v.drseed||null;
+ S.exp=!!v.exp;S.bk=v.bk||0;S.xp=v.xp||{};S.xpd=(typeof v.xpd==="number")?v.xpd:30;S.xpw=(v.xpw&&typeof v.xpw==="object")?v.xpw:{};S.ce=v.ce||null;S.cpub=v.cpub||null;S.ren=v.ren||[];S.prev=v.prev||null;S.hist=v.hist||[];S.apps=Array.isArray(v.apps)?v.apps:null;S.ext=(v.ext&&typeof v.ext==="object")?v.ext:{};S.exe=(v.exe&&typeof v.exe==="object")?v.exe:{};S.exs=v.exs||null;S.lots=(v.lots&&typeof v.lots==="object")?v.lots:{};S.sup=(v.sup&&typeof v.sup==="object")?v.sup:{};S.spimp=v.spimp||null;S.spreset=v.spreset||null;S.spmig=v.spmig||null;S.org=(v.org&&typeof v.org==="object")?v.org:null;S.usr=(v.usr&&typeof v.usr==="object")?v.usr:null;S.cpend=v.cpend||0;S.smv=(v.smv&&typeof v.smv==="object")?v.smv:{};S.stf=(v.stf&&typeof v.stf==="object")?v.stf:{};S.sdb=(v.sdb&&typeof v.sdb==="object")?v.sdb:{};S.rvm=(v.rvm&&typeof v.rvm==="object")?v.rvm:{};S.rvs=(v.rvs&&typeof v.rvs==="object")?v.rvs:{};S.minf=(v.minf&&typeof v.minf==="object")?v.minf:{};S.bci=(v.bci&&typeof v.bci==="object")?v.bci:{};S.jrd=(v.jrd&&typeof v.jrd==="object")?v.jrd:{};S.jri=(v.jri&&typeof v.jri==="object")?v.jri:{};S.lnd=(v.lnd&&typeof v.lnd==="object")?v.lnd:{};S.xcf=(v.xcf&&typeof v.xcf==="object")?v.xcf:{};S.phm=(v.phm&&typeof v.phm==="object")?v.phm:{};S.rvimp=v.rvimp||null;S.stfseed=v.stfseed||null;S.drseed=v.drseed||null;
  if(!v.hist&&S.prev&&S.prev.log)S.hist.push({day:S.prev.day,log:S.prev.log});
  if(v.freq){S.freq=v.freq}else{S.log.forEach(function(x){S.freq[x.i]=(S.freq[x.i]||0)+1})}
  if(v.day){S.day=v.day}else{var d=today(),old=S.log.filter(function(x){return x.d!==d});if(old.length)S.hist.push({day:old[0].d,log:old});S.log=S.log.filter(function(x){return x.d===d});S.day=d}}}catch(e){}}
 function save(){FC={};saveLocal();clPush()}
-function saveLocal(){clIds();try{localStorage.setItem("wd_state",JSON.stringify({emps:S.emps,emp:S.emp,log:S.log,pin:S.pin,cats:S.cats,stock:S.stock,thr:S.thr,day:S.day,exp:S.exp,freq:S.freq,prev:S.prev,hist:S.hist,bk:S.bk||0,ce:S.ce,cpub:S.cpub||null,ren:S.ren,xp:S.xp,xpd:S.xpd,xpw:S.xpw,apps:S.apps||null,ext:S.ext,exe:S.exe,exs:S.exs||null,lots:S.lots,sup:S.sup,smv:S.smv,stf:S.stf,sdb:S.sdb,rvm:S.rvm,rvs:S.rvs,minf:S.minf||{},jrd:S.jrd||{},jri:S.jri||{},lnd:S.lnd||{},xcf:S.xcf||{},phm:S.phm||{},rvimp:S.rvimp||null,stfseed:S.stfseed||null,spimp:S.spimp||null,spreset:S.spreset||null,spmig:S.spmig||null,org:S.org||null,usr:S.usr||null,cpend:S.cpend||0,drseed:S.drseed||null}))}catch(e){toast("⚠ الذاكرة ممتلئة — صدّر ملفاتك")}}
+function saveLocal(){clIds();try{localStorage.setItem("wd_state",JSON.stringify({emps:S.emps,emp:S.emp,log:S.log,pin:S.pin,cats:S.cats,stock:S.stock,thr:S.thr,day:S.day,exp:S.exp,freq:S.freq,prev:S.prev,hist:S.hist,bk:S.bk||0,ce:S.ce,cpub:S.cpub||null,ren:S.ren,xp:S.xp,xpd:S.xpd,xpw:S.xpw,apps:S.apps||null,ext:S.ext,exe:S.exe,exs:S.exs||null,lots:S.lots,sup:S.sup,smv:S.smv,stf:S.stf,sdb:S.sdb,rvm:S.rvm,rvs:S.rvs,minf:S.minf||{},bci:S.bci||{},jrd:S.jrd||{},jri:S.jri||{},lnd:S.lnd||{},xcf:S.xcf||{},phm:S.phm||{},rvimp:S.rvimp||null,stfseed:S.stfseed||null,spimp:S.spimp||null,spreset:S.spreset||null,spmig:S.spmig||null,org:S.org||null,usr:S.usr||null,cpend:S.cpend||0,drseed:S.drseed||null}))}catch(e){toast("⚠ الذاكرة ممتلئة — صدّر ملفاتك")}}
 function dayLbl(v){var p=v.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
 function hasSt(n){return typeof S.stock[n]==="number"}
 function stLeft(n){return hasSt(n)?S.stock[n]:Infinity}
@@ -1817,7 +1828,7 @@ function drawAcc(){var A=$("acc");A.innerHTML="";var q=$("q").value.trim().toLow
   if(S.edit){
    hr.appendChild(btn("✎","mini",function(){ask("اسم الفئة:",cat.n,function(n){cat.n=n;save();drawAcc()})}));
    hr.appendChild(btn("🎨","mini",function(){cat.c=(cat.c+1)%PAL.length;save();drawAcc()}));
-   hr.appendChild(btn("✕","mini",function(){sure("حذف فئة «"+cat.n+"» مع كل موادها؟",function(){cat.items.forEach(function(i){delete S.xp[i];delete S.xpw[i];delete S.stock[i];minfDel(i);lotsOf(i).forEach(function(l){delete S.lots[l.id]})});S.cats.splice(ci,1);S.cat=null;save();drawAcc()})}))}
+   hr.appendChild(btn("✕","mini",function(){sure("حذف فئة «"+cat.n+"» مع كل موادها؟",function(){cat.items.forEach(function(i){delete S.xp[i];delete S.xpw[i];delete S.stock[i];minfDel(i);if(S.bci)delete S.bci[i];lotsOf(i).forEach(function(l){delete S.lots[l.id]})});S.cats.splice(ci,1);S.cat=null;save();drawAcc()})}))}
   box.appendChild(hr);
   if(open){var hasPh=catHasPh(items),g=document.createElement("div");g.className="grid"+(S.edit?" ed":"")+(hasPh?" ph":"");
    items.forEach(function(name){
@@ -1841,8 +1852,9 @@ function drawAcc(){var A=$("acc");A.innerHTML="";var q=$("q").value.trim().toLow
     if(ACC())r.appendChild(ab("💰","الكلفة",uc(name)!=null?money(uc(name)):"—",uc(name)!=null,"",function(){editCost(name)}));
     if(ACC())r.appendChild(ab("🛠","الخدمة",us(name)!=null?money(us(name)):"—",us(name)!=null,"",function(){editSvc(name)}));
     r.appendChild(ab("🖼",minfOf(name)?"الصورة ✓":"الصورة",null,!!minfOf(name),"",function(){minfEdit(name)}));
-    r.appendChild(ab("✎","الاسم",null,false,"",function(){ask("الاسم الجديد:",name,function(n){if(n!==name&&itemExists(n,name)){toast("⚠ توجد مادة بنفس الاسم");return}cat.items[real]=n;if(S.item===name)S.item=n;if(n!==name&&hasSt(name)){S.stock[n]=S.stock[name];delete S.stock[name]}if(n!==name&&hasXp(name)){S.xp[n]=S.xp[name];delete S.xp[name]}if(n!==name&&hasXw(name)){S.xpw[n]=S.xpw[name];delete S.xpw[name]}if(n!==name&&S.minf&&S.minf[name]){S.minf[n]=S.minf[name];delete S.minf[name]}if(n!==name){renCost(name,n);lotsOf(name).forEach(function(l){S.lots[l.id].i=n})}save();drawAcc();upd()})}));
-    r.appendChild(ab("🗑","حذف",null,false,"del",function(){sure("حذف «"+name+"»؟",function(){cat.items.splice(real,1);lotsOf(name).forEach(function(l){delete S.lots[l.id]});delete S.stock[name];delete S.xp[name];delete S.xpw[name];minfDel(name);if(S.item===name)S.item=null;save();drawAcc();upd()})}));
+    r.appendChild(ab("🏷",bcOf(name).length?"باركود "+bcOf(name).length:"باركود",null,!!bcOf(name).length,"",function(){bcEdit(name)}));
+    r.appendChild(ab("✎","الاسم",null,false,"",function(){ask("الاسم الجديد:",name,function(n){if(n!==name&&itemExists(n,name)){toast("⚠ توجد مادة بنفس الاسم");return}cat.items[real]=n;if(S.item===name)S.item=n;if(n!==name&&hasSt(name)){S.stock[n]=S.stock[name];delete S.stock[name]}if(n!==name&&hasXp(name)){S.xp[n]=S.xp[name];delete S.xp[name]}if(n!==name&&hasXw(name)){S.xpw[n]=S.xpw[name];delete S.xpw[name]}if(n!==name&&S.minf&&S.minf[name]){S.minf[n]=S.minf[name];delete S.minf[name]}if(n!==name&&S.bci&&S.bci[name]){S.bci[n]=S.bci[name];delete S.bci[name]}if(n!==name){renCost(name,n);lotsOf(name).forEach(function(l){S.lots[l.id].i=n})}save();drawAcc();upd()})}));
+    r.appendChild(ab("🗑","حذف",null,false,"del",function(){sure("حذف «"+name+"»؟",function(){cat.items.splice(real,1);lotsOf(name).forEach(function(l){delete S.lots[l.id]});delete S.stock[name];delete S.xp[name];delete S.xpw[name];minfDel(name);if(S.bci)delete S.bci[name];if(S.item===name)S.item=null;save();drawAcc();upd()})}));
     w.appendChild(r);g.appendChild(w)});
    if(S.edit)g.appendChild(btn("+ مادة","dash",function(){ask("اسم المادة:","",function(n){if(itemExists(n)){toast("⚠ توجد مادة بنفس الاسم");return}cat.items.push(n);save();drawAcc()})}));
    box.appendChild(g)}
@@ -1931,7 +1943,7 @@ function drawLog(){lnDraw();var L=$("log");L.innerHTML="";var t=S.log;var sum=0,
 
 function toggleEdit(){if(S.edit){S.edit=false;renderAll();return}if(!ACC()){toast("وضع التعديل للمحاسب فقط 🔒");return}S.edit=true;renderAll()}
 $("bell").onclick=showAlerts;
-var APPV="9.5";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
+var APPV="9.6";function showVer(){$("vm").hidden=false;try{localStorage.setItem("wd_ver",APPV)}catch(e){}}
 $("ver").onclick=showVer;$("verh").onclick=showVer;$("verb").onclick=showVer;$("sysx").onclick=function(){$("sysm").hidden=true};
 $("sysm").addEventListener("click",function(e){if(e.target===this||e.target.closest(".sysl button"))this.hidden=true},true);$("vmx").onclick=function(){$("vm").hidden=true};
 setTimeout(function(){var v=null;try{v=localStorage.getItem("wd_ver")}catch(e){v=APPV}if(v!==APPV)showVer()},900);$("alx").onclick=function(){$("al").hidden=true};
@@ -2145,7 +2157,7 @@ $("rsf").onchange=function(){var f=this.files&&this.files[0];if(!f)return;var r=
   sure("استرجاع نسخة "+fd(new Date(o.at))+" · "+ft(new Date(o.at))+(o.org?" — "+o.org:"")+"؟\n📦 "+c.wd+" سجل سحب"+("exe" in st?" · 🧾 "+c.ex+" مصروف":"")+("smv" in st?" · 🏪 "+c.inv+" قائمة":"")+(im.length?" · 📷 "+im.length+" صورة":"")+"\n⚠ ستُستبدل كل البيانات الحالية على هذا الجهاز بالنسخة.",function(){
    var put=im.length&&typeof XU!=="undefined"?im.reduce(function(p,id){return p.then(function(){return XU.imgPut(id,o.imgs[id]).catch(function(){})})},Promise.resolve()):Promise.resolve();
    put.then(function(){
-   try{if(!("ext" in st)){st.ext=S.ext;st.exe=S.exe;st.exs=S.exs}if(!("sup" in st)){st.sup=S.sup;st.smv=S.smv;st.spimp=S.spimp;st.spreset=S.spreset;st.spmig=S.spmig}if(!("org" in st))st.org=S.org;if(!("stf" in st)){st.stf=S.stf;st.sdb=S.sdb;st.stfseed=S.stfseed}if(!("rvm" in st)){st.rvm=S.rvm;st.rvs=S.rvs;st.rvimp=S.rvimp}if(!("jrd" in st)){st.jrd=S.jrd;st.jri=S.jri}if(!("lnd" in st))st.lnd=S.lnd;if(!("xcf" in st))st.xcf=S.xcf;if(!("phm" in st))st.phm=S.phm;localStorage.setItem("wd_state",JSON.stringify(st));location.reload()}catch(e){toast("تعذّر الاسترجاع")}})})};
+   try{if(!("ext" in st)){st.ext=S.ext;st.exe=S.exe;st.exs=S.exs}if(!("sup" in st)){st.sup=S.sup;st.smv=S.smv;st.spimp=S.spimp;st.spreset=S.spreset;st.spmig=S.spmig}if(!("org" in st))st.org=S.org;if(!("stf" in st)){st.stf=S.stf;st.sdb=S.sdb;st.stfseed=S.stfseed}if(!("rvm" in st)){st.rvm=S.rvm;st.rvs=S.rvs;st.rvimp=S.rvimp}if(!("jrd" in st)){st.jrd=S.jrd;st.jri=S.jri}if(!("lnd" in st))st.lnd=S.lnd;if(!("xcf" in st))st.xcf=S.xcf;if(!("phm" in st))st.phm=S.phm;if(!("bci" in st))st.bci=S.bci||{};localStorage.setItem("wd_state",JSON.stringify(st));location.reload()}catch(e){toast("تعذّر الاسترجاع")}})})};
  r.readAsText(f)};
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 /* ===== المستخدمون والكلفة ===== */
@@ -2168,6 +2180,56 @@ var MI_Q=["بالفيال","بالأمبولة","بالكت","بالكارتون
 function catHasPh(items){return items.some(function(i){var m=minfOf(i);return m&&m.im})}
 function minfOf(n){var m=S.minf&&S.minf[n];return m&&(m.im||m.nt)?m:null}
 function minfDel(n){var m=S.minf&&S.minf[n];if(!m)return;if(m.im&&typeof XU!=="undefined")XU.imgDrop([m.im]);delete S.minf[n]}
+/* ===== 9.6v: الباركود — S.bci (ضمن CLM) = {اسم المادة:[أرقام الباركود]}. القارئ يشتغل مثل كيبورد: نلقط الأحرف السريعة اللي تنتهي بـ Enter (bcKey)،
+   ونشيلها من أي خانة انكتبت بيها. بشاشة السحوبات: كل مسحة تختار المادة وتزيد العدد واحد، والتسجيل بزر «تسجيل». الربط من وضع التعديل (bcEdit) أو بنافذة الشراء (#lotB). ===== */
+function bcV(id){var e=document.getElementById(id);return !!(e&&!e.hidden)}
+function bcNorm(c){return String(c||"").replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-1632}).replace(/[۰-۹]/g,function(d){return d.charCodeAt(0)-1776}).replace(/\s+/g,"").toUpperCase()}
+function bcOf(n){var a=S.bci&&S.bci[n];return Array.isArray(a)?a:[]}
+function bcFind(c){c=bcNorm(c);var k=Object.keys(S.bci||{});for(var i=0;i<k.length;i++){if(bcOf(k[i]).indexOf(c)>-1&&itemExists(k[i]))return k[i]}return null}
+function bcAdd(n,c){c=bcNorm(c);if(c.length<3)return "short";var o=bcFind(c);if(o===n)return "same";if(o)return o;S.bci=S.bci||{};S.bci[n]=bcOf(n).concat([c]);return "ok"}
+function bcDel(n,c){var a=bcOf(n).filter(function(x){return x!==c});S.bci=S.bci||{};if(a.length)S.bci[n]=a;else delete S.bci[n]}
+function bcMove(from,to,c){bcDel(from,c);return bcAdd(to,c)}
+function bcCatOf(n){for(var i=0;i<S.cats.length;i++)if(S.cats[i].items.indexOf(n)>-1)return i;return null}
+function bcWd(){if(!S.role||bcV("login")||bcV("home"))return false;return !["xv","sv","dv","rv","ph","cl","dr","rp","jd","hs","cm","lotm","md","xm","apm","sysm","ckp","vm","al","xiv"].some(bcV)}
+function bcScan(c){var n=bcFind(c);
+ if(!n){if(canEdit()&&S.item){sure("🏷 هذا الباركود غير مربوط بأي مادة:\n"+c+"\n\nربطه بالمادة المختارة «"+S.item+"»؟",function(){var r=bcAdd(S.item,c);save();toast(r==="ok"?"✔ رُبط الباركود بـ «"+S.item+"»":"تعذّر الربط")});return}
+  toast("🏷 باركود غير مربوط بأي مادة\n"+c+(canEdit()?"\nاربطه من وضع التعديل ← «باركود» على المادة":"\nاطلب من الإدارة ربطه بالمادة"));return}
+ var prev=S.item,pn=S.n;
+ if(prev===n){S.n=(S.n||1)+1}else{S.item=n;S.n=1}
+ S.fresh=true;var ci=bcCatOf(n);if(ci!=null)S.cat=ci;
+ drawAcc();upd();try{if(navigator.vibrate)navigator.vibrate(25)}catch(e){}
+ var nb=$("n");if(nb){nb.classList.remove("bc-hit");void nb.offsetWidth;nb.classList.add("bc-hit")}
+ toast("🏷 "+n+" × "+S.n+(prev&&prev!==n?"\n(أُلغي اختيار «"+prev+"» × "+pn+" — لم يُسجَّل)":"")+"\nامسح مرة أخرى للزيادة، ثم اضغط «تسجيل»")}
+function bcEdit(name){if(!canEdit())return;var U=XU,el=U.el,f=el("div",{class:"bc-f"}),L=el("div",{class:"bc-l"});
+ var inp=el("input",{id:"bcIn",class:"x-fld",autocomplete:"nope",placeholder:"امسح الباركود الآن أو اكتبه ثم اضغط إضافة"});
+ function draw(){L.innerHTML="";var a=bcOf(name);if(!a.length){L.appendChild(el("p",{class:"bc-e",text:"لا يوجد باركود مربوط بهذه المادة بعد."}));return}
+  a.forEach(function(c){L.appendChild(el("div",{class:"bc-r"},[el("b",{text:c}),el("button",{type:"button",class:"bc-x","aria-label":"إزالة "+c,text:"✕",on:{click:function(){sure("إزالة الباركود "+c+" من «"+name+"»؟",function(){bcDel(name,c);save();draw();drawAcc()})}}})]))})}
+ function add(c){c=bcNorm(c||inp.value);inp.value="";if(!c)return;var r=bcAdd(name,c);
+  if(r==="short"){toast("الباركود قصير جدًا");return}if(r==="same"){toast("هذا الباركود مربوط بهذه المادة مسبقًا");return}
+  if(r!=="ok"){sure("هذا الباركود مربوط بـ «"+r+"».\nنقله إلى «"+name+"»؟",function(){bcMove(r,name,c);save();draw();drawAcc();toast("✔ نُقل الباركود إلى «"+name+"»")});return}
+  save();draw();drawAcc();toast("✔ أُضيف الباركود "+c)}
+ inp.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();add()}});
+ f.appendChild(el("p",{class:"bc-h",text:"وجّه القارئ على علبة المادة واضغط زر المسح. يمكن ربط أكثر من باركود بالمادة نفسها (أحجام أو شركات مختلفة)."}));
+ f.appendChild(L);f.appendChild(el("div",{class:"bc-a"},[inp,el("button",{type:"button",class:"pri",text:"إضافة",on:{click:function(){add()}}})]));
+ f._bcAdd=add;draw();U.modal("🏷 باركود «"+name+"»",f,[{t:"تم",cls:"ok"}]);setTimeout(function(){try{inp.focus()}catch(e){}},80)}
+var BC={b:"",raw:"",t0:0,t:0};
+function bcCh(e){var m=/^Digit(\d)$/.exec(e.code||"")||/^Numpad(\d)$/.exec(e.code||"");if(m)return m[1];m=/^Key([A-Z])$/.exec(e.code||"");if(m)return m[1];
+ if(e.code==="Minus"||e.code==="NumpadSubtract")return "-";if(e.code==="Period"||e.code==="NumpadDecimal")return ".";if(e.code==="Slash"||e.code==="NumpadDivide")return "/";
+ return e.key&&e.key.length===1?bcNorm(e.key):""}
+document.addEventListener("keydown",function(e){if(e.ctrlKey||e.metaKey||e.altKey)return;var now=Date.now();
+ if(e.key==="Enter"){var c=BC.b,raw=BC.raw,n=c.length,fast=n>=4&&now-BC.t<120&&(BC.t-BC.t0)/(n-1)<45;BC.b="";BC.raw="";if(!fast)return;
+  var bi=document.getElementById("bcIn"),lot=bcV("lotm"),wd=!bi&&!lot&&bcWd();if(!bi&&!lot&&!wd)return;
+  e.preventDefault();e.stopPropagation();
+  var a=document.activeElement;if(a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA")&&typeof a.value==="string"&&raw&&a.value.slice(-raw.length)===raw){a.value=a.value.slice(0,-raw.length);try{a.dispatchEvent(new Event("input",{bubbles:true}))}catch(x){}}
+  if(bi){var f=bi.closest(".bc-f");if(f&&f._bcAdd)f._bcAdd(c);return}
+  if(lot){$("lotB").value=c;lotBc();return}
+  bcScan(c);return}
+ if(e.key&&e.key.length===1){if(now-BC.t>80){BC.b="";BC.raw="";BC.t0=now}BC.b+=bcCh(e);BC.raw+=e.key;BC.t=now}},true);
+function lotBc(){var w=$("lotBs");if(!w)return;var c=bcNorm($("lotB").value),o=c?bcFind(c):null,a=bcOf(LOT||"");
+ w.className="bc-s";if(c&&o===LOT){w.textContent="✓ هذا الباركود مربوط بهذه المادة مسبقًا";w.className="bc-s ok"}
+ else if(c&&o){w.textContent="⚠ هذا الباركود مربوط بـ «"+o+"» — لن يُربط";w.className="bc-s bad"}
+ else if(c){w.textContent="سيُربط الباركود الجديد بـ «"+LOT+"» عند الحفظ"}
+ else w.textContent=a.length?"المربوط حاليًا: "+a.length+" باركود · امسح هنا إذا كانت العلبة الجديدة بباركود مختلف":"امسح باركود العلبة هنا لربطه بالمادة (اختياري)"}
 var TH={};
 function thumbOf(id){if(TH[id])return TH[id];TH[id]=XU.imgGet(id).then(function(d){if(!d){delete TH[id];return null}return new Promise(function(res){var im=new Image();im.onload=function(){var M=320,sc=Math.min(1,M/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement("canvas");c.width=Math.max(1,Math.round(im.naturalWidth*sc));c.height=Math.max(1,Math.round(im.naturalHeight*sc));c.getContext("2d").drawImage(im,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",.82))};im.onerror=function(){res(d)};im.src=d})});return TH[id]}
 function minfPh(btnEl,name){var m=minfOf(name),w=document.createElement("span");w.className="it-ph";w.setAttribute("aria-hidden","true");
@@ -2338,7 +2400,7 @@ function editSvc(name){var m=$("mi");m.inputMode="decimal";
 /* ===== شراء وجبة جديدة (3.8v) ===== */
 var LOT=null;
 function lnum(v){v=String(v||"").replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-1632}).replace(/[,،٬\s]/g,"").replace("٫",".");return /^\d+(\.\d+)?$/.test(v)?+v:null}
-function openLot(name){if(!ACC())return;LOT=name;$("lotT").textContent="🛒 شراء جديد — «"+name+"»";$("lotQ").value="";$("lotC").value="";$("lotD").value=today();
+function openLot(name){if(!ACC())return;LOT=name;$("lotT").textContent="🛒 شراء جديد — «"+name+"»";$("lotQ").value="";$("lotC").value="";$("lotD").value=today();$("lotB").value="";lotBc();
  var L=lotsOf(name),st=hasSt(name)?S.stock[name]:0,u=uc(name);
  $("lotOw").hidden=!(!L.length&&st>0);$("lotOl").textContent="سعر القطع الموجودة حاليًا بالمخزن ("+st+" قطعة) — لتُسحب بسعرها القديم أولًا";$("lotO").value=u!=null?String(u):"";
  lotDraw();$("lotm").hidden=false;setTimeout(function(){$("lotQ").focus()},60)}
@@ -2349,7 +2411,7 @@ function lotDraw(){var n=LOT,I=$("lotI"),Q=lotQ(n),st=hasSt(n)?S.stock[n]:null;I
  else{var e=document.createElement("small");e.textContent=ucNow(n)!=null?"الكلفة الحالية "+money(ucNow(n))+" للقطعة. بعد أول شراء، تبقى كل وجبة بسعرها ويُسحب من الأقدم أولًا.":"بعد أول شراء، تبقى كل وجبة بسعرها ويُسحب من الأقدم أولًا.";I.appendChild(e)}
  lotSum()}
 function lotSum(){var q=lnum($("lotQ").value),c=lnum($("lotC").value);$("lotS").textContent=q&&c!=null?"المجموع: "+money(q*c)+(hasSt(LOT)?" · يصبح الرصيد "+(S.stock[LOT]+q):""):""}
-$("lotQ").oninput=lotSum;$("lotC").oninput=lotSum;
+$("lotQ").oninput=lotSum;$("lotB").oninput=lotBc;$("lotC").oninput=lotSum;
 $("lotX").onclick=function(){$("lotm").hidden=true;LOT=null};
 $("lotOk").onclick=function(){var n=LOT;if(!n)return;var q=lnum($("lotQ").value),c=lnum($("lotC").value),d=$("lotD").value||today();
  if(!q||q!==Math.floor(q)||q>999999){toast("اكتب عدد القطع (رقم صحيح)");return}if(c==null){toast("اكتب سعر القطعة");return}
@@ -2358,6 +2420,7 @@ $("lotOk").onclick=function(){var n=LOT;if(!n)return;var q=lnum($("lotQ").value)
   var ots=Math.min(ts,now)-1,oq=S.stock[n];allRecs().forEach(function(x){if(x.i===n&&recTs(x)>=ots)oq+=x.n});
   S.lots["l"+rid()]={i:n,d:today(),ts:ots,q:oq,c:oc,open:1}}
  S.lots["l"+rid()]={i:n,d:d,ts:ts,q:q,c:c};S.stock[n]=(hasSt(n)?S.stock[n]:0)+q;
+ var bcv=bcNorm($("lotB").value);if(bcv){var bcr=bcAdd(n,bcv);if(bcr!=="ok"&&bcr!=="same")setTimeout(function(){toast(bcr==="short"?"⚠ الباركود قصير جدًا — لم يُربط":"⚠ الباركود مربوط بـ «"+bcr+"» — لم يُربط")},900)}
  var h=(chOf(n)||[]).slice();if(!h.length)S.cost[n]=[["0000-00-00",c]];
  saveCost().then(function(){save();drawAcc();upd();drawLog();$("lotm").hidden=true;LOT=null;var Q=lotQ(n);
   toast("✔ انضافت "+q+" قطعة بـ "+money(c)+"\nالرصيد "+S.stock[n]+(Q&&Q.length>1?"\nالسحب القادم من الوجبة القديمة بـ "+money(Q[0].c)+" (باقي "+Q[0].r+")":""))})};
@@ -2441,7 +2504,7 @@ var FBV="https://www.gstatic.com/firebasejs/12.19.0/";
 /* مشروع Firebase الخاص بالعيادة (هذه معرّفات عامة وليست باسوورد — الحماية برمز الربط السري) */
 var FBCFG={apiKey:"AIzaSyDNQ_O0nhh-FQlm_t2QeXQMi4t8BFMYvPg",authDomain:"sahobat-35dc1.firebaseapp.com",projectId:"sahobat-35dc1",storageBucket:"sahobat-35dc1.firebasestorage.app",messagingSenderId:"408946713435",appId:"1:408946713435:web:9d15ffaa5bb4e0e93df07e"};
 var CL={cfg:null,F:null,db:null,ref:null,mcol:null,base:null,sent:null,ready:false,exists:true,st:"",err:"",ce0:null,lastM:null,lastH:null,uns:[]};
-var CLJ=["emps","pin","cats","thr","day","exp","prev","ce","cpub","ren","xpd","apps","exs","spimp","spreset","spmig","org","stfseed","rvimp","usr","cpend","drseed"],CLM=["stock","xp","freq","logm","xpw","ext","exe","lots","sup","smv","stf","sdb","rvm","rvs","minf","jrd","jri","lnd","xcf","phm"];
+var CLJ=["emps","pin","cats","thr","day","exp","prev","ce","cpub","ren","xpd","apps","exs","spimp","spreset","spmig","org","stfseed","rvimp","usr","cpend","drseed"],CLM=["stock","xp","freq","logm","xpw","ext","exe","lots","sup","smv","stf","sdb","rvm","rvs","minf","jrd","jri","lnd","xcf","phm","bci"];
 var CLD={emps:null,cats:null,day:null,thr:5,exp:false,prev:null,ce:null,cpub:null,ren:[],xpd:30,pin:"",apps:null,exs:null,spimp:null,spreset:null,spmig:null,org:null,stfseed:null,rvimp:null,usr:null,cpend:0,drseed:null};
 function srt(v){if(Array.isArray(v))return v.map(srt);if(v&&typeof v==="object"){var o={};Object.keys(v).sort().forEach(function(k){if(v[k]!==undefined)o[k]=srt(v[k])});return o}return v}
 function sStr(v){return JSON.stringify(srt(v===undefined?null:v))}
